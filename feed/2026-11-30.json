@@ -1,0 +1,398 @@
+{
+  "datum": "2026-11-30",
+  "kaarten": [
+    {
+      "id": "2026-11-30-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "octopus",
+        "dierlijke-intelligentie"
+      ],
+      "titel": "Octopussen leren een spiegel te gebruiken om krabben te vinden",
+      "tekst": "Drie wild gevangen octopussen (Octopus bimaculoides) leerden een spiegel te gebruiken om een krab te vinden die ze alleen in het spiegelbeeld konden zien. Eerst zwommen ze naar de spiegel en draaiden zich dan om. Na ongeveer 10 tot 12 pogingen gingen ze rechtstreeks naar de krab. In een tweede test met virtuele krabben op een scherm kozen ze in 73 procent van de gevallen goed. Neurobioloog Trevor Wardill, niet bij het onderzoek betrokken, zegt dat dit laat zien dat octopussen begrijpen hoe een spiegel de plek van een object weergeeft.",
+      "kern": "Een octopus leert zelf uit een spiegelbeeld af te leiden waar iets zit.",
+      "bron": {
+        "titel": "Crabs can’t hide from an octopus with a mirror",
+        "url": "https://www.sciencenews.org/article/octopus-hunt-crabs-with-mirror",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "California two-spot octopus",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/CaliforniaTwoSpotOctopus1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Jeremyse at en.wikipedia · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:CaliforniaTwoSpotOctopus1.jpg"
+      }
+    },
+    {
+      "id": "2026-11-30-02",
+      "pijler": "denken",
+      "tags": [
+        "besluitvorming",
+        "psychologie",
+        "cognitieve-bias"
+      ],
+      "titel": "Waarom een verlies zwaarder weegt dan een even grote winst",
+      "tekst": "Een zeker bedrag van $450 of 50% kans op $1000? De meeste mensen nemen de zekerheid. Maar een zeker verlies van $500 of 50% kans op $1100 verlies? Dan gokken ze juist. Kahneman en Tversky beschreven dit patroon in 1979 in prospect theory: mensen wegen winst en verlies asymmetrisch, en verlies telt zwaarder. Daarmee week hun theorie af van de klassieke verwachte-nutstheorie. Een replicatie uit 2020 in Nature Human Behaviour concludeerde dat de empirische basis ruim standhoudt.",
+      "kern": "Dezelfde soort rekensom leidt bij winst en bij verlies tot tegengestelde keuzes.",
+      "bron": {
+        "titel": "Prospect theory (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Prospect_theory",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Daniel Kahneman",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Daniel_Kahneman_%283283955327%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "nrkbeta · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-11-30-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "archieven",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Een archief kan het imago van een filosoof maken of breken",
+      "tekst": "In september 1938 bracht pater Herman Van Breda Husserls manuscripten via de Belgische ambassade in Berlijn in veiligheid. Het archief in Leuven werd een centrum voor de fenomenologie, waarmee onder anderen Derrida, Ricoeur en Merleau-Ponty werkten. Nietzsches archief liep anders af: zijn zus Elisabeth Förster-Nietzsche nam het over en gaf een selectieve, nationalistisch gekleurde editie uit, waardoor hij in nazikringen als huisfilosoof gold. Peter Salmon betoogt dat een archief samenstellen een politieke daad is: wat bewaard wordt, bepaalt hoe een denker wordt gezien.",
+      "kern": "Wat een archief bewaart en weglaat, vormt het beeld dat latere generaties van een denker krijgen.",
+      "bron": {
+        "titel": "How archives can make – or break – a philosopher’s reputation",
+        "url": "https://aeon.co/essays/how-archives-can-make-or-break-a-philosophers-reputation",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Edmund Husserl",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Edmund_Husserl_1910s.jpg/1280px-Edmund_Husserl_1910s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Unknown (Mondadori Publishers) · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Edmund_Husserl_1910s.jpg"
+      }
+    },
+    {
+      "id": "2026-11-30-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "evolutie",
+        "paleontologie",
+        "moleculaire-klok"
+      ],
+      "titel": "Dieren zijn mogelijk veel ouder dan hun fossielen",
+      "tekst": "Dieren ontstonden misschien 800 tot 700 miljoen jaar geleden, ver vóór hun eerste onmiskenbare fossielen. Lang gold: in de rijke microfossielen van Weng’an (circa 590 miljoen jaar oud) zitten geen aantoonbare dieren, dus dieren kwamen later. Maar ook de Kheseen Biota in Mongolië, ruim 40 miljoen jaar jonger, bewaart microfossielen prachtig zonder zekere dieren. Afwezigheid in Weng’an bewijst dus weinig. Met oudere kalibratiepunten voor de moleculaire klok schuift de schatting ongeveer 200 miljoen jaar terug.",
+      "kern": "Geen fossiel vinden is niet hetzelfde als bewijzen dat iets er nog niet was.",
+      "bron": {
+        "titel": "Animals may have evolved vastly earlier than fossil evidence suggests",
+        "url": "https://phys.org/news/2026-10-animals-evolved-vastly-earlier-fossil.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Ediacaran",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Mollweide_Paleographic_Map_of_Earth%2C_600_Ma_%28Ediacaran_Period%29.png/1280px-Mollweide_Paleographic_Map_of_Earth%2C_600_Ma_%28Ediacaran_Period%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Scotese, Christopher R.; Vérard, Christian; Burgener, Lando… · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Mollweide_Paleographic_Map_of_Earth,_600_Ma_(Ediacaran_Period).png"
+      }
+    },
+    {
+      "id": "2026-11-30-05",
+      "pijler": "denken",
+      "tags": [
+        "statistiek",
+        "wetenschapsfilosofie",
+        "psychologie"
+      ],
+      "titel": "Een programma dat de p-waarden van psychologen narekent",
+      "tekst": "Statcheck leest wetenschappelijke artikelen en rekent de gerapporteerde statistiek na. Chris Hartgerink liet het los op 50.000 publicaties. Opvallend was dat p-waarden veel vaker naar beneden dan naar boven werden afgerond. Statcheck-ontwikkelaar Michèle Nuijten (Tilburg) denkt dat het zelden om echte fraude gaat. Twee verklaringen: per ongeluk naar boven afgeronde p-waarden worden niet gepubliceerd, en onverwachte uitkomsten worden vaker nagerekend dan verwachte.",
+      "kern": "Kleine afrondingen die steeds dezelfde kant op vallen wijzen op systematische vertekening, niet per se op fraude.",
+      "bron": {
+        "titel": "Fouten filteren uit de wetenschap",
+        "url": "https://www.nemokennislink.nl/publicaties/fouten-filteren-uit-de-wetenschap/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-11-30-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "middeleeuwen",
+        "wetenschapsgeschiedenis",
+        "islamitische-gouden-eeuw"
+      ],
+      "titel": "Het Huis van Wijsheid: bibliotheek of mythe?",
+      "tekst": "Het Huis van Wijsheid in Bagdad geldt als de grote bibliotheek van de islamitische Gouden Eeuw, verwoest in 1258 toen de Mongolen de stad innamen. Maar Dimitri Gutas stelde in 1998 dat de naam een misvertaling kan zijn van Khizanat al-Hikma, ‘opslagplaats’, en dat fysiek bewijs voor een academie ontbreekt. Het beeld van een universiteitsachtige instelling zou pas in de 19e en vroege 20e eeuw zijn ontstaan. Wel vrij zeker: onder kalief al-Ma’mun (813–833) liep een grootschalige vertaalbeweging uit het Grieks, Syrisch, Perzisch en Sanskriet naar het Arabisch.",
+      "kern": "Een beroemde instelling kan groter zijn in het verhaal dan in het bewijs.",
+      "bron": {
+        "titel": "House of Wisdom (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/House_of_Wisdom",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "House of Wisdom",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Maqamat_hariri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Zereshk · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Maqamat_hariri.jpg"
+      }
+    },
+    {
+      "id": "2026-11-30-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "astronomie",
+        "zwarte-gaten",
+        "kosmologie"
+      ],
+      "titel": "De verste quasar: een zwart gat dat al zo vroeg zo zwaar was",
+      "tekst": "Het zwarte gat in quasar J1504+6252 bestond al 630 miljoen jaar na de oerknal. Met roodverschuiving z = 8,13 is het de verst gelegen quasar tot nu toe, ongeveer 40 miljoen jaar eerder dan de vorige recordhouder. De massa bedraagt enkele honderden miljoenen zonsmassa’s. Het zwarte gat groeit bovendien ver onder de Eddington-limiet, de zelfregulerende grens aan groeisnelheid. Dat past bij vorming door direct collapse van een massieve gaswolk, of bij een extreem zware startkern.",
+      "kern": "Een zwart gat dat zo vroeg zo zwaar is, dwingt tot een snelle start of een zeer zwaar beginpunt.",
+      "bron": {
+        "titel": "New quasar record tightens constraints on black hole formation scenarios",
+        "url": "https://phys.org/news/2026-11-quasar-tightens-constraints-black-hole.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Quasar",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Artist%27s_rendering_ULAS_J1120%2B0641.jpg/1280px-Artist%27s_rendering_ULAS_J1120%2B0641.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "ESO/M. Kornmesser · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Artist%27s_rendering_ULAS_J1120%2B0641.jpg"
+      }
+    },
+    {
+      "id": "2026-11-30-08",
+      "pijler": "denken",
+      "tags": [
+        "meritocratie",
+        "filosofie",
+        "leiderschap"
+      ],
+      "titel": "Niemand is self-made: Zhuangzi tegen de meritocratie",
+      "tekst": "‘Een kleine dief wordt gearresteerd; een grote dief wordt heerser.’ Met dat citaat van Zhuangzi bevraagt filosoof Christine Tan het idee dat succes verdiend is. Volgens Zhuangzi ontstaat handelen uit omstandigheden, niet uit een op zichzelf staande wil, dus niemand is zelf de maker van zijn succes. Gezondheid, onderwijs en netwerken zijn bovendien ongelijk verdeeld. Tan noemt Alvin Kennard, die in 1983 $50,75 stal en levenslang kreeg, tegenover een bankier die na de crisis van 2008 30 maanden kreeg.",
+      "kern": "Wie succes volledig aan eigen verdienste toeschrijft, vergeet de omstandigheden die het mogelijk maakten.",
+      "bron": {
+        "titel": "No one is self-made",
+        "url": "https://aeon.co/essays/zhuangzi-and-the-case-against-meritocracy",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Zhuangzi",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/9b0f12ab-7c1f-4650-af6a-187632493283/essay-elegant-gathering-in-the-apricot-garden-met.jpg?width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: aeon.co",
+        "pagina": "https://aeon.co/essays/zhuangzi-and-the-case-against-meritocracy"
+      }
+    },
+    {
+      "id": "2026-11-30-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oorlog",
+        "eerste-wereldoorlog",
+        "camouflage"
+      ],
+      "titel": "Dazzle: schepen beschilderen om de vijand te verwarren",
+      "tekst": "Dazzle-camouflage verbergt een schip niet. Felle, geometrische patronen moesten het moeilijker maken om afstand, snelheid en koers van het doel in te schatten. In de Eerste Wereldoorlog werd het op grote schaal ingevoerd; de marineschilder Norman Wilkinson geldt als bedenker. Of het werkte is onzeker: in 1918 werden dazzle-schepen in 1,47% van de reizen aangevallen, tegen 1,12% bij ongecamoufleerde schepen, maar die eerste waren gemiddeld groter, dus de cijfers zeggen weinig. Een studie uit 2011 vond een snelheidsverwarring van 7%.",
+      "kern": "Camouflage hoeft niet te verbergen: verwarren kan ook een verdediging zijn.",
+      "bron": {
+        "titel": "Dazzle camouflage (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Dazzle_camouflage",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": true,
+      "beeldWiki": "Dazzle camouflage",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/USS_West_Mahomet_%28ID-3681%29_cropped.jpg/1280px-USS_West_Mahomet_%28ID-3681%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:USS_West_Mahomet_(ID-3681)_cropped.jpg"
+      }
+    },
+    {
+      "id": "2026-11-30-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "neurowetenschap",
+        "tijd"
+      ],
+      "titel": "Het brein timet bewegingen met een zandloper",
+      "tekst": "Hoe weet het brein wanneer het moet handelen? Met een soort zandloper, blijkt uit onderzoek met muizen. De motorische cortex stuurt elektrische signalen naar het striatum, waar de activiteit zich ophoopt als zand. Bij een bepaalde drempel start de beweging. Onderzoekers van het Max Planck Florida Institute zagen dat kort uitschakelen van de motorische cortex de opbouw pauzeerde, waarna de muizen later likten. Uitschakelen van het striatum wiste de opgebouwde activiteit, en ze likten nog later. Dat is relevant voor Parkinson en Huntington, waar timing van bewegingen vaak verstoord is.",
+      "kern": "Beweging start niet op commando maar zodra een ophopend signaal een drempel haalt.",
+      "bron": {
+        "titel": "Bijzonder mechanisme in de hersenen zorgt ervoor dat je handelingen kan timen",
+        "url": "https://scientias.nl/bijzonder-mechanisme-in-de-hersenen-zorgt-ervoor-dat-je-handelingen-kan-timen/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Striatum",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cortical_surface_with_an_overlay_of_the_basal_ganglia_and_thalamus.jpg/1280px-Cortical_surface_with_an_overlay_of_the_basal_ganglia_and_thalamus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Colder B · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cortical_surface_with_an_overlay_of_the_basal_ganglia_and_thalamus.jpg"
+      }
+    },
+    {
+      "id": "2026-11-30-11",
+      "pijler": "denken",
+      "tags": [
+        "gewoontes",
+        "psychologie",
+        "geheugen"
+      ],
+      "titel": "Gewoonten komen uit de laatste keer, niet uit het aantal keren",
+      "tekst": "Waarom herhaal je wat je eerder deed? Volgens Giesen, Schmidt en Rothermund niet door hoe vaak, maar door wat je de vorige keer in dezelfde situatie deed. In twee experimenten (N = 30 en N = 40) hoorden woorden zonder beloning bij bepaalde kleurresponsen. Het effect van frequentie verdween zodra werd gecorrigeerd voor de respons bij de vorige presentatie van het woord. Dezelfde respons als de vorige keer ging sneller: 480 tegen 548 milliseconden in het eerste experiment.",
+      "kern": "Het geheugen haalt de meest recente episode op, dus gewoonten volgen vooral wat je net deed.",
+      "bron": {
+        "titel": "The Law of Recency: An Episodic Stimulus-Response Retrieval Account of Habit Acquisition",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6974578/",
+        "soort": "paper",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-11-30-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "amerikaanse-revolutie",
+        "secularisme",
+        "religie"
+      ],
+      "titel": "Waarom het Amerikaanse secularisme maar half slaagde",
+      "tekst": "In 1788 werd de Amerikaanse Grondwet aangenomen, de eerste moderne republiek met een wettelijke scheiding van kerk en staat. Toch mislukten volgens historicus Sam Haselby de seculiere ambities. Jefferson en zijn bondgenoten wilden openbare scholen en bibliotheken die de rol van kerken zouden overnemen, maar die plannen werden niet uitgevoerd. De plantage-economie en de slavernij maakten alternatieven voor de kerk onmogelijk. Het secularisme beschermde individuele overtuigingen, maar bouwde geen instituties die de maatschappelijke rol van religie konden vervangen.",
+      "kern": "Wetgeving die de kerk scheidt van de staat, vervangt nog niet wat de kerk in de samenleving deed.",
+      "bron": {
+        "titel": "Why did the secular ambitions of the early United States fail?",
+        "url": "https://aeon.co/essays/why-did-the-secular-ambitions-of-the-early-united-states-fail",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Virginia Statute for Religious Freedom",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Thomas_Jefferson%27s_Grave_Site.jpg/1280px-Thomas_Jefferson%27s_Grave_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Christopher Hollis · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson%27s_Grave_Site.jpg"
+      }
+    },
+    {
+      "id": "2026-11-30-13",
+      "pijler": "geschiedenis",
+      "tags": [
+        "neanderthalers",
+        "prehistorie",
+        "simulatie"
+      ],
+      "titel": "Neanderthalers verdwenen mogelijk door ons, niet alleen door klimaat",
+      "tekst": "Neanderthalers overleefden in 98% van de simulaties wanneer de populaties van moderne mensen klein bleven. Een team onder Marco Vidal-Cordasco (Universiteit van Cantabrië) modelleerde Europa tussen 55.000 en 27.000 jaar geleden met klimaat- en dierdata voor voedselbeschikbaarheid, en draaide duizenden simulaties met en zonder Homo sapiens. Klimaat alleen was zelden genoeg om Neanderthalers uit te roeien. Groepen die in contact bleven met andere groepen hielden het langer vol dan geïsoleerde. Het blijven simulaties, geen definitief bewijs.",
+      "kern": "Verbondenheid tussen groepen kon beslissen over overleven of uitsterven.",
+      "bron": {
+        "titel": "New study reveals how modern humans may have driven Neanderthals to extinction",
+        "url": "https://phys.org/news/2026-11-reveals-modern-humans-driven-neanderthals.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Neanderthal",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://scx2.b-cdn.net/gfx/news/hires/2026/new-study-reveals-how-26.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: phys.org",
+        "pagina": "https://phys.org/news/2026-11-reveals-modern-humans-driven-neanderthals.html"
+      }
+    },
+    {
+      "id": "2026-11-30-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "kosmologie",
+        "zwaartekrachtlens"
+      ],
+      "titel": "Eén quasar, vier beelden en de uitdijing van het heelal",
+      "tekst": "Een voorgrondstelsel werkt als zwaartekrachtlens en splitst het licht van quasar WFI2033-4723 in vier beelden. Elk beeld legt een andere weg af, dus de quasar flikkert in elk beeld op een ander moment, met vertragingen van enkele dagen tot twee weken. Uit die vertragingen berekenden onderzoekers de Hubbleconstante, de uitdijingssnelheid van het heelal. De uitkomst past bij metingen met Cepheïden en supernova’s, maar niet bij die van de Planck-satelliet. Courbin noemt het de simpelste en meest directe manier om de constante te meten.",
+      "kern": "Vertraagd licht uit een lens meet de uitdijing van het heelal zonder tussenstappen.",
+      "bron": {
+        "titel": "Nieuw bewijs voor een versnelde uitdijing van het heelal",
+        "url": "https://scientias.nl/nieuw-bewijs-versnelde-uitdijing-heelal/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Gravitational lens",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/A_Horseshoe_Einstein_Ring_from_Hubble.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Lensshoe_hubble.jpg: ESA/Hubble & NASA derivative work: Bul… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:A_Horseshoe_Einstein_Ring_from_Hubble.JPG"
+      }
+    },
+    {
+      "id": "2026-11-30-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "waterberen",
+        "zintuigen"
+      ],
+      "titel": "Waterberen zien mogelijk geen kleur",
+      "tekst": "Waterberen zijn bijna onverwoestbaar, maar zien mogelijk alleen zwart-wit. Een genetische analyse van twee soorten liet zien dat ze niet dezelfde lichtgevoelige eiwitten (opsinen) hebben als geleedpotigen. Hypsibius exemplaris heeft ogen maar geen opsinen die op meerdere lichttypen reageren, wat nodig is om kleuren te onderscheiden. Ramazzottius variornatus heeft actieve opsinen maar geen ogen. Volgens onderzoeker James Fleming zijn de ogen te eenvoudig om beelden te vormen. Wat die opsinen dan doen, is onbekend.",
+      "kern": "Ogen en lichtgevoelige eiwitten horen niet vanzelf bij elkaar, ook niet bij het taaiste dier.",
+      "bron": {
+        "titel": "Near-invincible tardigrades may see only in black and white",
+        "url": "https://www.sciencenews.org/article/tardigrade-water-bear-vision-color-light",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": true,
+      "beeldWiki": "Tardigrade",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_%28white_background%29.png/1280px-SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_%28white_background%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengh… · CC BY 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png"
+      }
+    }
+  ]
+}
