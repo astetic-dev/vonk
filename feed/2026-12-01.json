@@ -1,0 +1,391 @@
+{
+  "datum": "2026-12-01",
+  "kaarten": [
+    {
+      "id": "2026-12-01-01",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "schopenhauer",
+        "wil"
+      ],
+      "titel": "Schopenhauer zocht de kern van de wereld in jezelf",
+      "tekst": "In december 1818 verscheen Schopenhauers Die Welt als Wille und Vorstellung, in een oplage tot 800 exemplaren. Zijn kernidee past in één gedachte: we kennen dingen alleen zoals ze verschijnen, maar er is een geheime toegang naar hun innerlijk, en die ligt in onszelf. Wat we van ons lichaam als wil ervaren, geldt volgens hem voor de hele wereld: een blinde drang. Het leven slingert daardoor tussen pijn en verveling. Esthetische ervaring kan die wil tijdelijk stilleggen, schrijft David Bather Woods in Aeon.",
+      "kern": "Schopenhauer zocht het wezen van de wereld niet buiten, maar in de eigen ervaring van willen.",
+      "bron": {
+        "titel": "Striving blind and raw",
+        "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Arthur Schopenhauer",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859b.jpg/1280px-Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Johann Schäfer · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg"
+      }
+    },
+    {
+      "id": "2026-12-01-02",
+      "pijler": "wetenschap",
+      "tags": [
+        "ruimtevaart",
+        "satellieten",
+        "natuurkunde"
+      ],
+      "titel": "Eén kernexplosie in de ruimte kan bijna elke satelliet uitschakelen",
+      "tekst": "Volgens simulaties met 13.300 satellieten die in januari 2026 actief waren, schakelt een kernexplosie van 1 megaton op 500 km hoogte binnen 15 dagen meer dan 99 procent van de satellieten in een lage baan uit. De directe straling treft maar zo'n 3 procent. De rest valt uit doordat de explosie elektronen vrijmaakt die in het aardmagnetisch veld vastraken en een stralingsgordel vormen. Bij 100 kiloton was de vloot na een jaar bijna helemaal weg. In 1962 viel na een Amerikaanse proef al ongeveer een derde van de toenmalige satellieten uit.",
+      "kern": "Het gevaar zit niet in de klap, maar in de stralingsgordel die daarna blijft hangen.",
+      "bron": {
+        "titel": "A nuclear explosion in space could devastate most of Earth’s satellites",
+        "url": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Van Allen radiation belt",
+      "beeld": {
+        "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/112326_NO_LEO-detonation_main.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: sciencenews.org",
+        "pagina": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites"
+      }
+    },
+    {
+      "id": "2026-12-01-03",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "geheugen",
+        "cognitieve-bias"
+      ],
+      "titel": "Je onthoudt een ervaring door twee momenten",
+      "tekst": "Achteraf beoordeel je een ervaring niet op het gemiddelde, maar op haar hoogtepunt en haar einde. Dat is de peak-end-regel, voorgesteld door Barbara Fredrickson en Daniel Kahneman. In het koudwaterexperiment gaven proefpersonen de voorkeur aan een langere periode met de hand in extreem koud water, zolang het water tegen het eind iets warmer werd. Wie iets wil onthouden, plant dus bewust een piek en een prettig slot.",
+      "kern": "Je geheugen telt hoogtepunt en einde, niet de duur: ontwerp die twee bewust.",
+      "bron": {
+        "titel": "For better memories, prioritise high peaks and happy endings",
+        "url": "https://psyche.co/videos/to-make-better-memories-prioritise-high-peaks-and-happy-endings",
+        "soort": "video",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-01-04",
+      "pijler": "geschiedenis",
+      "tags": [
+        "romeinse-rijk",
+        "kaarten",
+        "wegen"
+      ],
+      "titel": "Een Romeinse wegenkaart van bijna zeven meter lang",
+      "tekst": "De Tabula Peutingeriana is een perkamentrol van ongeveer 6,75 meter lang en 35 centimeter hoog, met het wegennet van het Romeinse Rijk en het staatspostsysteem, het cursus publicus. Er staan 555 steden en 3.500 andere plaatsnamen op. De bewaarde kopie dateert van rond 1200 en berust op een laatantiek origineel, dat in de 4e of vroege 5e eeuw voor het laatst werd herzien. Humanist Conrad Celtes vond de kaart in 1494 in Worms. Ze is genoemd naar Konrad Peutinger, die haar in 1507 publiceerde. Sinds 1738 ligt ze in Wenen.",
+      "kern": "Een middeleeuwse kopie bewaart het Romeinse netwerk als stationskaart, niet als landkaart.",
+      "bron": {
+        "titel": "Tabula Peutingeriana",
+        "url": "https://en.wikipedia.org/wiki/Tabula_Peutingeriana",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Tabula Peutingeriana",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Part_of_Tabula_Peutingeriana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Part_of_Tabula_Peutingeriana.jpg"
+      }
+    },
+    {
+      "id": "2026-12-01-05",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "wetenschapsfilosofie",
+        "emergentie"
+      ],
+      "titel": "Komt doelgericht gedrag uit een platoonse ruimte?",
+      "tekst": "Bioloog Michael Levin (Tufts University) stelt dat vormen en doelgericht gedrag van levende wezens en AI-agenten uit een niet-fysieke \"Platonic space\" voortkomen. Zijn voorbeelden: xenobots, gemaakt van kikkerembryocellen, zwemmen, reageren op geluid en kunnen minstens twee dingen leren. Een geïmplanteerde salamanderstaart herschikt zich tot een poot met tenen. Sara Walker noemt atavisme als alternatieve verklaring. Quanta-schrijver Natalie Wolchover vindt de hypothese niet overtuigend, maar de experimenten wel de moeite waard.",
+      "kern": "Een gewaagd idee verdient pas vertrouwen als de gewone verklaringen echt tekortschieten.",
+      "bron": {
+        "titel": "Does Behavior Emerge From Beyond the Physical World?",
+        "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Xenobot",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/A_xenobot_in_simulation_and_reality.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Sam Kriegman · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:A_xenobot_in_simulation_and_reality.png"
+      }
+    },
+    {
+      "id": "2026-12-01-06",
+      "pijler": "denken",
+      "tags": [
+        "optimalisatie",
+        "filosofie",
+        "gewoontes"
+      ],
+      "titel": "Waarom optimaliseren van jezelf een denkfout kan worden",
+      "tekst": "In 2021 raakte filosoof Håkon Evjemo geobsedeerd door slapen, nadat Why We Sleep van Matthew Walker een onvermijdelijk verschijnsel in \"a fixable bug\" veranderde. Maxxing, het obsessief optimaliseren van uiterlijk, slaap of status, drijft die gedachte tot het uiterste door. Evjemo leunt op Gabriel Marcel, die problemen (buiten jezelf op te lossen) onderscheidt van mysteries, waar je zelf middenin staat. Probleemoplossen blijft nuttig: een dutje lost slaaptekort op. Gevaarlijk wordt het pas als het de enige manier is om te leven.",
+      "kern": "Niet alles is een probleem: sommige dingen in je leven zijn een mysterie dat je bewoont.",
+      "bron": {
+        "titel": "Maxxing treats life as a problem when it’s a mystery",
+        "url": "https://psyche.co/ideas/maxxing-treats-life-as-a-problem-when-its-a-mystery",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Gabriel Marcel",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-01-07",
+      "pijler": "denken",
+      "tags": [
+        "taalfilosofie",
+        "communicatie",
+        "psychologie"
+      ],
+      "titel": "Twee mensen hebben nooit precies dezelfde gedachte",
+      "tekst": "\"We denken hetzelfde\" klinkt vanzelfsprekend. Filosoof Víctor Verdejo betwijfelt dat. Zijn argument gebruikt een voorbeeld van John Perry: een wandelaar roept \"A bear is about to attack me!\". Iemand die exact dezelfde gedachte deelde, zou zich net zo gedragen en ook in elkaar kruipen. Dat gebeurt niet. Begrip is volgens Verdejo mogelijk zonder identieke gedachten, maar blijft beperkt en vraagt geduld en bereidheid om uit te leggen.",
+      "kern": "Begrijpen vraagt geen identieke gedachten, wel de bereidheid om te verduidelijken.",
+      "bron": {
+        "titel": "Can you ever really think what someone else is thinking?",
+        "url": "https://psyche.co/ideas/can-you-ever-really-think-what-someone-else-is-thinking",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-01-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "evolutie",
+        "paleontologie",
+        "zoogdieren"
+      ],
+      "titel": "Zoogdieren leerden hun poten onder het lijf te zetten in horten en stoten",
+      "tekst": "Zoogdieren lopen met poten recht onder het lijf, maar die houding ontstond niet in één rechte lijn. Een team met Peter Bishop (Harvard) liet computermodellen van uitgestorven dieren de energiezuinigste loopwijze \"kiezen\", op basis van fossielen, biomechanica en gegevens van levende dieren. Lycaenops liep rond 250 miljoen jaar geleden al met poten onder het lichaam. De plantenetende Massetognathus, tot ongeveer 220 miljoen jaar geleden, liep toch weer gespreid. Bishop: \"They aren't always these linear shifts.\"",
+      "kern": "Evolutie gaat niet in rechte lijnen: een houding kan ontstaan, verdwijnen en terugkeren.",
+      "bron": {
+        "titel": "How Mammals Evolved Their Signature Strut",
+        "url": "https://nautil.us/how-mammals-evolved-their-signature-strut-1287196",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Dimetrodon",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Dimetrodon_incisivum_01.jpg/1280px-Dimetrodon_incisivum_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "H. Zell · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Dimetrodon_incisivum_01.jpg"
+      }
+    },
+    {
+      "id": "2026-12-01-09",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "mindfulness",
+        "werk"
+      ],
+      "titel": "Mindfulness maakt sommige collega's níét aardiger",
+      "tekst": "Onderzoeker Adam Kay (University of South Florida) liet 600 zorgmedewerkers online trainen: vijf keer per dag vijf bewuste ademhalingen, met twee controlegroepen. Bij collega's die hoog scoorden op Machiavellisme namen na mindfulness minachting, woede en walging toe, en daarmee ook subtiel onbeleefd gedrag zoals negeren of uitsluiten. Kay: mindfulness maakt bewuster van gedachten en gevoelens, maar \"doesn't necessarily make us better people\". Hij raadt werkgevers niet af om het aan te bieden, wel om kosten en baten af te wegen.",
+      "kern": "Meer bewustzijn van je gevoelens is niet hetzelfde als beter gedrag.",
+      "bron": {
+        "titel": "How Mindfulness Can Make Monsters Out of Machiavellian Coworkers",
+        "url": "https://nautil.us/how-mindfulness-can-make-monsters-out-of-machiavellian-coworkers-1287186",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/shutterstock_2719387129.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/how-mindfulness-can-make-monsters-out-of-machiavellian-coworkers-1287186"
+      }
+    },
+    {
+      "id": "2026-12-01-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "engineering",
+        "natuurkunde",
+        "bruggen"
+      ],
+      "titel": "De Tacoma-brug viel niet om door resonantie",
+      "tekst": "Op 7 november 1940 stortte de Tacoma Narrows Bridge in bij een wind van zo'n 64 km/h. Ontwerper Leon Moisseiff had gekozen voor dunne plaatliggers van 2,4 meter hoog, in plaats van de 7,6 meter hoge vakwerkliggers die eerder waren voorgesteld. De oorzaak was aeroelastische fladder: de wind hield een torsietrilling in stand en versterkte die, tot het wegdek het begaf. Gewone resonantie, zoals sommige natuurkundeboeken schrijven, was het niet. Het enige slachtoffer was de hond Tubby.",
+      "kern": "Een slanke brug in gewone wind kan zichzelf losschudden, ook zonder resonantie.",
+      "bron": {
+        "titel": "Tacoma Narrows Bridge (1940)",
+        "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Tacoma Narrows Bridge (1940)",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Opening_day_of_the_Tacoma_Narrows_Bridge%2C_Tacoma%2C_Washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "University of Washington Libraries Digital Collections · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Opening_day_of_the_Tacoma_Narrows_Bridge,_Tacoma,_Washington.jpg"
+      }
+    },
+    {
+      "id": "2026-12-01-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "transport",
+        "afrika",
+        "innovatie"
+      ],
+      "titel": "Houten vrachtschepen voeden de steden van Congo",
+      "tekst": "In Kisangani, een stad van ruim twee miljoen inwoners, meren elke maand ongeveer 80 houten vrachtschepen aan, gemiddeld met 150 ton goederen en zo'n 150 passagiers. Antropoloog Peter Lambertz noemt deze baleinières \"entirely the product of local, frugal innovation\": de eerste prototypes werden begin jaren zestig gebouwd, en goedkope Chinese dieselmotoren maakten eind jaren 2000 grotere schepen mogelijk. Ze zorgen voor de voedselvoorziening van rivierstadjes, maar vallen nauwelijks onder regels. Volgens een Clingendael-rapport vallen er \"hundreds, if not thousands\" slachtoffers per jaar.",
+      "kern": "Een transportsysteem kan van onderaf ontstaan en toch een heel land voeden.",
+      "bron": {
+        "titel": "DR Congo’s riverboat economy – how a floating transport system tells the country’s story",
+        "url": "https://theconversation.com/dr-congos-riverboat-economy-how-a-floating-transport-system-tells-the-countrys-story-288941",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Congo River",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Aerial_view_of_the_Congo_River_near_Kisangani.jpg/1280px-Aerial_view_of_the_Congo_River_near_Kisangani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "MONUSCO/Myriam Asmani · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Congo_River_near_Kisangani.jpg"
+      }
+    },
+    {
+      "id": "2026-12-01-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "inca",
+        "schrift",
+        "wiskunde"
+      ],
+      "titel": "De Inca's boekhielden met knopen in touw",
+      "tekst": "Een quipu legt getallen vast in knopen op een touw, decimaal en per positie. Vier eenvoudige knopen op de tientalpositie betekenen 40, een achtknoop is 1, en een lege plek is nul. Het getal 804 is dus acht eenvoudige knopen, een gat en een lange knoop met vier windingen. Dat veel quipus getallen coderen, toonde Leslie Locke in 1912 aan. Of ze ook taal vastlegden, is omstreden. De Open Khipu Repository telde in januari 2026 702 quipus met openbare gegevens.",
+      "kern": "Een rijk zonder schrift hield zijn boekhouding bij met een positiestelsel in touw.",
+      "bron": {
+        "titel": "Quipu",
+        "url": "https://en.wikipedia.org/wiki/Quipu",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Quipu",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Inca_Quipu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Claus Ableiter nur hochgeladen aus enWiki · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Inca_Quipu.jpg"
+      }
+    },
+    {
+      "id": "2026-12-01-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "reptielen",
+        "natuurbehoud"
+      ],
+      "titel": "Een op de tien reptielensoorten kan niet zonder rotsen",
+      "tekst": "Ruim 1.000 reptielensoorten, ongeveer 10 procent van alle, zijn volledig afhankelijk van rotsachtige habitats. Meer dan een kwart van de slangen, hagedissen en wormhagedissen op land gebruikt rotsen om hun temperatuur te regelen, aan roofdieren te ontsnappen en strenge winters te overleven. Soorten die op rotsen leunen, hebben gemiddeld een 68 procent kleiner leefgebied en een 51 procent grotere kans op de status ernstig bedreigd. In Australië kunnen steenbreekmachines tot een hectare per uur aan oppervlaktestenen weghalen.",
+      "kern": "Rotsen zijn geen leeg landschap maar onderdak, en ze zijn nauwelijks beschermd.",
+      "bron": {
+        "titel": "A quarter of the world’s reptiles use rocky habitats. So why aren’t we protecting them?",
+        "url": "https://theconversation.com/a-quarter-of-the-worlds-reptiles-use-rocky-habitats-so-why-arent-we-protecting-them-295159",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "lizard on rock",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Benny_Trapp_Iberolacerta_aurelioi.jpg/1280px-Benny_Trapp_Iberolacerta_aurelioi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Benny Trapp · CC BY 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Iberolacerta_aurelioi.jpg"
+      }
+    },
+    {
+      "id": "2026-12-01-14",
+      "pijler": "denken",
+      "tags": [
+        "wijsheid",
+        "filosofie",
+        "cultuur"
+      ],
+      "titel": "Wijsheid is geen antwoord maar een levenslange oefening",
+      "tekst": "Wat is wijsheid? Drie Harvard-hoogleraren geven in een gesprek met Nautilus geen definitie maar vijf zoektochten, beschreven in The Practice of Wisdom: Five Quests. Arthur Kleinman verwijst naar Aristoteles' phronesis: praktische kennis over hoe je leeft. Hij waarschuwt voor \"the romance of wisdom\", het idee dat authentieke tradities vanzelf wijsheid geven, en vindt geen cultuur objectief wijzer dan een andere. Michael Puett ziet wijsheid als blijvende oefening, omdat de wereld \"fundamentally capricious\" is.",
+      "kern": "Wijsheid vraagt oefening, geen recept, en geen cultuur heeft het monopolie.",
+      "bron": {
+        "titel": "The Quest for Wisdom in Turbulent Times",
+        "url": "https://nautil.us/the-quest-for-wisdom-in-turbulent-times-1286156",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/shutterstock_2250582929.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/the-quest-for-wisdom-in-turbulent-times-1286156"
+      }
+    },
+    {
+      "id": "2026-12-01-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "besluitvorming",
+        "collectieve-intelligentie",
+        "vogels"
+      ],
+      "titel": "Duiven vinden betere routes als ze kennis delen",
+      "tekst": "Gedragsbioloog Dora Biro (University of Rochester) zet GPS-trackers op thuisvliegende duiven om te zien hoe ze van elkaar leren. Volgens de pagina bij haar talk verbeteren hun vliegroutes wanneer de vogels kennis kunnen delen. Wat dat zegt over collectieve intelligentie bij mensen, is het onderwerp van de video.",
+      "kern": "Een groep wordt slimmer als individuen elkaars kennis kunnen gebruiken.",
+      "bron": {
+        "titel": "What the flight paths of pigeons tell us about collective intelligence",
+        "url": "https://psyche.co/videos/what-the-flight-paths-of-pigeons-tell-us-about-collective-intelligence",
+        "soort": "video",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "Homing pigeon",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Postduif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Patrick Edwin Moran · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Postduif.jpg"
+      }
+    }
+  ]
+}
