@@ -1,0 +1,405 @@
+{
+  "datum": "2026-12-02",
+  "kaarten": [
+    {
+      "id": "2026-12-02-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "dierengedrag",
+        "klimaat",
+        "vogels"
+      ],
+      "titel": "Peru's pinguïns: van 3.000 naar minder dan 500",
+      "tekst": "In 2012 leefden bij Punta San Juan in Peru nog zo'n 3.000 Humboldtpinguïns. In 2025 waren het er minder dan 500. Tijdens El Niño wordt het zeewater maandenlang warmer dan normaal, en duwt het de ansjovis, het hoofdvoedsel, dieper en verder de zee in. Pinguïns die dan stoppen met broeden of hun nest verlaten, verhongeren vaak onderweg. Vogelgriep deed in 2022 en 2023 de rest.\n\nHet reservaat is een 'living laboratory': bij een bezoek in juli 2026 zag de auteur nog maar vijf pinguïns. Onderzoekers pleiten voor strengere visquota.",
+      "kern": "Een voedselketen breekt op de zwakste schakel, en een warmer jaar volstaat om hem door te knippen.",
+      "bron": {
+        "titel": "Peru's penguins are on the brink. A super El Niño could make it worse.",
+        "url": "https://www.sciencenews.org/article/desert-penguins-climate-el-nino",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Humboldt penguin",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Humboldt_Penguin%2C_Chilo%C3%A9%2C_CL-LL%2C_CL_imported_from_iNaturalist_photo_384752139.jpg/1280px-Humboldt_Penguin%2C_Chilo%C3%A9%2C_CL-LL%2C_CL_imported_from_iNaturalist_photo_384752139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "(c) Christoph Moning, some rights reserved (CC BY) · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Humboldt_Penguin,_Chilo%C3%A9,_CL-LL,_CL_imported_from_iNaturalist_photo_384752139.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-02",
+      "pijler": "denken",
+      "tags": [
+        "beleggen",
+        "geduld",
+        "besluitvorming"
+      ],
+      "titel": "Buffett en de beloning van geduld",
+      "tekst": "Op zijn elfde kocht Warren Buffett zijn eerste aandeel, Cities Service Preferred, voor 38 dollar. In 1965 nam hij een klein textielbedrijf over, Berkshire Hathaway. Tot 2023 groeide de koers gemiddeld zo'n 20 procent per jaar, van ongeveer 20 dollar naar meer dan 750.000 dollar per aandeel. Het geheim zat niet in technische trucs maar in temperament: kopen wat een duurzaam voordeel had, met eerlijk management, en het lang vasthouden.\n\nZijn eigen formulering: 'The stock market is a device for transferring money from the impatient to the patient.'",
+      "kern": "Rendement komt vaker uit niets doen met goede bedrijven dan uit vaak handelen.",
+      "bron": {
+        "titel": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+        "url": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Warren Buffett",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "USA International Trade Administration · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "geschiedenis-van-de-wetenschap",
+        "navigatie",
+        "scheepvaart"
+      ],
+      "titel": "De prijs van £20.000 voor wie de lengtegraad kon vinden",
+      "tekst": "Op zee kon je de breedtegraad aflezen, maar de lengtegraad niet. Schepen verdwenen daardoor met man en muis; de ramp bij de Scilly-eilanden in 1707 gold als dieptepunt. Op 8 juli 1714 stelde het Britse parlement met de Longitude Act een prijzenstelsel in. De hoogste prijs, £20.000, was voor de nauwkeurigste methode. Het Board of Longitude beheerde het geld.\n\nJohn Harrison kreeg vanaf 1737 in stappen beloningen, tot £8.750 in 1773. Toen het Board in 1828 werd opgeheven, had het meer dan £100.000 uitgekeerd, ook aan wie maar een deel van de oplossing had.",
+      "kern": "Een prijs uitloven kan een probleem losmaken dat niemand alleen oplost.",
+      "bron": {
+        "titel": "Longitude rewards",
+        "url": "https://en.wikipedia.org/wiki/Longitude_rewards",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "John Harrison",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/John_Harrison_%28Gem%C3%A4lde%29.jpg/1280px-John_Harrison_%28Gem%C3%A4lde%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Thomas King († circa 1796) · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:John_Harrison_(Gem%C3%A4lde).jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "stof",
+        "exoplaneten"
+      ],
+      "titel": "Een stofstaart van 93 miljard mijl bij Beta Pictoris",
+      "tekst": "Rond de ster Beta Pictoris, 63 lichtjaar van de aarde, strekt zich een pluim van ongeveer 93 miljard mijl uit. De 'Cat's Tail' is waarschijnlijk ontstaan toen twee grote ijzige lichamen op elkaar botsten, mogelijk pas een paar honderd jaar geleden. De jonge, heldere ster blaast het stof weg, waardoor de lange staart achterblijft. Het stof is koolstofrijk en neemt zichtbaar licht op, daarom is de staart donker.\n\nDe pluim werd in 2024 voor het eerst herkend. Binnen enkele honderden jaren is het puin vermoedelijk verdwenen.",
+      "kern": "Een kosmische botsing laat een staart achter die al na een paar eeuwen weer verdwijnt.",
+      "bron": {
+        "titel": "There's a Cosmic \"Cat's Tail\" Stretching Across 93 Billion Miles of Space",
+        "url": "https://nautil.us/theres-a-cosmic-cats-tail-stretching-across-93-billion-miles-of-space-1287215",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Beta Pictoris",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pictor_constellation_map.svg/1280px-Pictor_constellation_map.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Pictor_constellation_map.png: Torsten Bronger derivative wo… · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Pictor_constellation_map.svg"
+      }
+    },
+    {
+      "id": "2026-12-02-05",
+      "pijler": "denken",
+      "tags": [
+        "cognitieve-bias",
+        "psychologie",
+        "onderzoek"
+      ],
+      "titel": "Achteraf wist iedereen het: de hindsight bias",
+      "tekst": "Mensen zien het verleden als voorspelbaarder dan het was. Baruch Fischhoff hoorde in 1973 dat clinici vaak overschatten dat ze een uitkomst hadden voorzien. In een onderzoek van Hölzl en collega's uit 2002 voorspelde meer dan 75 procent van de ondernemers wier startup mislukte, vooraf succes. Achteraf zei slechts 58 procent dat.\n\nWikipedia noemt drie verklaringen, waaronder dat het geheugen selectief wordt: nieuwe informatie dient als anker. Wie een uitkomst kent, bedenkt er ook meteen een oorzaakketen bij, waardoor die onvermijdelijk lijkt.",
+      "kern": "Noteer voorspellingen vooraf, anders herschrijft je geheugen ze achteraf.",
+      "bron": {
+        "titel": "Hindsight bias",
+        "url": "https://en.wikipedia.org/wiki/Hindsight_bias",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Hindsight bias",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-02-06",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "evolutie",
+        "vogels"
+      ],
+      "titel": "De uil die overdag jaagde en een kakkerlak at",
+      "tekst": "Een fossiele uil van 47 miljoen jaar oud, Masillastrix blattophaga, had een glanzende kakkerlak als laatste maaltijd. Zulke kakkerlakken zijn overdag actief, dus de uil jaagde waarschijnlijk ook overdag. De korte, dikke opperarmbeenderen wijzen dezelfde kant op, en de veren ontbraken de franje die vliegen geruisloos maakt. Gerald Mayr vond het exemplaar in de Messel Pit in Duitsland.\n\nUilen werden volgens het artikel pas tussen 47 en 35 miljoen jaar geleden nachtdieren. Mayrs eigen hypothese uit 2023 over concurrentie met valken en haviken verwerpt hij nu.",
+      "kern": "Een maaginhoud van 47 miljoen jaar oud kan een hele theorie omver halen.",
+      "bron": {
+        "titel": "This fossilized bird was no night owl",
+        "url": "https://www.sciencenews.org/article/fossil-owl-nocturnal-diurnal-47-million",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Owl",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bubo_bubo_sibiricus_-_01.JPG/1280px-Bubo_bubo_sibiricus_-_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Carlos Delgado · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_sibiricus_-_01.JPG"
+      }
+    },
+    {
+      "id": "2026-12-02-07",
+      "pijler": "geschiedenis",
+      "tags": [
+        "amerikaanse-geschiedenis",
+        "tradities",
+        "sport"
+      ],
+      "titel": "Hoe football een Thanksgiving-traditie werd",
+      "tekst": "Thanksgiving en football ontstonden allebei in de jaren 1860, na de Burgeroorlog. Abraham Lincoln riep op 3 oktober 1863 de laatste donderdag van november uit tot nationale dankdag. In 1876 trok Princeton tegen Yale op Thanksgiving minder dan 1.000 toeschouwers. In 1934 wilde eigenaar George A. Richards zijn net verhuisde Detroit Lions bekend maken en liet hij de Chicago Bears op Thanksgiving spelen: de eerste landelijk uitgezonden profwedstrijd, met ongeveer 26.000 toeschouwers.\n\nDe traditie bleek taai. Toen president Roosevelt in 1939 de datum een week verschoof, werd er bijna geen football gespeeld.",
+      "kern": "Een marketingtruc uit 1934 werd in decennia een nationaal ritueel.",
+      "bron": {
+        "titel": "Why Thanksgiving Football Emerged as an American Tradition in the Aftermath of the Civil War",
+        "url": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Detroit Lions",
+      "beeld": {
+        "url": "https://th-thumbnailer.cdn-si-edu.com/8HwnbQxN9jXf9ZIkNfc74DSZv10=/fit-in/1200x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f4/1c/f41c2e33-1002-4993-9e86-3016cbd1b204/thanksgiving-football2.png",
+        "soort": "bron",
+        "credit": "Afbeelding: smithsonianmag.com",
+        "pagina": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/"
+      }
+    },
+    {
+      "id": "2026-12-02-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "geneeskunde",
+        "diabetes",
+        "engineering"
+      ],
+      "titel": "Een implantaat dat bloedsuiker verbrandt in plaats van medicijnen",
+      "tekst": "Bij muizen met type 2-diabetes en obesitas verlaagt een draadloos implantaat van 3 centimeter het bloedsuiker zonder medicijnen. Het bevat een katalysator van gouden vlokjes en platinadeeltjes op sponsachtig grafiet, die met stroom glucose omzet in gluconaat. De nieren voeren dat makkelijker af. Binnen 60 tot 90 minuten was de bloedsuiker weer normaal, en na zes weken verloren de dieren tot 10 procent van hun lichaamsgewicht.\n\nOnderzoeker Martin Fussenegger (ETH Zürich) wil het eerst testen bij varkens en schapen. Hoe het bij mensen werkt, is onbekend.",
+      "kern": "Chemie in het lichaam kan een middel vervangen dat nu nog als medicijn wordt ingenomen.",
+      "bron": {
+        "titel": "A drug-free diabetes treatment? An implant lowers blood sugar in mice",
+        "url": "https://www.sciencenews.org/article/diabetes-device-experiment-blood-sugar",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "blood glucose meter",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%2820250417%29_Blood_glucose_meter_09.jpg/1280px-%2820250417%29_Blood_glucose_meter_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Roy Zuo · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:(20250417)_Blood_glucose_meter_09.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oud-nabije-oosten",
+        "archeologie",
+        "schrift"
+      ],
+      "titel": "De bibliotheek van Ashurbanipal: 30.000 kleitabletten",
+      "tekst": "De Assyrische koning Ashurbanipal (668-627 v.Chr.) verzamelde in Nineve meer dan 30.000 kleitabletten en fragmenten. Nineve werd in 612 v.Chr. verwoest, maar de klei overleefde de brand. Eind 1849 begon de opgraving door Austen Henry Layard en zijn assistent Hormuzd Rassam.\n\nHet Britse Museum bewaart nu 30.943 stukken. Sinds 2002 loopt een catalogusproject, en het werk is nog niet af: een deel van de fragmenten wordt pas nu aan elkaar gepast, waardoor teksten zich laten reconstrueren die decennialang verspreid lagen.",
+      "kern": "Klei overleeft een brand die papier zou vernietigen, en bewaart zo een heel rijk.",
+      "bron": {
+        "titel": "Library of Ashurbanipal",
+        "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Library of Ashurbanipal",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Library_of_Ashurbanipal.jpg/1280px-Library_of_Ashurbanipal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Library_of_Ashurbanipal.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-10",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "communicatie",
+        "internet"
+      ],
+      "titel": "Het Streisand-effect: censuur als reclame",
+      "tekst": "In 2003 klaagde Barbra Streisand een fotograaf aan voor 50 miljoen dollar, omdat zijn luchtfoto van haar huis in Malibu zichtbaar was. De foto was voor de rechtszaak zes keer gedownload. In de maand erna bezochten meer dan 420.000 mensen de site. De zaak werd afgewezen en Streisand moest 177.000 dollar aan advocaatkosten betalen.\n\nMike Masnick van Techdirt gaf het verschijnsel in 2005 zijn naam. Psychologische reactantie verklaart het: wie hoort dat informatie wordt achtergehouden, wil die juist krijgen en verspreiden.",
+      "kern": "Wie iets met kracht verbergt, wijst er ook op.",
+      "bron": {
+        "titel": "Streisand effect",
+        "url": "https://en.wikipedia.org/wiki/Streisand_effect",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Streisand effect",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Streisand_Estate.jpg/1280px-Streisand_Estate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Required attribution is: Copyright (C) 2002 Kenneth & Gabri… · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Streisand_Estate.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-11",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "witte-dwergen",
+        "sterrenstelsels"
+      ],
+      "titel": "Een drievoudig sterrenstelsel dat niet zou mogen bestaan",
+      "tekst": "Op 28 lichtjaar van de aarde bleek een stelsel waarvan jarenlang werd gedacht dat het uit een rode dwerg en één witte dwerg bestond, een derde lid te hebben. De snelheidsveranderingen van de rode dwerg verraadden dat iets met veel meer massa dan een exoplaneet eraan trok. Het blijkt een tweede witte dwerg, veel dichterbij.\n\nHet probleem: die ster had, vóór hij een witte dwerg werd, zo'n 40 procent groter dan de zon moeten zijn, en de rode dwerg dus moeten opslokken. Patrick Dufour zegt: 'We have no clean explanation for how it got here.' Het stelsel heet Welopōʻai.",
+      "kern": "Een meting die niet klopt, kan een verborgen object verraden dat de theorie niet voorzag.",
+      "bron": {
+        "titel": "Astronomers Have Found a Star System That \"Should Not Exist\"",
+        "url": "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "White dwarf",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sirius_A_and_B_Hubble_photo.editted.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "NASA, ESA, H. Bond (STScI), and M. Barstow (University of L… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.editted.PNG"
+      }
+    },
+    {
+      "id": "2026-12-02-12",
+      "pijler": "wetenschap",
+      "tags": [
+        "geneeskunde",
+        "kanker",
+        "virussen"
+      ],
+      "titel": "Eén op de acht kankers begint met een infectie",
+      "tekst": "Volgens een WHO-studie in The Lancet Oncology werd rond 12 procent van alle kankergevallen in 2024 waarschijnlijk veroorzaakt door een infectie: 2,3 miljoen nieuwe gevallen. Helicobacter pylori is goed voor 4 procent, het HPV-virus ook 4 procent, hepatitis B 2 procent. Virussen kunnen beschermende eiwitten zoals TP53 uitschakelen of hun eigen DNA in de gastcel invoegen. Bacteriën en parasieten werken indirect, via langdurige ontsteking.\n\nDriekwart van deze kankers komt voor in landen met lage en middeninkomens. In Australië daalden HPV-infecties bij gevaccineerden met 90 procent.",
+      "kern": "Een deel van kanker is te voorkomen met vaccins en behandeling van infecties.",
+      "bron": {
+        "titel": "One in eight cancers are likely caused by an infection worldwide – new study",
+        "url": "https://theconversation.com/one-in-eight-cancers-are-likely-caused-by-an-infection-worldwide-new-study-292996",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Helicobacter pylori",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/762658/original/file-20260929-50-grq191.jpg?ixlib=rb-4.1.1&rect=0%2C523%2C6275%2C3137&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/one-in-eight-cancers-are-likely-caused-by-an-infection-worldwide-new-study-292996"
+      }
+    },
+    {
+      "id": "2026-12-02-13",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "geheugen",
+        "geschiedenis"
+      ],
+      "titel": "Agatha Christie: elf dagen weg, en na honderd jaar geen antwoord",
+      "tekst": "Op 3 december 1926 verdween Agatha Christie. Elf dagen later dook ze op, zonder uitleg. Neuropsychiater Michael Kopelman schrijft dat we na honderd jaar niet kunnen weten of het een echte fugue was. Zo'n episode, een plotseling verlies van autobiografisch geheugen en identiteit, wordt meestal door zware stress uitgelokt. Christie had net haar moeder verloren en ontdekte de affaire van haar man. Maar die omstandigheden passen evengoed bij een geplande verdwijning.",
+      "kern": "Dezelfde omstandigheden verklaren een geheugenverlies en een berekende verdwijning even goed.",
+      "bron": {
+        "titel": "Did Agatha Christie have a fugue state? A neuropsychiatrist examines her 11 missing days in 1926",
+        "url": "https://theconversation.com/did-agatha-christie-have-a-fugue-state-a-neuropsychiatrist-examines-her-11-missing-days-in-1926-297452",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Agatha Christie",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg/1280px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Joop van Bilsen for Anefo · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "ontwikkeling",
+        "embryo"
+      ],
+      "titel": "Hoe de ruggengraat van een embryo dichtritst",
+      "tekst": "Bij muizenembryo's is voor het eerst gefilmd hoe de neurale buis, de aanleg van het ruggenmerg, zich sluit als een rits. Kleine uitstulpingen van cellen, filopodia, tasten naar de overkant en helpen de huid dichtgaan. Het eiwit CFL1 breekt moleculen af die het celskelet vormen. Zonder CFL1 blijven de uitsteeksels stijf en langer bestaan: de rits ging 30 procent trager, en 30 procent van die embryo's kreeg spina bifida.\n\nGabriel Galea (UCL) publiceerde dit in PLOS Biology. In de Verenigde Staten wordt 1 op 2.857 kinderen met spina bifida geboren.",
+      "kern": "Het sluiten van een weefsel hangt af van tastende cellen die ook weer moeten loslaten.",
+      "bron": {
+        "titel": "How Babies' Spines Zip Together Captured for the First Time",
+        "url": "https://nautil.us/how-babies-spines-zip-together-captured-for-the-first-time-1287262",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Spina bifida",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Spina-bifida.jpg/1280px-Spina-bifida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Centers for Disease Control and Prevention · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Spina-bifida.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "psychologie",
+        "geluid"
+      ],
+      "titel": "Waarom een gil direct bij de angst aankomt",
+      "tekst": "Een schreeuw hoeft de hersenschors niet door. Een directe verbinding loopt van de auditieve thalamus naar de amygdala, het angstcentrum, en kan dreigende geluiden daarmee sneller doorgeven. Neuroimaging van 200 deelnemers uit het Human Connectome Project liet zien: meer zenuwvezels in deze route gingen samen met sterkere angst en betere gehoorwaarneming.\n\nHet blijft voorlopig: de studies vonden verbanden, geen oorzaak. Judith Domínguez (Universiteit van Barcelona) wijst erop dat de snelweg misschien niet één, maar meerdere routes is.",
+      "kern": "Een angstreactie begint soms voordat je weet wat je hoorde.",
+      "bron": {
+        "titel": "The Visceral Power of a Scream",
+        "url": "https://nautil.us/the-visceral-power-of-a-scream-1287257",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Scream (The Scream)",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2419756717.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/the-visceral-power-of-a-scream-1287257"
+      }
+    }
+  ]
+}
