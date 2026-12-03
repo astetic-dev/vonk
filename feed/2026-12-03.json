@@ -1,0 +1,410 @@
+{
+  "datum": "2026-12-03",
+  "kaarten": [
+    {
+      "id": "2026-12-03-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "geologie",
+        "gebergte",
+        "isotopen"
+      ],
+      "titel": "Een gebergte van 6.000 kilometer dat spoorloos verdween",
+      "tekst": "Meer dan 6.000 kilometer lang, met een plateau van zo'n 7 tot 8 kilometer hoog: het East African Orogen was volgens de onderzoekers het langste, breedste en hoogste gebergte van het laatste miljard jaar. Er staat niets meer van overeind, maar de chemie verraadt het. Rubidium-87 vervalt in miljarden jaren tot strontium-87, dus oud gesteente is er rijk aan. Erosie spoelde dat strontium via regen en rivieren naar zee, waar kalksteen het vastlegde.\n\nHoofdauteur Alan Collins (Adelaide University) combineerde zulke sporen met mineraalchemie en plaattektonische reconstructies om de hoogte te schatten.",
+      "kern": "Verdwenen bergen laten hun chemische vingerafdruk achter in het gesteente van de zee.",
+      "bron": {
+        "titel": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
+        "url": "https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Gondwana",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Gondwana_420_Ma.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Fama Clamosa · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Gondwana_420_Ma.png"
+      }
+    },
+    {
+      "id": "2026-12-03-02",
+      "pijler": "geschiedenis",
+      "tags": [
+        "plato",
+        "oude-grieken",
+        "bronnenkritiek"
+      ],
+      "titel": "Was Plato te menselijk voor zijn eigen brieven?",
+      "tekst": "Dertien brieven dragen Plato's naam, en over hun echtheid wordt al eeuwen getwist. De Dertiende Brief toont een Plato die rond 365 v.Chr. in vriendelijke toon aan Dionysius II schrijft en financieel afhankelijk lijkt. Renaissancegeleerden verwierpen hem om karakterredenen: Leonardo Bruni vond dat de majesteit van Plato niet vermengd moest worden met deze brief.\n\nClassicus James Romm ziet daarin een patroon: een hardnekkige vooringenomenheid tegen Plato als auteur, omdat de brieven een praktische mens laten zien en geen halfgod.",
+      "kern": "Soms verwerpen we een bron niet om wat erin staat, maar omdat het ons geïdealiseerde beeld verstoort.",
+      "bron": {
+        "titel": "What the controversial letters of Plato reveal about us",
+        "url": "https://aeon.co/essays/what-the-controversial-letters-of-plato-reveal-about-us",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Plato",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Plato_Silanion_Musei_Capitolini_MC1377.png/1280px-Plato_Silanion_Musei_Capitolini_MC1377.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Marie-Lan Nguyen · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png"
+      }
+    },
+    {
+      "id": "2026-12-03-03",
+      "pijler": "denken",
+      "tags": [
+        "taal",
+        "psychologie",
+        "waarneming"
+      ],
+      "titel": "Hoe een afgesproken bijnaam je blik op vormen verandert",
+      "tekst": "Twee mensen geven een abstracte vorm samen een naam, en kijken daarna anders. In een experiment van onder meer UC Berkeley en Stanford beschreven 150 paren deelnemers tangrams: vormen zonder bestaande naam. Paren bedachten samen namen voor één vorm uit een groepje van drie gelijkende vormen. Daarna beschreef iedereen de oorspronkelijke vormen opnieuw, apart van elkaar. Partners beschreven nu ook de niet-besproken vormen meer op elkaar lijkend.\n\nHet effect was klein en mogelijk van korte duur, en gold vooral voor moeilijk te beschrijven vormen.",
+      "kern": "Een gedeelde afspraak over een woord kan veranderen hoe twee mensen vergelijkbare dingen zien.",
+      "bron": {
+        "titel": "How Made-Up Words Help Us Understand Each Other",
+        "url": "https://nautil.us/how-made-up-words-help-us-understand-each-other-1287287",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Tangram",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tangram_set_00.jpg/1280px-Tangram_set_00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Nevit Dilmen · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Tangram_set_00.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "wiskunde",
+        "eerlijkheid",
+        "algoritmen"
+      ],
+      "titel": "Eerlijk verdelen kan wiskundig onmogelijk zijn",
+      "tekst": "Hoe verdeel je goederen zonder dat iemand een ander benijdt? Een veelbestudeerde maatstaf heet EFX (envy-freeness up to any one item), en jarenlang vermoedden veel onderzoekers dat die altijd haalbaar is. Kurt Mehlhorn (Max Planck Institute for Informatics) vertaalde de vraag naar een logisch satisfiability-probleem. Bij drie personen en zes goederen kostte het rekenwerk 30 seconden, bij zeven goederen tweeënhalve dag, en bij acht goederen vond de solver na een half uur een tegenvoorbeeld.\n\nBij additieve waarderingen is zo'n tegenvoorbeeld nog niet gevonden.",
+      "kern": "Soms bestaat de eerlijke verdeling die we zoeken gewoon niet, en dat valt te bewijzen.",
+      "bron": {
+        "titel": "With a Counterexample, Mathematicians Show That It's an Unfair World",
+        "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Fair division",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Cake_cutting_division.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Smart Servier, edited by Belbury · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cake_cutting_division.png"
+      }
+    },
+    {
+      "id": "2026-12-03-05",
+      "pijler": "geschiedenis",
+      "tags": [
+        "boeddhisme",
+        "japan",
+        "filosofie"
+      ],
+      "titel": "Kūkai en de tien trappen van de geest",
+      "tekst": "Keizer Junna vroeg elke boeddhistische school om een inleidende verhandeling. Kūkai (774–835) leverde eerst een werk in tien delen, voltooid in 830, maar dat was voor de keizer te moeilijk. Daarom schreef hij het beknoptere Hizō hōyaku. Daarin lopen tien stadia van de geest van het dierlijke begeren, de 'geest van de geit', tot het esoterische boeddhisme, dat volgens hem het meest omvattende perspectief biedt. Andere scholen krijgen een plek in het schema als voorlopige waarheid.\n\nKūkai stichtte Shingon, 'het woord van de waarheid', en in 816 een klooster op de berg Kōya.",
+      "kern": "Kūkai ordende alle leerstellingen als trappen, waarbij elke lagere stap een voorlopige waarheid blijft.",
+      "bron": {
+        "titel": "Kūkai",
+        "url": "https://plato.stanford.edu/entries/kukai/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Kūkai",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Eight_Patriarchs_of_the_Shingon_Sect_of_Buddhism_Kukai_Cropped.jpg/1280px-Eight_Patriarchs_of_the_Shingon_Sect_of_Buddhism_Kukai_Cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Unknown author · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Eight_Patriarchs_of_the_Shingon_Sect_of_Buddhism_Kukai_Cropped.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-06",
+      "pijler": "wetenschap",
+      "tags": [
+        "biomechanica",
+        "biologie",
+        "materialen"
+      ],
+      "titel": "De eierschaal is gebouwd om te breken",
+      "tekst": "Een eierschaal moet waterdicht en toch gasdoorlatend zijn, sterk genoeg voor een broedende moeder en zwak genoeg voor een kuiken. Daarom is de schaal volgens een studie in Nature 'built to break'. Het geheim zit deels in het dunne membraan aan de binnenkant, dat het ei heel houdt als de schaal van buitenaf barst. Calciumkegeltjes (mamillary cones) verdelen de spanning en laten scheuren van het kuiken zich verspreiden. Een perfecte hechting tussen schaal en membraan zou volgens Ling Li (University of Pennsylvania) niet per se beter zijn.",
+      "kern": "Een sterk materiaal hoeft niet onbreekbaar te zijn: de eierschaal is juist ontworpen om op het juiste moment te bezwijken.",
+      "bron": {
+        "titel": "The Engineering Marvels of the Perfectly Imperfect Eggshell",
+        "url": "https://nautil.us/the-engineering-marvels-of-the-perfectly-imperfect-eggshell-1287281",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Eggshell",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Egg-rmh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "onbekend · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Egg-rmh.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-07",
+      "pijler": "denken",
+      "tags": [
+        "informatica",
+        "kunstmatige-intelligentie",
+        "denkmodellen"
+      ],
+      "titel": "Programmeren bestond al vóór code",
+      "tekst": "Een citaat uit 1954 wordt aan John von Neumann toegeschreven: waarom zou je meer willen dan machinetaal? Ook later vonden oudere programmeurs dat talen zonder geheugenbeheer geen 'echt' programmeren waren. Samuel Arbesman betoogt dat programmeren altijd draaide om één ding: ideeën van mens naar machine brengen, met zo min mogelijk kloof tussen wat je wilt en wat de machine doet. Eerst waren dat schakelaars, kabels en ponskaarten, daarna talen op steeds grotere afstand van de hardware. AI is volgens hem de volgende verschuiving, niet het einde van het vak.",
+      "kern": "Het gereedschap van programmeurs verandert voortdurend, maar het doel blijft ideeën overbrengen aan een machine.",
+      "bron": {
+        "titel": "Programming existed before code. It will survive AI too",
+        "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "ENIAC",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/ENIAC_at_Moore_School_of_Electrical_Engineering_%282026-09-21%29.webp/1280px-ENIAC_at_Moore_School_of_Electrical_Engineering_%282026-09-21%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Logg Tandy · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:ENIAC_at_Moore_School_of_Electrical_Engineering_(2026-09-21).webp"
+      }
+    },
+    {
+      "id": "2026-12-03-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "natuurkunde",
+        "wetenschapsgeschiedenis",
+        "fotografie"
+      ],
+      "titel": "Ernst Mach en de foto van een knal",
+      "tekst": "In 1887 publiceerde Ernst Mach met Peter Salcher foto's van de luchtkegel rond een projectiel, gemaakt met een Toepler-schlierenopstelling. Ze noemden het verschijnsel 'head wave'; later kregen het Mach-getal, de Machkegel en de Machhoek zijn naam. Zijn denken reikte verder: in 1883 definieerde hij massa via wederzijdse versnellingen en achtte absolute ruimte overbodig. Einstein noemde hem in 1916 een voorloper van de relativiteitstheorie. Machs principe kreeg later een eigen leven, hoewel Mach veel moderne lezingen volgens de Stanford Encyclopedia waarschijnlijk zou hebben verworpen.",
+      "kern": "Mach liet zien dat je een onzichtbaar verschijnsel eerst zichtbaar moet maken, en dat ruimte en traagheid relatief zijn.",
+      "bron": {
+        "titel": "Ernst Mach",
+        "url": "https://plato.stanford.edu/entries/ernst-mach/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Ernst Mach",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ernst_Mach_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Heliogravüre by H. F. Jütte, Leipzig; Scanned, image proces… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Ernst_Mach_01.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-09",
+      "pijler": "wetenschap",
+      "tags": [
+        "stedenbouw",
+        "water",
+        "klimaatadaptatie"
+      ],
+      "titel": "Een stad die regen vasthoudt als een spons",
+      "tekst": "Jaarlijks valt zo'n 850 liter regen per vierkante meter, maar steeds geconcentreerder in korte buien: vraag en aanbod sluiten niet aan. Daarom moet de stad volgens NEMO Kennislink 'een spons worden': water opslaan bij regen en vrijgeven in droge tijden. Het parkeerterrein BuildinG in Groningen bergt tot 1,2 miljoen liter. Een stoep van kratten houdt 130 liter per vierkante meter vast, en sedumdaken houden water vast in ongeveer tien centimeter substraat, waarna planten het laten verdampen.",
+      "kern": "Een klimaatbestendige stad slaat regenwater op waar het valt, in plaats van het zo snel mogelijk af te voeren.",
+      "bron": {
+        "titel": "De stad als reuzenspons",
+        "url": "https://nemokennislink.nl/publicaties/de-stad-als-reuzenspons/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "sedum green roof",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Green_roof_tray.jpg/1280px-Green_roof_tray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Skasnl - groendakmaterialen.nl · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Green_roof_tray.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-10",
+      "pijler": "denken",
+      "tags": [
+        "dierlijke-cognitie",
+        "filosofie",
+        "geheugen"
+      ],
+      "titel": "Kunnen dieren denken aan wat niet voor hun neus ligt?",
+      "tekst": "Scrub jays verstoppen pinda's en wormen, maar wormen bederven. In experimenten van Clayton en Dickinson (1998, 1999) zochten de vogels na 4 uur eerst naar wormen en na 124 uur eerst naar pinda's, alsof ze wisten wat ze waar en wanneer hadden verstopt. Raby e.a. (2007) toonden dat jays meer voedsel verstoppen op plekken waar ze 's ochtends geen ontbijt krijgen, wat op vooruitdenken wijst.\n\nDe Stanford Encyclopedia benadrukt dat het antwoord afhangt van wat je 'denken' noemt; of dieren echt los van het hier en nu denken, blijft omstreden.",
+      "kern": "Of dieren denken, hangt af van hoe je denken definieert, en experimenten dwingen tot preciezere definities.",
+      "bron": {
+        "titel": "Animal Thought",
+        "url": "https://plato.stanford.edu/entries/animal-thought/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "California scrub jay",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/California_Scrub_Jay%2C_Richmond%2C_Contra_Costa%2C_California_%2830644196597%29.jpg/1280px-California_Scrub_Jay%2C_Richmond%2C_Contra_Costa%2C_California_%2830644196597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Becky Matsubara from El Sobrante, California · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:California_Scrub_Jay,_Richmond,_Contra_Costa,_California_(30644196597).jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "dante",
+        "middeleeuwen",
+        "filosofie"
+      ],
+      "titel": "Dante in ballingschap: filosofie voor leken",
+      "tekst": "In 1301 verbande de partij van de Zwarten, gesteund door paus Bonifatius VIII, de Witten uit Florence, onder wie Dante. Hij keerde nooit terug en stierf in 1321 in Ravenna. In ballingschap bracht hij klassiek en scholastiek denken naar leken in de volkstaal. Zijn Convivio was bedoeld als banket van veertien gerechten, maar bleef steken bij vier verhandelingen. In de Monarchia onderscheidt hij twee doelen: aards geluk via de filosofie en eeuwig geluk via het geloof. In De vulgari eloquentia schrijft hij dat de hele wereld een vaderland is.",
+      "kern": "Dante maakte van zijn ballingschap een project: filosofie begrijpelijk maken voor wie geen Latijn las.",
+      "bron": {
+        "titel": "Dante Alighieri",
+        "url": "https://plato.stanford.edu/entries/dante/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Dante Alighieri",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bargello_-_Kapelle_Fresko_2a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Wolfgang Sauber · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bargello_-_Kapelle_Fresko_2a.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-12",
+      "pijler": "wetenschap",
+      "tags": [
+        "zwarte-gaten",
+        "zwaartekrachtgolven",
+        "astronomie"
+      ],
+      "titel": "Zwarte gaten zijn niet willekeurig verdeeld",
+      "tekst": "Sinds de eerste zwaartekrachtgolf in 2015 zijn zoveel fusies van zwarte gaten waargenomen dat astronomen populaties kunnen bestuderen. Catalogus GWTC-5.0 bevat 390 kandidaten, waarvan 161 nieuw; voor populatiestudies gebruikten de onderzoekers de 267 meest significante. Het hoofdresultaat, schrijft Vivien Raymond (Cardiff University): massa en spin zijn niet willekeurig verdeeld. Ongeveer driekwart van de fusies heeft een zwaarste zwart gat van circa 8 tot 15 zonnemassa's. Een spin rond 0,7 past bij zwarte gaten die zelf uit eerdere fusies zijn ontstaan.",
+      "kern": "Met honderden fusies verschuift de vraag van losse zwarte gaten naar de statistiek van hele populaties.",
+      "bron": {
+        "titel": "Hundreds of black holes are revealing secrets of the universe",
+        "url": "https://theconversation.com/hundreds-of-black-holes-are-revealing-secrets-of-the-universe-294531",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "LIGO",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/LLO_Control_Room.jpg/1280px-LLO_Control_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Amber Stuver · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:LLO_Control_Room.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "stadsbomen",
+        "stedenbouw",
+        "groen"
+      ],
+      "titel": "Waarom stadsbomen jong sterven, en wat daaraan te doen is",
+      "tekst": "Doodsoorzaak nummer één van de stadsboom is de kettingzaag, schrijft NEMO Kennislink: straten worden na ongeveer dertig jaar vernieuwd en de bomen gaan eraan. Op de Grote Markt in Groningen staan sinds 2023 35 bomen van zo'n veertig jaar oud boven een ondergronds systeem: een laag kratten, 70 tot 90 centimeter grond voor de wortels en een kratlaag die regenwater van daken vasthoudt. Sensoren meten vocht en zuurstof. Het doel: bomen die tweehonderd jaar oud worden.",
+      "kern": "Een stadsboom haalt zijn pensioen pas met genoeg ondergrondse ruimte, water en zuurstof.",
+      "bron": {
+        "titel": "Hoe de stadsboom weer de oude wordt",
+        "url": "https://nemokennislink.nl/publicaties/hoe-de-stadsboom-weer-de-oude-wordt/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "city street tree",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sch%C3%B6nwald_im_Schwarzwald%2C_Escheckstra%C3%9Fe_--_2025_--_0147.jpg/1280px-Sch%C3%B6nwald_im_Schwarzwald%2C_Escheckstra%C3%9Fe_--_2025_--_0147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6nwald_im_Schwarzwald,_Escheckstra%C3%9Fe_--_2025_--_0147.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "gezondheid",
+        "hitte",
+        "fysiologie"
+      ],
+      "titel": "Hitte kan doden, maar ook sterker maken",
+      "tekst": "Een Europese hittegolf kostte in één week in juni volgens de WHO ongeveer 10.650 extra levens. Toch onderzoeken wetenschappers beheerste hitte als medicijn. Volgens Nautilus verwijdt warmte de bloedvaten, wat de bloeddruk verlaagt, en activeren hittesjokeiwitten het immuunsysteem. Cardioloog Jari Laukkanen vond in 2017 meer dan 60 procent minder alzheimer over 20 jaar bij 4 tot 7 saunabeurten per week.\n\nDe verbanden met dementie, depressie en Lyme zijn echter voorlopig of omstreden.",
+      "kern": "Kortdurende, beheerste hitte kan het lichaam trainen, maar het bewijs voor veel beloofde effecten is nog dun.",
+      "bron": {
+        "titel": "Heat Can Kill. It Can Also Heal",
+        "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Sauna",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sauna_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Bleiglass~enwiki · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Sauna_2.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "strategie",
+        "china",
+        "spionage"
+      ],
+      "titel": "Het schoonheidsstratagem: een oud Chinees machtsmiddel",
+      "tekst": "Meiren ji, 'het schoonheidsstratagem', is de 31e van de Zesendertig strategemen. Volgens het artikel stuurde Yue in de vijfde eeuw v.Chr. de vrouwen Xi Shi en Zheng Dan naar Fuchai van Wu; in 473 v.Chr. veroverde Yue Wu, al noemt de auteur de rol van Xi Shi onduidelijk. In de roman Romance of the Three Kingdoms zet Wang Yun Diaochan in om Dong Zhuo en diens ondergeschikte tegen elkaar op te zetten.\n\nLinggong Kong (Auburn University) waarschuwt dat strategisch belang op zich geen spionageoperatie bewijst.",
+      "kern": "Oude strategieën leven voort als verhaal, maar een bekend patroon is nog geen bewijs.",
+      "bron": {
+        "titel": "From ancient Asia to the AI age: Has China's 'beauty stratagem' found a new victim in Nvidia's Jensen Huang?",
+        "url": "https://theconversation.com/from-ancient-asia-to-the-ai-age-has-chinas-beauty-stratagem-found-a-new-victim-in-nvidias-jensen-huang-296393",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Xi Shi",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%E7%95%AB%E9%BA%97%E7%8F%A0%E8%90%83%E7%A7%80_Gathering_Gems_of_Beauty_%28%E5%90%B3%E8%A5%BF%E6%96%BD%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Identified as He Dazi (赫達資) · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:%E7%95%AB%E9%BA%97%E7%8F%A0%E8%90%83%E7%A7%80_Gathering_Gems_of_Beauty_(%E5%90%B3%E8%A5%BF%E6%96%BD)_2.jpg"
+      }
+    }
+  ]
+}
