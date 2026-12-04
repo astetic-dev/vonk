@@ -1,0 +1,408 @@
+{
+  "datum": "2026-12-04",
+  "kaarten": [
+    {
+      "id": "2026-12-04-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "zwaartekracht",
+        "zwarte-gaten",
+        "holografisch-principe",
+        "natuurkunde"
+      ],
+      "titel": "Het heelal als hologram: de inhoud staat op de rand",
+      "tekst": "Alles wat er in een doos gebeurt, zou je kunnen aflezen aan het oppervlak. Dat is het holografisch principe, en volgens Charlie Wood in Quanta het meest diepgaande voorstel in de theoretische natuurkunde van de afgelopen dertig jaar. Het begon in de jaren zeventig, toen Jacob Bekenstein en Stephen Hawking vonden dat de entropie van een zwart gat meegroeit met zijn oppervlak, niet met zijn volume. Zwaartekracht helpt mee: massa is altijd positief en kan zich dus niet wegmiddelen zoals plus en min bij elektrische lading.\n\nOf ons eigen heelal holografisch is, blijft omstreden.",
+      "kern": "Omdat massa nooit negatief is, kan het oppervlak van een gebied in principe verraden wat erbinnen zit.",
+      "bron": {
+        "titel": "Gravity Seems Holographic. What Does That Mean for Reality?",
+        "url": "https://www.quantamagazine.org/gravity-seems-holographic-what-does-that-mean-for-reality-20260925/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Black hole",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Black_hole_-_Messier_87_crop_max_res.jpg/1280px-Black_hole_-_Messier_87_crop_max_res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Event Horizon Telescope, uploader cropped and converted TIF… · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-02",
+      "pijler": "denken",
+      "tags": [
+        "statistiek",
+        "cognitieve-bias",
+        "besluitvorming"
+      ],
+      "titel": "Waarom de zwakste spelers vanzelf beter lijken te worden",
+      "tekst": "Een trainer stopt de zwakst presterende spelers in een extra programma, en hun scores stijgen. Succes? Niet per se. Een extreem slechte meting is deels toeval, en toeval valt de volgende keer meestal milder uit. Dat heet regressie naar het gemiddelde, een idee dat Francis Galton uitwerkte. Daniel Kahneman zag dezelfde val bij een officier van de Israëlische luchtmacht, die concludeerde dat lof schaadt en kritiek helpt. Zijn chalk-oefening liet zien dat extreme eerste pogingen vanzelf worden gevolgd door minder extreme. Wie een ingreep wil beoordelen, heeft een controlegroep nodig.",
+      "kern": "Na een extreme uitslag volgt meestal een gewonere, ook zonder dat iemand ingrijpt.",
+      "bron": {
+        "titel": "Regression Toward the Mean: An Introduction with Examples",
+        "url": "https://fs.blog/regression-to-the-mean/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Francis Galton",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Francis_Galton_1850s.jpg/1280px-Francis_Galton_1850s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "not stated · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Francis_Galton_1850s.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "scheepvaart",
+        "prehistorie",
+        "indonesie"
+      ],
+      "titel": "Wallaby's aan boord, 42.000 jaar geleden",
+      "tekst": "Op Fordata, een van de Tanimbar-eilanden in Indonesië, vonden archeologen botresten van twee wallabysoorten, eerst aangezien voor geit. Ze zijn zo'n 42.000 jaar oud, waarmee het oudst bekende dierentransport over zee ongeveer 20.000 jaar verder terug in de tijd schuift. De dichtstbijzijnde populatie op het vasteland leeft zo'n 100 kilometer over open water, en wallaby's staan niet bekend als zwemmers. Onderzoekers denken dat mensen ze meenamen, mogelijk als voedsel. Een lagere zeespiegel kan de overtocht wel korter hebben gemaakt, en de vondst komt uit slechts één vierkante meter graafwerk.",
+      "kern": "Mensen waren mogelijk al 42.000 jaar geleden zeevaarders die levend voedsel meenamen.",
+      "bron": {
+        "titel": "People may have sailed the seas with wallabies in tow 42,000 years ago",
+        "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Agile wallaby",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Agile_Wallaby_pair_-_East_Point_Reserve.jpg/1280px-Agile_Wallaby_pair_-_East_Point_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "JJ Harrison (https://www.jjharrison.com.au/) · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Agile_Wallaby_pair_-_East_Point_Reserve.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "zwarte-gaten",
+        "sterrenkunde",
+        "gaia"
+      ],
+      "titel": "Een ster die rondjes draait om niets",
+      "tekst": "Een eenzame ster beweegt in de gegevens van de Gaia-telescoop in een rechte lijn over de hemel; een ster met een metgezel tekent lussen. Bij sommige sterren was geen metgezel te zien. Uit hun banen volgde dat de onzichtbare partner te zwaar was voor een gewone ster. Zo zijn nu 26 slapende zwarte gaten gevonden: ze geven geen röntgenstraling en maken geen zwaartekrachtsgolven. Het zwaarste weegt ongeveer 37 zonsmassa's. Het dichtstbijzijnde staat op zo'n 650 lichtjaar, met een kleine witte dwerg als partner.",
+      "kern": "Wat je niet ziet, verraadt zich door de baan van wat je wél ziet.",
+      "bron": {
+        "titel": "Gaia has now spotted 26 hidden black holes by tracking stars",
+        "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Gaia (spacecraft)",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Gaia_spacecraft.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "European Space Agency · CC BY-SA 3.0 igo · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Gaia_spacecraft.jpeg"
+      }
+    },
+    {
+      "id": "2026-12-04-05",
+      "pijler": "denken",
+      "tags": [
+        "cognitieve-bias",
+        "aandacht",
+        "psychologie"
+      ],
+      "titel": "Waarom een nieuw woord ineens overal opduikt",
+      "tekst": "Zodra je een zeldzaam woord hebt geleerd, lijkt het overal te staan. Dat is de frequentie-illusie, ook Baader–Meinhof-fenomeen genoemd. Die naam bedacht Terry Mullen in 1994 in een brief aan de St. Paul Pioneer Press, nadat hij de Duitse militante groep één keer had gehoord en haar daarna bleef tegenkomen. De term 'frequency illusion' komt van Stanford-taalkundige Arnold Zwicky, in 2005. De hoofdoorzaak is selectieve aandacht: wat je net hebt leren kennen, merk je op. Daarna werkt bevestigingsbias mee, want je zoekt bewijs dat het vaker voorkomt.",
+      "kern": "Iets lijkt vaker voor te komen omdat jij het nu opmerkt, niet omdat het toenam.",
+      "bron": {
+        "titel": "Frequency illusion",
+        "url": "https://en.wikipedia.org/wiki/Frequency_illusion",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-04-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "neolithicum",
+        "denemarken",
+        "rituelen"
+      ],
+      "titel": "Zure melk in Deense hunebedden",
+      "tekst": "Lone Claudi-Hansen (Universiteit van Kopenhagen) en Adam Cordes (Nationaal Museum van Denemarken) bekeken meer dan 300 aardewerken vaten uit neolithische ganggraven, nederzettingen en wetlands in Denemarken. Van de 31 vaten met sporen van corrosie kwamen er 29 uit ganggraven. Daarom denken ze dat daarin gefermenteerde stoffen zaten voor begrafenisrituelen. Ze maakten replica's en vulden die met melk, bier, azijn of mede. De putjes op het oude aardewerk leken het meest op de sporen van verse, ongepasteuriseerde melk.",
+      "kern": "Corrosiesporen op potten verraden wat de eerste boeren in hun graven zetten.",
+      "bron": {
+        "titel": "Fermented Dairy Products May Have Played a Role in Neolithic Rituals",
+        "url": "https://archaeology.org/news/2026/12/02/fermented-dairy-products-may-have-played-a-role-in-neolithic-rituals/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Neolithic pottery vessel",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Neolithic_Pottery_Vessels.jpg/1280px-Neolithic_Pottery_Vessels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Neolithic_Pottery_Vessels.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "water",
+        "onopgelost"
+      ],
+      "titel": "Bevriest heet water sneller dan koud?",
+      "tekst": "In 1963 merkte de Tanzaniaanse scholier Erasto Mpemba tijdens een kooklles dat een warm ijsmengsel eerder bevroor dan een koud. Natuurkundige Denis Osborne testte het en ze publiceerden samen in 1969. Het idee is ouder: Aristoteles, Francis Bacon en Descartes beschreven al iets vergelijkbaars. Verklaringen zijn er genoeg, van onderkoeling tot opgeloste gassen, maar geen is bewezen. Sommige waterexperimenten vonden geen reproduceerbaar effect, en over de definitie zelf is men het oneens.",
+      "kern": "Een keukenverschijnsel waar natuurkundigen ruim zestig jaar later nog niet over uit zijn.",
+      "bron": {
+        "titel": "Mpemba effect",
+        "url": "https://en.wikipedia.org/wiki/Mpemba_effect",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Ice cream",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Steven Depolo · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-08",
+      "pijler": "denken",
+      "tags": [
+        "cognitieve-bias",
+        "onderzoek",
+        "wetenschapsfilosofie"
+      ],
+      "titel": "De dronkaard die zijn sleutels onder de lantaarn zoekt",
+      "tekst": "Een agent vindt een dronken man onder een lantaarnpaal en vraagt wat hij kwijt is. Zijn sleutels. Verloor hij ze hier? Nee, in het park, maar hier is het licht. Dit is het lantaarnpaaleffect: je zoekt waar het makkelijk kijken is. Een oude versie gaat over Nasreddin, die een ring verliest in een donkere kamer maar op de binnenplaats zoekt omdat daar 'veel meer licht' is. Abraham Kaplan noemde het in 1964 'het principe van de dronkaardszoektocht'. Noam Chomsky gebruikte het verhaal om te zeggen dat wetenschap geen andere keus heeft.",
+      "kern": "Wat je meet of onderzoekt, wordt vaak bepaald door waar het licht is, niet door waar het antwoord ligt.",
+      "bron": {
+        "titel": "Streetlight effect",
+        "url": "https://en.wikipedia.org/wiki/Streetlight_effect",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Streetlight effect",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Lamppost_and_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Michiel Jelijs · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Lamppost_and_tree.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "stoicisme",
+        "oude-grieken"
+      ],
+      "titel": "Een ei, een veld en de stoïcijnse filosofie",
+      "tekst": "De stoïcijnen zagen filosofie als één geheel en kozen er beelden voor. Volgens Diogenes Laërtius vergeleken ze haar met een ei: logica is de schil, ethiek wat daarna komt, natuurkunde het binnenste. Of met een vruchtbaar veld: de omheining is logica, de vrucht ethiek, de grond en bomen natuurkunde. Beide beelden maken ethiek tot het doel en de rest tot voorwaarde. Ook Chrysippus gebruikte een beeld, van cilinder en kegel: een indruk van buiten zet iets in gang, maar de reactie van de geest telt, want instemming ligt volgens hem 'in onze macht'.",
+      "kern": "Voor de stoïcijnen dient alle kennis het goede leven, en de reactie op indrukken ligt bij ons.",
+      "bron": {
+        "titel": "Stoicism",
+        "url": "https://plato.stanford.edu/entries/stoicism/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Chrysippus",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Chrysippos_BM_1846.jpg/1280px-Chrysippos_BM_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Unknown artist · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Chrysippos_BM_1846.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "stedenbouw",
+        "klimaat",
+        "hitte"
+      ],
+      "titel": "Waarom een stad met alleen bomen niet koel wordt",
+      "tekst": "Op de Oosterdokskade in Amsterdam loopt de gevoelstemperatuur in de zomer gemakkelijk boven de 35 graden. Bomen helpen, want bladeren verdampen water en dat kost energie die aan de omgeving wordt onttrokken; een volwassen populier verdampt tot 1500 liter per dag. Maar bomen kunnen niet overal staan, en te veel bomen in een straat kunnen de hitte juist laten hangen. Onder schaduwmakers zoals pergola's is de gevoelstemperatuur volgens eerste metingen tien tot vijftien graden lager dan in de zon. Grachten en vijvers doen vrijwel niets; vernevelaars werken beter.",
+      "kern": "Verkoeling in de stad komt van schaduw en verdamping, en daar zijn meer wegen naartoe dan bomen.",
+      "bron": {
+        "titel": "Een koele stad om van te watertanden",
+        "url": "https://nemokennislink.nl/publicaties/een-koele-stad-om-van-te-watertanden/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "pergola shade street",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Pergola%2C_Thornes_Park%2C_Wakefield%2C_West_Yorkshire_-_geograph.org.uk_-_969193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Mike Kirby · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Pergola,_Thornes_Park,_Wakefield,_West_Yorkshire_-_geograph.org.uk_-_969193.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-11",
+      "pijler": "denken",
+      "tags": [
+        "informatica",
+        "wetenschapsfilosofie",
+        "algoritmen"
+      ],
+      "titel": "Heeft informatica eigenlijk computers nodig?",
+      "tekst": "'Informatica gaat net zo weinig over computers als sterrenkunde over telescopen,' zei Dijkstra. In 1967 antwoordden Newell, Perlis en Simon in Science: er bestaan computers, dus is informatica de studie van computers. Ben Brubaker laat in Quanta zien dat beide kampen een punt hebben. Turings machine uit 1937 kwam voort uit de grondslagen van de wiskunde, niet uit het bouwen van apparaten. Maar de vraag waarom sommige problemen snelle algoritmen hebben en andere niet, werd pas aantrekkelijk toen onderzoekers in de jaren zestig met echte computers speelden. Dat werk ligt onder moderne encryptie.",
+      "kern": "Theorie en machine voeden elkaar: veel vragen waren nooit gesteld zonder echte computers.",
+      "bron": {
+        "titel": "Does Computer Science Need Computers?",
+        "url": "https://www.quantamagazine.org/does-computer-science-need-computers-20260828/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Edsger W. Dijkstra",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Edsger_Wybe_Dijkstra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Hamilton Richards · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Edsger_Wybe_Dijkstra.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "geneeskunde",
+        "japan",
+        "archeologie",
+        "paleis"
+      ],
+      "titel": "De artsen van de keizer woonden naast hem",
+      "tekst": "Heiankyo, het huidige Kyoto, was van 794 tot 1185 de hoofdstad van Japan. Op het terrein van het Heiankyu-paleis hebben archeologen Anpukuden Hall geïdentificeerd, de verblijfplaats van de hofartsen. Zij woonden binnen de Dairi, de woning van de keizer, om hem te kunnen behandelen. Een met steen beklede greppel voerde regenwater van de hal af toen het paleis in 960 werd herbouwd. De Dairi brandde vele malen af, dus de vondst geeft aanknopingspunten voor de bouwgeschiedenis.",
+      "kern": "Zelfs de gezondheidszorg van een keizer had een vaste plek in de plattegrond van het paleis.",
+      "bron": {
+        "titel": "Physicians’ Quarters Identified in Japanese Imperial Palace",
+        "url": "https://archaeology.org/news/2026/12/01/physicians-quarters-identified-in-japanese-imperial-palace/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Heian Shrine Kyoto",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Heian_Shrine_Garden%2C_Kyoto%2C_Japan%2C_20240820_0946_4928.jpg/1280px-Heian_Shrine_Garden%2C_Kyoto%2C_Japan%2C_20240820_0946_4928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Jakub Hałun · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Heian_Shrine_Garden,_Kyoto,_Japan,_20240820_0946_4928.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "wiskunde",
+        "complexiteit"
+      ],
+      "titel": "Racen tegen de machine om een wiskundig bewijs",
+      "tekst": "Op 11 september 2026 kreeg informaticus Dor Minzer (MIT) een appje: OpenAI zou het unique-games-vermoeden hebben bewezen. Zijn team met promovendi Yumou Fei en Shuo Wang plaatste drie dagen later een paper van 95 pagina's over een verwant vermoeden, 'wiskundig compleet' maar niet gepolijst. Het leidt tot een harde grens: voor 3-kleurbare grafen blijft kleuren in het slechtste geval moeilijk, hoeveel extra kleuren je ook toestaat. Op 6 oktober meldde OpenAI inderdaad een bewijs. Minzer vreest dat AI het leren van mislukken wegneemt.",
+      "kern": "Wie door AI wordt ingehaald, verliest niet alleen de eer maar ook het leerproces van het mislukken.",
+      "bron": {
+        "titel": "As AI Closed In on 'Unique Games' Proof, Researchers Raced to Beat the Machines",
+        "url": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Graph coloring",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Petersen_graph_3-coloring.svg/1280px-Petersen_graph_3-coloring.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "onbekend · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Petersen_graph_3-coloring.svg"
+      }
+    },
+    {
+      "id": "2026-12-04-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "malaria",
+        "evolutie",
+        "geneeskunde"
+      ],
+      "titel": "Een oud malariamedicijn werkt misschien weer",
+      "tekst": "Soms verliest resistentie het van de natuur. Chloroquine wordt in Ghana al zo'n twintig jaar niet meer voorgeschreven, en nu lijken parasieten uit 2018 tot 2023 weer gevoelig: slechts 1,3 procent van ruim duizend geteste malariaparasieten droeg resistentiemarkers. Resistentie kost de parasiet kracht, dus zonder het medicijn winnen gevoelige parasieten het over generaties. Dat kan chloroquine bruikbaar maken als artemisinine-resistentie oprukt. Eerst moet wel bevestigd worden dat de parasieten echt gevoelig zijn, en de jeuk als bijwerking moet opgelost worden.",
+      "kern": "Resistentie heeft een prijs, en zonder het medicijn kan die prijs de parasiet weer opbreken.",
+      "bron": {
+        "titel": "An old weapon against malaria might work again",
+        "url": "https://www.sciencenews.org/article/chloroquine-malaria-drug-artemisinin",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Plasmodium falciparum",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Plasmodium_falciparum_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Photo Credit: Content Providers(s): CDC/Dr. Mae Melvin Tran… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_01.png"
+      }
+    },
+    {
+      "id": "2026-12-04-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "indonesie",
+        "identiteit"
+      ],
+      "titel": "Tanden trekken als teken van wie je bent",
+      "tekst": "Vier skeletten uit het grafveld Kolana op het Indonesische eiland Alor, uit de periode 1700 tot 300 v.Chr., misten allemaal de bovenste hoektanden en twee bovenste snijtanden; de middelste voortanden stonden er nog. De kassen waren geheeld zonder ziekteverschijnselen, dus de gezonde tanden zijn bij leven getrokken. Pratiwi Yuwono (Southern Cross University) denkt dat het een bewuste keuze was om identiteit te tonen, mogelijk gekoppeld aan afstamming, clan of status. Bij één vrouw waren de overgebleven tanden verkleurd, waarschijnlijk door betelnoot.",
+      "kern": "Een lichaam kan een identiteitskaart zijn, ook zonder schrift.",
+      "bron": {
+        "titel": "Teeth Removal May Have Marked Status of Ancient Indonesians",
+        "url": "https://archaeology.org/news/2026/12/03/teeth-removal-may-have-marked-status-of-ancient-indonesians/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "Alor island Indonesia",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/A_Mosque_in_Alor_Island_-_panoramio.jpg/1280px-A_Mosque_in_Alor_Island_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Herman Darnel Ibrahi… · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:A_Mosque_in_Alor_Island_-_panoramio.jpg"
+      }
+    }
+  ]
+}
