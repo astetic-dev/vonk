@@ -1,0 +1,395 @@
+{
+  "datum": "2026-12-05",
+  "kaarten": [
+    {
+      "id": "2026-12-05-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "insecten",
+        "kou-aanpassing"
+      ],
+      "titel": "Sneeuwvliegen rennen door de kou en amputeren hun bevroren poot",
+      "tekst": "Bij ongeveer −8 °C bevriezen sneeuwvliegen, en toch rennen ze over de sneeuw. Raakt een been bevroren, dan amputeren ze het zelf, zodat het ijs zich niet door het lichaam verspreidt.\n\nOnderzoekers vonden genen voor eiwitten die lijken op de antivriesstoffen van Antarctische vissen, volgens het artikel soms tot 100 keer krachtiger. Het bewijs is voorlopig: een bioloog zegt dat niet is aangetoond dat het echt antivriesproteïnen zijn.",
+      "kern": "Overleven in de kou draait hier om blijven bewegen waar andere insecten stilvallen, niet om de kou beter verdragen.",
+      "bron": {
+        "titel": "They Should Be Dead: How Snow Insects Survive Freezing Temps",
+        "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "snow fly insect",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2018-01-10_unidentified_snow_fly_1.jpg/1280px-2018-01-10_unidentified_snow_fly_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Zinnmann · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:2018-01-10_unidentified_snow_fly_1.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-02",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "visserij",
+        "voeding"
+      ],
+      "titel": "44.000 jaar tonijnvissen: van Timor tot industrie",
+      "tekst": "Het vroegste bewijs van tonijnvisserij is 44.000 jaar oud en komt van Timor. Speervissen werden ongeveer 10.000 jaar geleden gegeten. Tussen 8.800 en 5.500 jaar geleden schoot het aantal tonijnvindplaatsen in Middellandse Zee, Noord-Atlantische Oceaan en Scandinavië omhoog.\n\nEen PNAS-studie onder leiding van Smithsonian-antropologen schat de totale vangst door de eeuwen in het meest bevist gebied op ruwweg 6.000 ton. Nu is de jaarlijkse tonijnvangst 5 miljoen ton. Torben Rick: \"The industrial fishery came in hot and heavy about 100 to 150 years ago.\"",
+      "kern": "Mensen vissen al tienduizenden jaren op tonijn, maar de industriële schaal van de laatste eeuw is een breuk.",
+      "bron": {
+        "titel": "How Big-Game Fishing Changed Across the Millenia",
+        "url": "https://nautil.us/how-big-game-fishing-changed-across-the-millenia-1287265",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Tuna",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Tuna_assortment.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "NOAA · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Tuna_assortment.png"
+      }
+    },
+    {
+      "id": "2026-12-05-03",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "ecologie",
+        "poolgebieden"
+      ],
+      "titel": "Een vastgevroren schip toont hoe leven de poolnacht overleeft",
+      "tekst": "Voor de MOSAiC-expeditie van 2019 liet een Duitse ijsbreker zich vastvriezen in het Noordpoolijs en meedrijven. Een onderwatervoertuig schepte bijna een jaar lang dieren uit het water, zo'n negen meter onder het ijs.\n\nVerrassing: ook midden in de winter bleven veel meer zooplanktonorganismen onder het ijs dan verwacht. Het habitat wisselt van functie: in de winter vooral toevluchtsoord, in de herfst voedselgebied, in de lente kraamkamer.",
+      "kern": "Onder het zee-ijs is de poolnacht geen leegte, maar een seizoen waarin het ijs een toevluchtsoord is.",
+      "bron": {
+        "titel": "Scientists Freeze a Ship into an Ice Floe to Find Out How Life Survives the Polar Night",
+        "url": "https://nautil.us/scientists-freeze-a-ship-into-an-ice-floe-to-find-out-how-life-survives-the-polar-night-1287371",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "MOSAiC Expedition",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/MOSAiC_expedition_drift.png/1280px-MOSAiC_expedition_drift.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Evgenii Salganik · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:MOSAiC_expedition_drift.png"
+      }
+    },
+    {
+      "id": "2026-12-05-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "natuurkunde",
+        "wetenschapsfilosofie"
+      ],
+      "titel": "Theoretisch natuurkundigen maken zich op voor AI",
+      "tekst": "Volgens Science News loste de beste AI-agent in een test 49 van de 50 theoretische natuurkundeproblemen op. Dixon en Liu rapporteerden in 2023 een berekening met acht loops; in september 2026 deed Claude er negen, met weinig menselijke input.\n\nNatuurkundigen zijn enthousiast én bezorgd. Meer dan 600 onderzoekers tekenden een brief voor open publicatie van AI-resultaten. Hell: \"one cannot call it a discovery before the proof is verified\". Cheng: als rekenwerk minder schaars wordt, worden \"taste and vision\" bepalend.",
+      "kern": "Als AI het rekenwerk overneemt, verschuift de schaarste in de natuurkunde naar smaak, visie en verificatie.",
+      "bron": {
+        "titel": "Theoretical physicists brace for AI's impact",
+        "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Theoretical physics",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-05-05",
+      "pijler": "geschiedenis",
+      "tags": [
+        "middeleeuwen",
+        "tradities",
+        "religie"
+      ],
+      "titel": "Drie beurzen door het raam: hoe Sinterklaas ontstond",
+      "tekst": "Volgens de legende gooide Sint-Nicolaas drie beurzen met geld door het raam om drie arme zusjes van de prostitutie te redden. Naar de overlevering werd hij rond 270 geboren in Patara en werd hij bisschop van Myra; hij stierf op 6 december 340.\n\nRond 1200 werd hij wijdverbreid vereerd. In de zestiende eeuw verdween hij in Nederland uit kerk en kunst, maar hij overleefde thuis en op markten, vooral in Amsterdam.",
+      "kern": "Een heilige die uit de kerk werd gezet, overleefde als feest in huis en op de markt.",
+      "bron": {
+        "titel": "De geschiedenis van Sint-Nicolaas",
+        "url": "https://nemokennislink.nl/publicaties/de-geschiedenis-van-sint-nicolaas/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Saint Nicholas",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Jaroslav_%C4%8Cerm%C3%A1k_%281831_-_1878%29_-_Sv._Mikul%C3%A1%C5%A1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Jaroslav Čermák · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Jaroslav_%C4%8Cerm%C3%A1k_(1831_-_1878)_-_Sv._Mikul%C3%A1%C5%A1_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-06",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "opvoeding",
+        "onderzoek"
+      ],
+      "titel": "Liegen tegen je kind hoeft niet altijd slecht te zijn",
+      "tekst": "Negen van de tien ouders zeggen weleens tegen hun kind te hebben gelogen. Rianne Kok (Erasmus Universiteit) onderzocht dat vijf jaar lang in het project Fami-LIES, met opnames thuis, vragenlijsten, interviews en labexperimenten.\n\nHaar conclusie: bedoeling en frequentie tellen zwaarder dan het liegen zelf. Kinderen ontdekken de waarheid over Sinterklaas rond zeven, acht jaar. Problemen ontstaan als liegen constant wordt, of als één grote leugen echte schade doet.",
+      "kern": "Niet de leugen zelf, maar de bedoeling en de frequentie bepalen of het een kind schaadt.",
+      "bron": {
+        "titel": "Liegen tegen je kind is niet altijd slecht",
+        "url": "https://nemokennislink.nl/publicaties/liegen-tegen-je-kind-is-niet-altijd-slecht/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "parent child talking",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-05-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "zonnestelsel",
+        "planeten"
+      ],
+      "titel": "Een tweede \"Planet X\" zou de rare banen voorbij Neptunus verklaren",
+      "tekst": "Meer dan 7.000 objecten zijn voorbij Neptunus ontdekt, en sommige banen passen niet bij de acht bekende planeten. Patryk Sofia Lykawka en collega's simuleerden 4,5 miljard jaar zonnestelsel. Het model dat het best past bij de verste, sterk gekantelde objecten bevat een planeet van één tot twee aardmassa's op meer dan 200 keer de afstand aarde-zon.\n\nCollega's zijn voorzichtig: het lost niet alles op, en hoe zo'n planeet daar kwam is een nieuwe vraag. Het Rubin Observatory kan zo'n 40.000 nieuwe objecten vinden.",
+      "kern": "Een hypothetische planeet wordt pas serieus als hij de verste banen verklaart en toetsbaar is.",
+      "bron": {
+        "titel": "Can a Planet X2 explain the oddities of the outer solar system?",
+        "url": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Planet Nine",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Planet_nine_artistic_plain.png/1280px-Planet_nine_artistic_plain.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "nagualdesign; Tom Ruen, background taken from File:ESO - Mi… · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Planet_nine_artistic_plain.png"
+      }
+    },
+    {
+      "id": "2026-12-05-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oude-grieken",
+        "oorlog",
+        "wiskunde"
+      ],
+      "titel": "Wiskunde bekijkt waarom Alexander Tyrus uiteindelijk innam",
+      "tekst": "Zeven maanden duurde in 332 v.Chr. het beleg van Tyrus. Een model in PLOS One kent drie spelers: twee legers en een neutrale bevolking die voorraden levert. Eisen leveren op korte termijn troepen op, maar \"excessive demands can erode local support and reduce future supplies\", zegt Sergiy Shelyag (Flinders University).\n\nVolgens het model stagneerde het beleg door gebrek aan marinecapaciteit. Schepen van Macedonische vazalstaten keerden het tij.",
+      "kern": "Een leger leeft van de steun van wie het voedt, en te veel eisen ondermijnen die steun.",
+      "bron": {
+        "titel": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
+        "url": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Siege of Tyre (332 BC)",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Alexander_Mosaic_detail_of_Alexander_the_Great_3x4_cropped.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320"
+      }
+    },
+    {
+      "id": "2026-12-05-09",
+      "pijler": "denken",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "creativiteit",
+        "leren"
+      ],
+      "titel": "Een AI zonder expertise bedenkt origineler ideeën",
+      "tekst": "Een preprint van Lila Sciences laat zien dat AI-modellen zonder expertise origineler ideeën genereren. Het team liet een model van 7 miljard parameters kennis vergeten, of trainde een kleiner model zonder data over het onderwerp. In tandhygiëne bedachten ze een \"tongue stone\" en een \"mouth-cleaning drone\".\n\nEen tweede model, de mentor, werkte de ideeën praktisch uit. De bevindingen zijn voorlopig: bij complexere domeinen deden de nieuwelingen het slechter.",
+      "kern": "Niet-weten kan nieuwe ideeën opleveren, mits iemand met kennis ze daarna praktisch maakt.",
+      "bron": {
+        "titel": "Can \"Beginner's Mind\" Help AI with Creativity?",
+        "url": "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "zen meditation",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kodo_Sawaki_Zazen.jpg/1280px-Kodo_Sawaki_Zazen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Kodo_Sawaki_Zazen.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "engineering",
+        "verkeer",
+        "veiligheid"
+      ],
+      "titel": "Waarom niet elk kruispunt een rotonde is",
+      "tekst": "Op een rotonde kun je per toeritarm met maar één ander voertuig in conflict komen, en de scherpe bocht dwingt ook wie rechtdoor rijdt af te remmen. Bij verkeerslichten gebeurt dat niet: wie door rood rijdt, doet dat op snelheid. SWOV noemt de rotonde nog altijd het veiligste kruispunttype.\n\nMaar bij drukke, scheef verdeelde stromen heeft een zijweg \"geen schijn van kans\", en bij bruggen of spoorwegen voorkomen lichten blokkades. In 2024 bouwde Noord-Brabant drie rotondes op de N264 terug naar verkeerslichten.",
+      "kern": "Rotondes veroorzaken veiligheid door afgedwongen lage snelheid, maar werken alleen als verkeersstromen enigszins in balans zijn.",
+      "bron": {
+        "titel": "Waarom is niet elk kruispunt een rotonde?",
+        "url": "https://nemokennislink.nl/publicaties/waarom-is-niet-elk-kruispunt-een-rotonde/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Roundabout",
+      "beeld": {
+        "url": "https://images.nemokennislink.nl/uploads/rotonde2.jpg?auto=format&crop=focalpoint&domain=images.nemokennislink.nl&fit=crop&fp-x=0.348&fp-y=0.49&h=532&ixlib=php-3.3.1&q=82&w=800",
+        "soort": "bron",
+        "credit": "Afbeelding: nemokennislink.nl",
+        "pagina": "https://nemokennislink.nl/publicaties/waarom-is-niet-elk-kruispunt-een-rotonde/"
+      }
+    },
+    {
+      "id": "2026-12-05-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "duitsland",
+        "politiek",
+        "geheugen"
+      ],
+      "titel": "Hoe de val van de Muur nog meestemt in Duitsland",
+      "tekst": "In 2019 interviewden twee videokunstenaars 26 mensen, allemaal geboren in 1975. Bij de hereniging waren ze 14. West-Duitsers ervoeren weinig verandering: \"For me, everything was fine before and everything is still fine.\" Een Oost-Berlijnse zei: \"I felt like I'd lost my footing.\"\n\nChristiane Bertram (Tübingen) wijst erop dat in het oosten meer dan 35 procent de AfD steunt, tegenover 20 procent in het westen. Het gevoel niet gehoord te worden kan daar volgens haar een belangrijke reden voor zijn.",
+      "kern": "Dezelfde gebeurtenis wordt verschillend beleefd, en dat verschil werkt door in politieke keuzes.",
+      "bron": {
+        "titel": "How the fall of the Berlin Wall shapes the way Germans vote today",
+        "url": "https://theconversation.com/how-the-fall-of-the-berlin-wall-shapes-the-way-germans-vote-today-296018",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Berlin Wall",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Berlinermauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Noir · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-12",
+      "pijler": "denken",
+      "tags": [
+        "bewustzijn",
+        "filosofie",
+        "psychologie"
+      ],
+      "titel": "Als het ik verdwijnt, blijft het bewustzijn over",
+      "tekst": "Webb Wright verloor als 18-jarige tijdens een aanval zijn zelfgevoel, terwijl bewustzijn bleef. Filosoof Thomas Metzinger stelt dat het ego geen vast gegeven is maar een representatie die het brein bouwt, een \"tunnel\" door de werkelijkheid.\n\nVeranderde bewustzijnstoestanden kunnen de wanden van die tunnel even zichtbaar maken. Metzingers MPE-project (2020) verzamelt daarom subjectieve verslagen. Hij waarschuwt wel dat ongecontroleerd gebruik schadelijk kan zijn.",
+      "kern": "Volgens Metzinger is het zelf een model dat het brein maakt, en soms is dat model even weg.",
+      "bron": {
+        "titel": "When I vanished",
+        "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Thomas Metzinger",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Thomas_Metzinger_2023_free.jpg/1280px-Thomas_Metzinger_2023_free.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Jumpilo · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Thomas_Metzinger_2023_free.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "geneeskunde",
+        "microbiologie"
+      ],
+      "titel": "Een stof uit diepzeebacteriën tegen de hersenetende amoebe",
+      "tekst": "Meer dan 97 procent van de mensen die besmet raken met de hersenetende amoebe Naegleria fowleri overlijdt binnen 18 dagen. Onderzoekers testten rutamycin B, een stof uit diepzeebacteriën, en vonden dat die in celexperimenten beter werkte dan de huidige standaardbehandeling.\n\nDe stof blokkeert het enzym ATP-synthase, de brandstofcentrale van de amoebe. Ze werkte binnen vier uur, tegenover 16 uur voor amfotericine B. Het gaat wel om proeven in een schaaltje, niet om patiënten.",
+      "kern": "Een stof die de energiecentrale van een parasiet uitschakelt, is een kans, maar nog geen behandeling.",
+      "bron": {
+        "titel": "A newfound compound may slow the rampage of a brain-eating amoeba",
+        "url": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Naegleria fowleri",
+      "beeld": {
+        "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/111926_AS_brain-eating-amoeba_main.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: sciencenews.org",
+        "pagina": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba"
+      }
+    },
+    {
+      "id": "2026-12-05-14",
+      "pijler": "denken",
+      "tags": [
+        "leiderschap",
+        "antropologie",
+        "psychologie"
+      ],
+      "titel": "Hoe vrouwen leiden: via prestige, zorg en bemiddeling",
+      "tekst": "Het ontbreken van vrouwen aan de top bewijst geen gebrek aan capaciteit, betoogt evolutionair antropoloog Zachary Garfield: leiderschap is gedefinieerd in termen die mannelijke trekken bevoordelen. Hij analyseerde meer dan 1.000 leiderbeschrijvingen uit 59 niet-industriële samenlevingen.\n\nOorlogscommando kwam bij bijna 1 op 10 mannelijke beschrijvingen voor en bij geen enkele vrouwelijke. Het organiseren van samenwerking kwam bij ongeveer een kwart van de vrouwelijke voor, twee keer zo vaak als bij mannen.",
+      "kern": "Leiderschap kent meer stijlen dan commando, en in crises waar medewerking nodig is, doen die ertoe.",
+      "bron": {
+        "titel": "Why don't voters elect women? Women do lead, and lead well",
+        "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Ellen Johnson Sirleaf",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-05-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "materialen",
+        "water"
+      ],
+      "titel": "Ijs bestaat in meer dan twintig vormen, en er komen er nog bij",
+      "tekst": "Sinds 1900 zijn meer dan 20 ijsfasen waargenomen. Ijs XXI herhaalt een patroon van 152 watermoleculen, ijs XXII zelfs van 304.\n\nWater onder druk springt volgens de stapregel van Ostwald niet direct naar de stabielste vorm, maar eerst naar de makkelijkst bereikbare, via tussenfasen. Zo ontstaan ingewikkelde structuren. In 2025 werd ook \"plastic\" ijs VII waargenomen, waarin moleculen op hun plek rondtollen. Simulaties suggereren dat er nog veel meer vormen zijn.",
+      "kern": "Water kiest onder druk de makkelijkst bereikbare vorm, niet de stabielste, en dat levert een verrassend aantal ijssoorten op.",
+      "bron": {
+        "titel": "Physicists Discover the Most Complex Forms of Ice Yet",
+        "url": "https://www.quantamagazine.org/physicists-discover-the-most-complex-forms-of-ice-yet-20260427/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "ice crystal macro",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Snowflake_macro_photography_1.jpg/1280px-Snowflake_macro_photography_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Alexey Kljatov · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Snowflake_macro_photography_1.jpg"
+      }
+    }
+  ]
+}
