@@ -1,0 +1,403 @@
+{
+  "datum": "2026-12-06",
+  "kaarten": [
+    {
+      "id": "2026-12-06-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "ruimtevaart",
+        "oorsprong-van-leven",
+        "scheikunde"
+      ],
+      "titel": "Een bouwsteen van DNA ontstond ook zonder leven",
+      "tekst": "Fosfoesters verbinden koolstof, zuurstof en fosfor en zitten in celmembranen, DNA, RNA en ATP, de energiemunt van de cel. Levende wezens maken ze met gemak, maar in de natuur zonder leven zijn ze zeldzaam, want water breekt ze af.\n\nToch zijn ze gevonden in monsters van de asteroïde Bennu, in 2023 naar de aarde gebracht. Het vermoedelijke recept: toen water op het moederlichaam van Bennu verdampte, konden alcoholen en fosfaat alsnog met elkaar reageren.",
+      "kern": "Een van de bindingen waar leven op draait, vormt zich ook zonder leven, als water verdampt.",
+      "bron": {
+        "titel": "Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu",
+        "url": "https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "101955 Bennu",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bennu_mosaic_OSIRIS-REx_%28square%29.png/1280px-Bennu_mosaic_OSIRIS-REx_%28square%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA/Goddard/University of Arizona · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_(square).png"
+      }
+    },
+    {
+      "id": "2026-12-06-02",
+      "pijler": "denken",
+      "tags": [
+        "leiderschap",
+        "management"
+      ],
+      "titel": "Het slechtste schip van de marine werd het beste, zonder één matroos te vervangen",
+      "tekst": "Michael Abrashoff kreeg in zijn midden dertig het commando over de USS Benfold, een wanordelijk marineschip. Maandenlang liep hij elk proces aan boord langs en vroeg de bemanning steeds hetzelfde: is er een betere manier om te doen wat je doet?\n\nZijn uitgangspunt was geven van eigenaarschap in plaats van micromanagen. In een exitenquête noemden vertrekkende matrozen als redenen: niet met respect behandeld, geen invloed en niet gehoord. Salaris kwam pas als vijfde.",
+      "kern": "Mensen blijven bij wie hen serieus neemt, niet per se bij wie het meeste betaalt.",
+      "bron": {
+        "titel": "Lessons on Leadership: Michael Abrashoff's Turnaround Playbook",
+        "url": "https://fs.blog/michael-abrashoff-leadership/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "USS Benfold (DDG-65)",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Port_bow_view_of_USS_Benfold_%28DDG-65%29_underway_in_South_Pacific_010326-N-1644C-001.jpg/1280px-Port_bow_view_of_USS_Benfold_%28DDG-65%29_underway_in_South_Pacific_010326-N-1644C-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "PH1 Anthony C. Casullo, USN · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Port_bow_view_of_USS_Benfold_(DDG-65)_underway_in_South_Pacific_010326-N-1644C-001.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "vluchtelingen",
+        "vroegmoderne-tijd",
+        "hugenoten"
+      ],
+      "titel": "De eerste mensen die vluchteling heetten, schreven hun angst op",
+      "tekst": "Na de herroeping van het Edict van Nantes in 1685 verlieten ongeveer 200.000 Hugenoten Frankrijk. In het verhaal over hun succes in den vreemde verdwijnt hun pijn vaak naar de achtergrond.\n\nHistoricus Nora Baker leest daarom de memoires van twee van hen. Blanche Gamond was negentien toen de soldaten in 1683 kwamen en vluchtte in 1688 naar Zwitserland. Predikant Jacques Cabrit schreef over Londen, waar mensen aan hun manieren en kleren zagen dat ze Frans waren.",
+      "kern": "Ballingschap is meer dan een economisch verhaal: het is ook ontworteling, angst en afhankelijkheid van anderen.",
+      "bron": {
+        "titel": "What exile was like for the first people called 'refugees'",
+        "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Huguenots",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/ReformationsdenkmalGenf1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Paul Landowski / Henri Bouchard · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:ReformationsdenkmalGenf1.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "dierenleven",
+        "overleving"
+      ],
+      "titel": "Een beerdiertje overleeft uitdroging omdat het altijd klaarstaat",
+      "tekst": "Tardigraden, ook waterberen genoemd, kunnen uitdrogen en daarna weer tot leven komen. Bij het soort Ramazzottius varieornatus onderzocht een team van de Medische Universiteit van Wenen hoe. De verrassing: de eiwitniveaus veranderen nauwelijks bij droogte.\n\nDe cellen zijn dicht gepakt en staan permanent op de uitdroging ingesteld. Zo bleken 83 procent van de ribosomen inactief. Het team noemt de cellen \"primed for disaster\". Tijdens het herstel schiet een klein deel van de ribosomen kort aan.",
+      "kern": "Overleven kan ook zijn: niet reageren op de ramp, maar er al op voorbereid zijn.",
+      "bron": {
+        "titel": "The Molecular Secrets of the Water Bear's Remarkable Resilience",
+        "url": "https://nautil.us/the-molecular-secrets-of-the-water-bears-remarkable-resilience-1287313",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Tardigrade",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_%28white_background%29.png/1280px-SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_%28white_background%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengh… · CC BY 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png"
+      }
+    },
+    {
+      "id": "2026-12-06-05",
+      "pijler": "denken",
+      "tags": [
+        "leren",
+        "wiskunde",
+        "spel"
+      ],
+      "titel": "Vastlopen op 7 + 8 is een goed teken",
+      "tekst": "Wiskundige Paul Lockhart ziet rekenen als een speeltuin voor je geest. Elk getal is op meerdere manieren weer te geven: 8 koeien zijn 6 plus 2, maar ook 2 plus 3 plus 3. Tellen in groepjes van tien is een keuze, groepjes van vier of zeven kunnen ook.\n\nWie zulke vaste systemen loslaat en gewoon uitprobeert, begrijpt waarom ze werken. Vastlopen op bijvoorbeeld 7 + 8 noemt Lockhart een van de beste dingen die kunnen gebeuren.",
+      "kern": "Spelen met de regels, zonder doel, laat zien waarom die regels werken.",
+      "bron": {
+        "titel": "Learning Through Play",
+        "url": "https://fs.blog/learning-through-play/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "children playing blocks",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Children_build_with_interlocking_blocks_during_indoor_play.jpg/1280px-Children_build_with_interlocking_blocks_during_indoor_play.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Shixart1985 · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Children_build_with_interlocking_blocks_during_indoor_play.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "amerikaanse-geschiedenis",
+        "amateurs"
+      ],
+      "titel": "Filosofie van het volk op de prairie",
+      "tekst": "In de negentiende eeuw las men in het Amerikaanse Midwesten Plato en Hegel buiten de universiteit. In Jacksonville, een stad met minder dan 20.000 inwoners, begon Hiram Jones in 1860 de Plato Club. In totaal telde de kring 433 leden en hield pas in 1982 zijn laatste bijeenkomst.\n\nIn St. Louis vertaalden Henry Brokmeyer en William Torrey Harris Hegel voor een Amerikaans publiek. Harris werd later zelfs Commissioner of Education.",
+      "kern": "Filosofie is een manier van leven die gewone mensen samen kunnen oefenen, ook zonder academie.",
+      "bron": {
+        "titel": "Philosophy of the people",
+        "url": "https://aeon.co/essays/how-prairie-philosophy-democratised-thought-in-19th-century-america",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "William Torrey Harris",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/William_Torrey_Harris_circa_1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Internet Archive Book Images · No restrictions · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:William_Torrey_Harris_circa_1908.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "dierenleven",
+        "gezondheid",
+        "anatomie"
+      ],
+      "titel": "Giraffenschedels vertellen over tandpijn en gevechten",
+      "tekst": "Onderzoekers van de University of Cape Town bestudeerden 516 giraffenschedels. Ruim de helft, 55 procent, had minstens één afwijking. Tandvleesontsteking kwam bij 40 procent voor, en bij de oudste dieren bij 87,5 procent.\n\nOok het sociale leven staat in het bot. Gebroken hoorntjes, ossicones genoemd, kwamen vaker voor bij mannen (13,3 procent) dan bij vrouwen (3,1 procent). De onderzoekers denken aan het zwaaien met de nek, waarmee mannetjes vechten.",
+      "kern": "Een skelet in een museum bewaart het gezondheids- en gevechtsdagboek van een dier.",
+      "bron": {
+        "titel": "Giraffe skulls reveal a surprising number of clues about their health and social life",
+        "url": "https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Giraffe",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/764207/original/file-20261006-50-x4gpeh.jpg?ixlib=rb-4.1.1&rect=0%2C540%2C5443%2C2721&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719"
+      }
+    },
+    {
+      "id": "2026-12-06-08",
+      "pijler": "denken",
+      "tags": [
+        "politiek",
+        "emoties",
+        "democratie"
+      ],
+      "titel": "Civic grief: rouwen om een gedeeld fatsoen",
+      "tekst": "Het gevoel dat eerlijkheid, waardigheid en gedeelde verantwoordelijkheid wegglijden, heeft volgens Rebecca Lewandowski een naam: civic grief, burgerlijk verdriet. Het is volgens haar rouw om het vertrouwen dat we ooit in medeburgers hadden, en het kiest geen partij.\n\nHet verdriet is niet ingebeeld. Freedom House meldde voor 2025 het twintigste jaar op rij van dalende vrijheid: politieke rechten en burgerlijke vrijheden verslechterden in 54 landen en verbeterden in 35. Wie het gevoel kan benoemen, schrijft ze, kan het omzetten in actie dichtbij.",
+      "kern": "Een naam voor je verdriet over de samenleving maakt het mogelijk er iets mee te doen.",
+      "bron": {
+        "titel": "That feeling of values crumbling has a name: civic grief",
+        "url": "https://psyche.co/ideas/that-feeling-of-values-crumbling-has-a-name-civic-grief",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-06-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "tweede-wereldoorlog",
+        "getuigenis",
+        "hiroshima"
+      ],
+      "titel": "Het verloren memoir van een predikant uit Hiroshima",
+      "tekst": "Kiyoshi Tanimoto, methodistisch predikant, overleefde de bom van 6 augustus 1945, 8.15 uur. Rond 1947 schreef hij zijn verhaal in het Engels. Het manuscript lag onopgemerkt bij Yale tot Cannon Hersey, kleinzoon van de journalist John Hersey, het in 2022 terugvond.\n\nTanimoto beschrijft het licht als \"a sharp flash of light\" en de stad als \"toy buildings crushed by a hammer\". Hij wilde herdenken met aandacht voor verantwoordelijkheid en schuld, niet alleen voor vrede.",
+      "kern": "Een nieuw teruggevonden getuigenis dwingt tot de vraag naar verantwoordelijkheid, niet alleen naar medelijden.",
+      "bron": {
+        "titel": "'A sharp flash of light': the lost memoir of a Hiroshima survivor vividly recalls the blast",
+        "url": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Hiroshima Peace Memorial",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Genbaku_Dome04-r.JPG/1280px-Genbaku_Dome04-r.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Oilstreet · CC BY 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG"
+      }
+    },
+    {
+      "id": "2026-12-06-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "geschiedenis-van-ideeen",
+        "taal"
+      ],
+      "titel": "Hoe kunstmatige intelligentie aan zijn naam kwam",
+      "tekst": "In 1955 bedacht John McCarthy de term \"artificial intelligence\" voor de Dartmouth-workshop van 1956, nu 70 jaar geleden. Hij wilde afstand houden van de cybernetica van Norbert Wiener. Alan Turing sprak liever over \"machine intelligence\".\n\nHerbert Simon en Allen Newell wilden \"complex information processing\". Newell omarmde de gangbare naam uiteindelijk: een veldnaam groeit uit tot wat het veld betekent. Volgens auteur Ambuj Tewari veranderen zulke namen meestal vanuit het vakgebied zelf.",
+      "kern": "Een naam is geen etiket maar een keuze die bepaalt wat mensen van een vakgebied verwachten.",
+      "bron": {
+        "titel": "How Artificial Intelligence Got Its Name",
+        "url": "https://nautil.us/how-artificial-intelligence-got-its-name-1287374",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "John McCarthy (computer scientist)",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/John_McCarthy_Stanford.jpg/1280px-John_McCarthy_Stanford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "\"null0\" · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-11",
+      "pijler": "wetenschap",
+      "tags": [
+        "verkeersveiligheid",
+        "engineering",
+        "auto"
+      ],
+      "titel": "Waarom een veiligere auto het verkeer onveiliger kan maken",
+      "tekst": "Nieuwe auto's beschermen de inzittenden beter, maar ze worden zwaarder en groter. In tien jaar nam het gemiddelde gewicht van personenauto's in Nederland met 8,1 procent toe, en sinds 2016 werden ze gemiddeld 5 procent langer en 3,6 procent breder.\n\nDaar betalen kwetsbaarder weggebruikers voor: een voetganger die door een SUV wordt aangereden, heeft 30 procent meer kans te overlijden. Nederland wil in 2050 nul verkeersdoden, en dan raken veiligheid voor de een en risico voor de ander met elkaar in botsing.",
+      "kern": "Veiligheid die je alleen voor jezelf inkoopt, kan voor anderen een prijs zijn.",
+      "bron": {
+        "titel": "'Dikke auto' is veiliger, maar dodelijker",
+        "url": "https://nemokennislink.nl/publicaties/dikke-auto-is-veiliger-maar-dodelijker/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Sport utility vehicle",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/97-01_Jeep_Cherokee.jpg/1280px-97-01_Jeep_Cherokee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "IFCAR · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:97-01_Jeep_Cherokee.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "schotland",
+        "voeding"
+      ],
+      "titel": "De Picten tekenden vis, maar aten het nauwelijks",
+      "tekst": "Op oudere Pictische symboolstenen is meer dan de helft van de afgebeelde dieren een vis of ander waterdier. Archeoloog Kate Britton van de University of Aberdeen onderzocht met isotopen in botten wat de Picten tussen 300 en 900 na Christus echt aten.\n\nHet dieet bestond vooral uit varkens, schapen, runderen en herten. Vis stond soms op het menu in kustplaatsen, maar \"they certainly weren't eating a lot of it\". Wat op de stenen stond, had dus blijkbaar andere betekenis dan wat op tafel lag.",
+      "kern": "Wat een volk afbeeldt, is niet wat het eet; kunst vertelt over betekenis, niet over keuken.",
+      "bron": {
+        "titel": "Researchers Compare Picts' Diet to Animals in Pictish Artwork",
+        "url": "https://archaeology.org/news/2026/12/03/researchers-compare-picts-diet-to-animals-in-pictish-artwork/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Pictish stone",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Aberlemnokirkyardcropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Anne Burgess derivative work: Catfish Jim and the soapdish … · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Aberlemnokirkyardcropped.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-13",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "bronstijd",
+        "duitsland"
+      ],
+      "titel": "Een pijlpunt in de borst, vierduizend jaar later",
+      "tekst": "Bij een bouwproject in Bothenheilingen in Duitsland vonden archeologen vijf skeletten uit de bronstijd, begraven tussen 1600 en 1300 voor Christus. Bij een van de mannen zat een pijlpunt in de borstkas.\n\nHij lag op zijn buik, wat volgens archeoloog Anja Endrigkeit opvalt, want de standaard was op de rug. Het borststuk is in één blok uit het graf getild en wordt in het lab uitgegraven. Pas daarna volgen koolstof-14-datering en een schatting van zijn leeftijd.",
+      "kern": "Eén afwijkende begraving doet vermoeden dat er een verhaal achter zat dat we nog niet kennen.",
+      "bron": {
+        "titel": "Arrow Found in Bronze Age Man's Chest",
+        "url": "https://archaeology.org/news/2026/12/03/arrow-found-in-bronze-age-mans-chest/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Bronze Age arrowhead",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Arrowhead-Unnumbered-IMG_8919-gradient.jpg/1280px-Arrowhead-Unnumbered-IMG_8919-gradient.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Rama · CC BY-SA 3.0 fr · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Arrowhead-Unnumbered-IMG_8919-gradient.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-14",
+      "pijler": "denken",
+      "tags": [
+        "taal",
+        "psychologie",
+        "zintuigen"
+      ],
+      "titel": "Alle talen beschrijven geuren op twee manieren",
+      "tekst": "Geuren zijn lastig onder woorden te brengen. Toch vond Thomas Hörberg van Stockholm University dat 456 deelnemers, met moedertalen als Engels, Pools, Spaans, Zweeds, Kantonees, Turks en Russisch, geuren op dezelfde twee assen beschreven: hoe aangenaam een geur is en hoe eetbaar de bron lijkt.\n\nHet past bij wat reuk doet: waarschuwen voor rook of bedorven eten en aanzetten tot naderen of vermijden. Hörberg verwacht iets vergelijkbaars voor smaak, pijn en aanraking.",
+      "kern": "Onder verschillende talen zit vaak dezelfde structuur: eerst oordelen we, dan pas benoemen we.",
+      "bron": {
+        "titel": "When Smells Cross Language Barriers",
+        "url": "https://nautil.us/when-smells-cross-language-barriers-1287361",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "perfume bottles flowers",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Elegant_Perfume_Bottle_with_Lily_of_the_Valley_Flowers.jpg/1280px-Elegant_Perfume_Bottle_with_Lily_of_the_Valley_Flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Nexine7657 · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Elegant_Perfume_Bottle_with_Lily_of_the_Valley_Flowers.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "kunst",
+        "taal",
+        "avant-garde"
+      ],
+      "titel": "Een eeuw geleden was 'surreal' een revolutie, nu is het een bijvoeglijk naamwoord",
+      "tekst": "Guillaume Apollinaire bedacht het woord in 1917 voor het ballet Parade, met Picasso en Satie. André Breton maakte er in 1924 een beweging van. In 1926 kwam hij na een ruzie met Yvan Goll over de betekenis met een blauw oog thuis.\n\nNa de jaren tachtig nam 'surreal' de plaats in van 'surrealist'. Merriam-Webster koos het in 2016 tot woord van het jaar. Brittany Rosemary Jones ziet het gebruik als bijna het tegenovergestelde van de oorspronkelijke ambitie: de werkelijkheid ter discussie stellen.",
+      "kern": "Woorden die een revolutie droegen, verslijten tot een etiket voor wat gewoon vreemd is.",
+      "bron": {
+        "titel": "How the 'surreal' was drained of its radical potential",
+        "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "André Breton",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Andr%C3%A9_Breton_-_photo_Henri_Manuel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Henri Manuel · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Breton_-_photo_Henri_Manuel.jpg"
+      }
+    }
+  ]
+}
