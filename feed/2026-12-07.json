@@ -1,0 +1,410 @@
+{
+  "datum": "2026-12-07",
+  "kaarten": [
+    {
+      "id": "2026-12-07-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "tijd",
+        "neurowetenschap"
+      ],
+      "titel": "Het brein telt tijd met duizenden kleine klokken",
+      "tekst": "Je hersenen lijken vlak voor een verwachte gebeurtenis steeds actiever te worden. Meestal geldt dat als voorspellen. Onderzoekers van Georgia Tech vonden bij muizen iets anders: de activiteit is vooral een nagalm van de vorige prikkel.\n\nNa een prikkel worden sommige neuronen geremd, en ze herstellen elk in hun eigen tempo. Samen vormen ze een populatiecode die bijhoudt hoeveel tijd er verstreken is. Het patroon bleek hetzelfde bij voorspelbare en willekeurige intervallen, en zelfs bij muizen die nooit een vast ritme hadden geleerd.",
+      "kern": "Tijd meten kan zonder te voorspellen: het brein leest af hoe ver het herstel van de vorige prikkel is.",
+      "bron": {
+        "titel": "Brains Keep Time with Thousands of Cellular Clocks",
+        "url": "https://nautil.us/brains-keep-time-with-thousands-of-cellular-clocks-1287384",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "neurons microscope brain",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Microglia_and_neurons_distribution_in_a_mouse_brain_coronal_section.jpg/1280px-Microglia_and_neurons_distribution_in_a_mouse_brain_coronal_section.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Syed07 · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Microglia_and_neurons_distribution_in_a_mouse_brain_coronal_section.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-02",
+      "pijler": "geschiedenis",
+      "tags": [
+        "engineering",
+        "boston",
+        "rampen"
+      ],
+      "titel": "De melassevloed van Boston, 1919",
+      "tekst": "Op 15 januari 1919 barstte in Boston een tank met ongeveer 2,3 miljoen gallon melasse open: 8.700 kubieke meter, zo'n 12.000 ton. De golf raasde met een geschatte 56 kilometer per uur door de straten van de wijk North End. Er vielen 21 doden en ongeveer 150 gewonden.\n\nDe tank was waarschijnlijk slecht gebouwd en nauwelijks getest; een onderzoek uit 2014 vond dat het staal half zo dik was als nodig. Het bedrijf beweerde eerst dat anarchisten de tank hadden opgeblazen, maar werd na drie jaar aansprakelijk gesteld en betaalde 628.000 dollar.",
+      "kern": "Een ramp met stroop liet zien dat bouwen zonder toezicht van een ingenieur levens kost.",
+      "bron": {
+        "titel": "Great Molasses Flood",
+        "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Great Molasses Flood",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/BostonMolassesDisaster.jpg/1280px-BostonMolassesDisaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "BPL · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-03",
+      "pijler": "denken",
+      "tags": [
+        "cognitieve-bias",
+        "psychologie",
+        "communicatie"
+      ],
+      "titel": "Je zenuwen zie je zelf veel beter dan anderen",
+      "tekst": "Stanford-promovenda Elizabeth Newton liet proefpersonen een bekend liedje op tafel tikken. De tikkers dachten dat ongeveer de helft van de luisteraars het zou raden; slechts 3 procent deed dat. Dat is de illusie van transparantie: wat jij weet en voelt, lijkt voor anderen zichtbaarder dan het is.\n\nOok bij spreekangst speelt dit. In een experiment van Savitsky en Gilovich uit 2003 beoordeelden sprekers hun eigen nervositeit strenger dan het publiek. Wie van de illusie wist, kreeg hogere cijfers en voelde minder stress.",
+      "kern": "Anderen zien veel minder van je spanning dan jij denkt, en dat weten helpt tegen de spanning.",
+      "bron": {
+        "titel": "Illusion of transparency",
+        "url": "https://en.wikipedia.org/wiki/Illusion_of_transparency",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "person public speaking audience",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rajagopal_speaking_to_25%2C000_people%2C_Janadesh_2007%2C_India.jpg/1280px-Rajagopal_speaking_to_25%2C000_people%2C_Janadesh_2007%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Ekta Parishad · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Rajagopal_speaking_to_25,000_people,_Janadesh_2007,_India.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "evolutie",
+        "robotica"
+      ],
+      "titel": "Waarom een computer dammen wint, maar moeite heeft met lopen",
+      "tekst": "Een computer die dammen speelt of een intelligentietest haalt, is vergeleken met een robot die loopt of een voorwerp pakt vaak makkelijker te bouwen. Dat is de paradox van Moravec.\n\nVolgens Hans Moravec komt het door tijd: waarnemen en bewegen hebben een miljard jaar ervaring achter zich, en gaan daardoor onbewust en moeiteloos. Abstract denken is veel jonger en dus minder geoptimaliseerd. Marvin Minsky schreef in 1986 dat we het minst weten van wat ons verstand het beste doet. Steven Pinker vatte het in 1994 samen: moeilijke problemen zijn makkelijk, en makkelijke problemen moeilijk.",
+      "kern": "Wat voor ons moeiteloos lijkt, is meestal het resultaat van de meeste evolutie.",
+      "bron": {
+        "titel": "Moravec's paradox",
+        "url": "https://en.wikipedia.org/wiki/Moravec%27s_paradox",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "humanoid robot hand",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/We_Welcome_Our_Humanoid_Robot_%288681665751%29.jpg/1280px-We_Welcome_Our_Humanoid_Robot_%288681665751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Steve Jurvetson from Los Altos, USA · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:We_Welcome_Our_Humanoid_Robot_(8681665751).jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-05",
+      "pijler": "denken",
+      "tags": [
+        "filosofie",
+        "china",
+        "wu-wei"
+      ],
+      "titel": "Laozi: handelen zonder dwang",
+      "tekst": "De Daodejing telt 81 hoofdstukken en draait om de dao, de Weg, die zich niet laat benoemen. Het kernidee wu wei betekent letterlijk niet-handelen, maar volgens de Stanford Encyclopedia gaat het om handelen zonder dwang of begeerte, niet om passiviteit.\n\nOver de schrijver is weinig zeker. Traditioneel was Laozi een archivaris uit de 6e eeuw v.Chr. die Confucius ontmoette; veel geleerden denken dat het boek pas vanaf de late 5e eeuw v.Chr. uit spreuken groeide. Sommigen houden Laozi zelfs voor legendarisch.",
+      "kern": "Een tekst kan eeuwenlang invloed hebben terwijl zijn auteur nauwelijks te vinden is.",
+      "bron": {
+        "titel": "Laozi",
+        "url": "https://plato.stanford.edu/entries/laozi/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Laozi",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Laozi_%28Chinese_characters%29.svg/1280px-Laozi_%28Chinese_characters%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "White whirlwind · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Laozi_(Chinese_characters).svg"
+      }
+    },
+    {
+      "id": "2026-12-07-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "ruimtevaart",
+        "mars",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Water op Mars? Een foto uit 2006 en wat daarna kwam",
+      "tekst": "Op 20 december 2006 maakte NASA foto's van de Mars Global Surveyor bekend. In twee kraters waren nieuwe, lichte afzettingen in geulen verschenen, zichtbaar op foto's van 1999 en 2005. NASA-onderzoeker Michael Meyer sprak van het sterkste bewijs tot dan toe dat er soms nog water op het oppervlak stroomt.\n\nLater onderzoek suggereert dat er geen vloeibaar water nodig was: bevroren koolstofdioxide kan dezelfde kenmerken maken. Zo laat de wetenschap zien hoe een sterke conclusie kan veranderen.",
+      "kern": "Een sterk bewijsstuk blijft voorlopig, tot een eenvoudiger verklaring opduikt.",
+      "bron": {
+        "titel": "20 Years Ago, NASA Announced Strong Evidence of Water on Mars",
+        "url": "https://nautil.us/20-years-ago-nasa-announced-strong-evidence-of-water-on-mars-1287391",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Mars Global Surveyor",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mars_global_surveyor.jpg/1280px-Mars_global_surveyor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA/JPL-Caltech/Corby Waste · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Mars_global_surveyor.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-07",
+      "pijler": "denken",
+      "tags": [
+        "gezondheid",
+        "vaccinatie",
+        "gedrag"
+      ],
+      "titel": "Eerder beginnen met de HPV-prik helpt kinderen die af te maken",
+      "tekst": "In een gerandomiseerde trial in 31 kinderartspraktijken in Colorado en Californië maakten bij meer dan 62.000 kinderen 62 procent de HPV-serie af voor hun 13e wanneer ze op 9 of 10 jaar begonnen. Bij een start op 11 of 12 jaar was dat 45 procent.\n\nArtsen in de vroege groep meldden kortere en makkelijkere gesprekken met ouders. Hoofdonderzoeker Allison Kempe denkt dat ze zich daardoor meer op het voorkomen van kanker konden richten. Het onderzoek verscheen in JAMA.",
+      "kern": "Het moment waarop je iets aanbiedt, kan bepalen of mensen het afmaken.",
+      "bron": {
+        "titel": "Starting HPV shots earlier could protect more kids from cancer",
+        "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "HPV vaccine",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Gardasil_vaccine_and_box_new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Jan Christian @ www.ambrotosphotography.com Gardasil_vaccin… · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Gardasil_vaccine_and_box_new.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "gezondheid",
+        "stromingsleer"
+      ],
+      "titel": "Zes voet afstand in de rij is niet altijd de beste keuze",
+      "tekst": "Wie in een rij adem uitblaast, stuurt een turbulente straal ongeveer 18 tot 24 inch voor zijn gezicht. Daarna blijft de wolk even hangen en lost op.\n\nNatuurkundigen van Ben-Gurion en Princeton ontdekten met laserbeelden en simulaties dat het erom gaat hoe vaak je in een nieuwe wolk stapt en hoe dicht die is. Het slechtste is een wachttijd die ongeveer gelijk is aan de tijd die een wolk nodig heeft om te verdwijnen. In goed geventileerde ruimtes werken meerdere korte rijen beter; in slecht geventileerde juist één lange, snelle rij.",
+      "kern": "Een vaste regel als zes voet werkt niet overal; ook de timing van de rij telt.",
+      "bron": {
+        "titel": "Can Physics Help You Avoid Getting Sick From Long Holiday Shopping Lines?",
+        "url": "https://nautil.us/can-physics-help-you-avoid-getting-sick-from-long-holiday-shopping-lines-1287290",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "queue shoppers line",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Edouard_Manet%2C_Line_in_Front_of_the_Butcher_Shop_%28Queue_devant_la_boucherie%29%2C_1870%2C_NGA_39035.jpg/1280px-Edouard_Manet%2C_Line_in_Front_of_the_Butcher_Shop_%28Queue_devant_la_boucherie%29%2C_1870%2C_NGA_39035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Edouard Manet · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Edouard_Manet,_Line_in_Front_of_the_Butcher_Shop_(Queue_devant_la_boucherie),_1870,_NGA_39035.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "islamitische-wereld",
+        "geneeskunde"
+      ],
+      "titel": "Ibn Sina: de filosoof die de Canon schreef",
+      "tekst": "Abu Ali ibn Sina, in het Westen Avicenna, leefde ongeveer van 970 tot 1037 en werkte van Boechara tot Isfahan. Hij noemde Aristoteles de Eerste Leraar en kreeg zelf de bijnaam De Voortreffelijke Meester.\n\nZijn grootste werk is al-Shifa, De Genezing, in 22 delen. Daarnaast schreef hij de Canon, een medisch handboek dat in Europa lang als leerboek diende. Voor Ibn Sina was filosofie één samenhangend systeem, met logica als manier om kennis te controleren, en geluk als contemplatie.",
+      "kern": "Een denker kan geneeskunde, logica en metafysica in één geheel bouwen.",
+      "bron": {
+        "titel": "Ibn Sina [Avicenna]",
+        "url": "https://plato.stanford.edu/entries/ibn-sina/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Avicenna",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Avicenna_Bust%2C_left_profile_%28cropped%29.jpg/1280px-Avicenna_Bust%2C_left_profile_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "National Library of Medicine · No restrictions · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Avicenna_Bust,_left_profile_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-10",
+      "pijler": "denken",
+      "tags": [
+        "economie",
+        "gezondheid",
+        "besluitvorming"
+      ],
+      "titel": "Geld vooraf voor baby's in Flint",
+      "tekst": "In Flint, Michigan kreeg elke zwangere vrouw in het programma Rx Kids onvoorwaardelijk 1.500 dollar, en daarna 500 dollar per maand in het eerste levensjaar. De neonatale sterfte, in de eerste vier weken, daalde van 10 naar 5 per 1.000 levendgeborenen. De vroege sterfte in de eerste week ging van 8 naar 2. In de rest van Michigan bleven de cijfers stabiel.\n\nOnderzoekers waarschuwen dat dit vroege resultaten zijn van één stad. Het past wel in andere studies die minder vroeggeboorten en meer prenatale zorg vonden.",
+      "kern": "Een simpele ingreep kan veel verschil maken, maar het blijft bewijs uit één stad.",
+      "bron": {
+        "titel": "Newborn survival improves when families receive financial support",
+        "url": "https://www.sciencenews.org/article/newborn-cash-support-survival",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Flint, Michigan",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Flint%2C_Michigan.jpg/1280px-Flint%2C_Michigan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "WMrapids · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Flint,_Michigan.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "india",
+        "literatuur",
+        "religie"
+      ],
+      "titel": "De Ramayana: van gedicht tot politiek symbool",
+      "tekst": "De Ramayana begon als literair epos in het Sanskriet, dat volgens de overlevering aan Valmiki wordt toegeschreven en tussen de 7e en 2e eeuw v.Chr. ontstond. In de late jaren 1570 gaf Tulsidas het met de Ramcaritamanas een goddelijk aanzien.\n\nVolgens Vijay Mishra wordt het epos telkens opnieuw gebruikt wanneer de Indiase staat zich bedreigd voelt. In de eerste vijftig jaar na de onafhankelijkheid stond Rama voor de ascetische verzaker van Gandhi. In de nieuwste film is hij eerder een wraakzuchtige god.",
+      "kern": "Een oud verhaal blijft leven doordat elke tijd er een andere held in leest.",
+      "bron": {
+        "titel": "How ancient Sanskrit poem the Rāmāyaṇa became a religious and political epic",
+        "url": "https://theconversation.com/how-ancient-sanskrit-poem-the-ramaya-a-became-a-religious-and-political-epic-297518",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Ramayana",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/R%C4%81ma_slays_R%C4%81va%E1%B9%87a.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Scribes and painters employed by the Kingdom of Mewar. · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:R%C4%81ma_slays_R%C4%81va%E1%B9%87a.png"
+      }
+    },
+    {
+      "id": "2026-12-07-12",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "zonnestelsel",
+        "dwergplaneten"
+      ],
+      "titel": "Een mogelijke nieuwe dwergplaneet, 47 keer verder dan de zon",
+      "tekst": "De Vera C. Rubin Observatory zag object 2026 ED138 dertig keer in twintig nachten, tussen 4 maart en 11 juli. Het staat ongeveer 47 keer zo ver van de aarde als de zon en is naar schatting 600 tot 1.500 kilometer breed, met een baan van ongeveer 280 jaar.\n\nDe dwergplaneet is nog niet bevestigd. Oudere opnames uit 2016 en platen van Palomar uit 1954 helpen de baan te bepalen. Het team vond bovendien twee extra Neptunus-Trojanen.",
+      "kern": "Een nieuw object vind je met een nieuwe telescoop, en bevestig je met oude opnames.",
+      "bron": {
+        "titel": "This Halloween, amateur astronomers may be in for a dwarf planet treat",
+        "url": "https://www.sciencenews.org/article/halloween-astronomers-dwarf-planet",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Vera C. Rubin Observatory",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Large_Synoptic_Survey_Telescope_3_4_render_2013.png/1280px-Large_Synoptic_Survey_Telescope_3_4_render_2013.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "LSST Project Office · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Large_Synoptic_Survey_Telescope_3_4_render_2013.png"
+      }
+    },
+    {
+      "id": "2026-12-07-13",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "muziek",
+        "cultuur"
+      ],
+      "titel": "Midden-Oosterse muziek klinkt westerse luisteraars eng",
+      "tekst": "Vijftig Australische studenten keken naar vier enge filmscènes en beoordeelden daarna welke muziek erbij paste. De fragmenten, uit westerse gitaarmuziek, Midden-Oosterse maqam en Indiase raga, waren door experts als emotioneel neutraal beoordeeld.\n\nDe Midden-Oosterse muziek paste volgens de deelnemers significant beter bij de enge scènes. De onderzoekers van Macquarie en Bond University denken aan onbewust geleerde associaties met onrust of wantrouwen. Ze wijzen er ook op dat de proefpersonen vooral wit waren en weinig bekend met die muziek.",
+      "kern": "Ongemerkt geleerde associaties sturen wat wij als eng, vertrouwd of vreemd horen.",
+      "bron": {
+        "titel": "Study finds Middle Eastern music more likely to sound ‘scary’ to Westerners than other music traditions",
+        "url": "https://theconversation.com/study-finds-middle-eastern-music-more-likely-to-sound-scary-to-westerners-than-other-music-traditions-291459",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Oud",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/%C5%AAd_MET_DP340079.jpg/1280px-%C5%AAd_MET_DP340079.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Creator:Manol (Emmanuel Venios) · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:%C5%AAd_MET_DP340079.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-14",
+      "pijler": "geschiedenis",
+      "tags": [
+        "diplomatie",
+        "koloniale-geschiedenis",
+        "indische-oceaan"
+      ],
+      "titel": "Chagos: waarom Diego Garcia niet zomaar terug kan",
+      "tekst": "In 1965 scheidde Londen de Chagos-archipel af van Mauritius, drie jaar voor de onafhankelijkheid van dat land. In 1966 sloten het Verenigd Koninkrijk en de VS een verdrag waardoor de Amerikanen Diego Garcia tot 2036 konden gebruiken. De bewoners werden gedwongen weggehaald; een Britse functionaris schreef toen dat het doel was 'some rocks which will remain ours' te krijgen.\n\nIn 2025 erkende een verdrag de soevereiniteit van Mauritius, met behoud van de basis. Volgens Samuel Bashfield verklaart die geschiedenis waarom het zo lastig blijft.",
+      "kern": "De afsplitsing van 1965 bepaalt nog steeds wat er met de eilanden kan gebeuren.",
+      "bron": {
+        "titel": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
+        "url": "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Diego Garcia",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Diego_Garcia_photographi%C3%A9_par_le_satellite_Sentinel_2.jpg/1280px-Diego_Garcia_photographi%C3%A9_par_le_satellite_Sentinel_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "European Space Agency / CNES · Attribution · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Diego_Garcia_photographi%C3%A9_par_le_satellite_Sentinel_2.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-15",
+      "pijler": "denken",
+      "tags": [
+        "leren",
+        "psychologie",
+        "games"
+      ],
+      "titel": "Wat games kinderen kunnen leren",
+      "tekst": "Onderzoeker Teresa De la Hera (Erasmus Universiteit) ziet digitale games als speelgoed dat bijdraagt aan de ontwikkeling van kinderen. Games dwingen spelers om onder tijdsdruk en met beperkte middelen problemen op te lossen.\n\nOnderzoek noemt meer creativiteit bij twaalfjarigen en een hogere score op een Engelse woordentest bij gamende tieners. Radboud-onderzoekers vonden dat samen spelen vriendschap verdiept, maar alleen spelen eenzaamheid kan verergeren. Het negatieve imago blijft volgens De la Hera hangen door cognitieve dissonantie en omdat de drager met de inhoud wordt verward.",
+      "kern": "Of gamen helpt, hangt af van wat en met wie je speelt.",
+      "bron": {
+        "titel": "Wat kinderen leren van videogames",
+        "url": "https://nemokennislink.nl/publicaties/wat-kinderen-leren-van-videogames/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "children playing video games",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Children_playing_video_games_%26_TV%27s.jpg/1280px-Children_playing_video_games_%26_TV%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Gamesingear · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Children_playing_video_games_%26_TV%27s.jpg"
+      }
+    }
+  ]
+}
