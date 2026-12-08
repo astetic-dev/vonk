@@ -1,0 +1,410 @@
+{
+  "datum": "2026-12-08",
+  "kaarten": [
+    {
+      "id": "2026-12-08-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "kosmologie",
+        "statistische-mechanica",
+        "paradox"
+      ],
+      "titel": "Boltzmann-hersenen: een absurd resultaat dat als toets dient",
+      "tekst": "De tweede hoofdwet is statistisch: over oneindig lange tijd zijn zelfs vreemde fluctuaties mogelijk. Een fluctuatie die slechts één los brein vormt, is veel waarschijnlijker dan een heel universum, merkte Arthur Eddington in 1931 op.\n\nNa de ontdekking in 1998 dat de uitdijing versnelt, keerde het probleem terug. Volgens een artikel uit 2002 onder leiding van Leonard Susskind kunnen nagebootste waarnemers zelfs waarschijnlijker zijn dan echte. Dat is absurd, en juist daarom bruikbaar als toets op theorieën.",
+      "kern": "Een theorie die losse hersenen waarschijnlijker maakt dan ons universum, is daarmee verdacht.",
+      "bron": {
+        "titel": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+        "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Ludwig Boltzmann",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Boltzmann2.jpg/1280px-Boltzmann2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Boltzmann2.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-02",
+      "pijler": "geschiedenis",
+      "tags": [
+        "wetenschapsgeschiedenis",
+        "telescoop",
+        "sterrenkunde"
+      ],
+      "titel": "Bouwde Galileo al een telescoop met vier lenzen?",
+      "tekst": "In 1666 beschreef de Spaanse dominicaan Ignacio Muñoz in De Tellescopiis Stellarum een telescoop met vier lenzen, \"fabricated by Galileo\". Historici dateren zulke instrumenten meestal in de jaren 1640, na Galileo's dood.\n\nGalileo schonk de Spaanse koninklijke familie telescopen, en een extra kleine uit 1631 verdween uit de archieven. Historicus Moreno Madrid vermoedt dat die via de koninklijke familie bij de markies van Mancera terechtkwam. Hij erkent wel dat de markies ook door een overenthousiaste verkoper opgelicht kan zijn.",
+      "kern": "Eén manuscript kan een datering naar voren schuiven, maar blijft een hypothese tot er een instrument opduikt.",
+      "bron": {
+        "titel": "Did Galileo Secretly Invent a Four-Lens Telescope?",
+        "url": "https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Galileo Galilei",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/galileo-four-lens.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427"
+      }
+    },
+    {
+      "id": "2026-12-08-03",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "communicatie",
+        "eerste-indruk"
+      ],
+      "titel": "Eerste indrukken: warmte lees je af aan gedrag, bekwaamheid aan woorden",
+      "tekst": "Het bekende getal dat 93 procent van communicatie non-verbaal zou zijn, gaat terug op Albert Mehrabian uit de jaren zeventig. Louis Hickman liet 525 mensen een video van 90 seconden opnemen waarin ze zichzelf voorstelden. Daarna beoordeelden 1.500 kijkers 24 eigenschappen.\n\nWarmte bleek vooral af te hangen van non-verbaal gedrag. De indruk van bekwaamheid en moreel karakter hing vooral af van wat iemand zegt.",
+      "kern": "Hoe je overkomt bepaalt of mensen je warm vinden; wat je zegt bepaalt of ze je bekwaam en betrouwbaar vinden.",
+      "bron": {
+        "titel": "First Impressions Aren't Just about Body Language After All",
+        "url": "https://nautil.us/first-impressions-arent-just-about-body-language-after-all-1287419",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Handshake",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Hermandad_-_friendship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Rufino · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "neurowetenschap",
+        "ademhaling"
+      ],
+      "titel": "Elke ademhaling heeft een eigen vorm, en de hersenen volgen die vorm",
+      "tekst": "Hersenonderzoek keek bij ademhaling meestal naar het tempo. Onderzoekers van UC San Diego modelleerden in plaats daarvan elke afzonderlijke ademhaling als een golf, en vergeleken die met de elektrische hersenactiviteit van 16 mensen met behandelingsresistente epilepsie.\n\nDe vorm van elke adem kwam terug in de vorm van de hersenactiviteit. Eerste auteur Eena Kosik-Rose: \"Every single breath is different.\" De groep was klein en de metingen invasief; replicatie met niet-invasieve technieken moet nog.",
+      "kern": "De hersenen volgen niet alleen hoe vaak je ademt, maar ook hoe elke afzonderlijke adem verloopt.",
+      "bron": {
+        "titel": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Breathing",
+      "beeld": {
+        "url": "https://www.sciencedaily.com/images/1920/brain-waves-neural-activity-signals.webp",
+        "soort": "bron",
+        "credit": "Afbeelding: sciencedaily.com",
+        "pagina": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm"
+      }
+    },
+    {
+      "id": "2026-12-08-05",
+      "pijler": "geschiedenis",
+      "tags": [
+        "romeinse-rijk",
+        "archeologie",
+        "oorlog"
+      ],
+      "titel": "Een massagraf bij het amfitheater van Cartagena",
+      "tekst": "Bij het Romeinse amfitheater in Cartagena zijn de schedels van 390 jonge mannen en 22 paarden gevonden, in drie lagen opgestapeld op ongeveer 5 bij 4 meter.\n\nDe stad werd in 227 v.Chr. gesticht door de Carthaagse generaal Hasdrubal en in 209 v.Chr. veroverd door Scipio Africanus. Archeologen denken aan gesneuvelde soldaten uit de Tweede Punische Oorlog, of aan een mislukte muiterij tegen Scipio in 206 v.Chr. Radiokoolstofdatering en DNA-analyse lopen nog.",
+      "kern": "Wie een massagraf vindt, heeft nog niet het verhaal: datering en DNA moeten beslissen tussen slagveld en muiterij.",
+      "bron": {
+        "titel": "Archaeologists May Have Identified Mass Grave Dating to the Second Punic War",
+        "url": "https://archaeology.org/news/2026/12/07/archaeologists-may-have-identified-mass-grave-dating-to-the-second-punic-war/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Cartagena Roman amphitheatre",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Anfiteatro_cartagena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Nanosanchez · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Anfiteatro_cartagena.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-06",
+      "pijler": "denken",
+      "tags": [
+        "schrijven",
+        "denkmodellen",
+        "ai"
+      ],
+      "titel": "Waarom schrijven onmisbaar blijft nu AI teksten maakt",
+      "tekst": "Schrijven is het proces waarin je merkt dat je niet begrijpt waarover je praat, stelt Shane Parrish van Farnam Street. Paul Graham zegt dat een goede schrijver bijna altijd nieuwe dingen ontdekt tijdens het schrijven.\n\nGoed schrijven vraagt om compressie van ideeën, en die compressie is denkwerk. Daarom is het moeilijk. Een hulpmiddel dat voor je schrijft, leert je niet denken.",
+      "kern": "Het denkwerk zit in het schrijven zelf; wie het uitbesteedt, besteedt het begrip uit.",
+      "bron": {
+        "titel": "The Surprising Reason Writing Remains Essential in an AI-Driven World",
+        "url": "https://fs.blog/why-write/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "fountain pen notebook",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Pen_and_notebook_-_Narei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Kaori Kita · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Pen_and_notebook_-_Narei.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "wiskunde",
+        "symmetrie",
+        "getaltheorie"
+      ],
+      "titel": "Het Langlands-programma: wormgaten tussen wiskundige werelden",
+      "tekst": "De vergelijking x³ − 2 = 0 heeft oplossingen met een symmetriegroep van zes elementen, die je als 2×2-matrices kunt schrijven. De \"traces\" van die matrices (0, −1 en 2) blijken de coëfficiënten van een modulaire vorm te bepalen: bij q³¹ staat 2, bij q¹³ staat −1.\n\nZo verbindt het Langlands-programma, in 1967 door Robert Langlands geopperd in een brief, algebra met analyse. Wolchover vergelijkt die verbindingen met \"wormholes linking distant galaxies\". Wat ze betekenen, weet nog niemand.",
+      "kern": "Verre takken van de wiskunde blijken met elkaar te klinken, en niemand weet nog waarom.",
+      "bron": {
+        "titel": "What Is Math's Mysterious Langlands Program Really About?",
+        "url": "https://www.quantamagazine.org/what-is-maths-mysterious-langlands-program-really-about-20260909/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Robert Langlands",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Langlands2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Author - Dr. Jeff Mozzochi (passed copyright for the photo … · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Langlands2_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "geschiedenis-van-ideeen",
+        "taal"
+      ],
+      "titel": "Hoe \"artificial intelligence\" aan zijn naam kwam",
+      "tekst": "John McCarthy bedacht de term in 1955 voor de Dartmouth-workshop van 1956, mede om afstand te nemen van de cybernetica van Norbert Wiener. Herbert Simon en Allen Newell gaven de voorkeur aan \"complex information processing\". Arthur Samuel vond dat \"artificial\" iets nep kon suggereren.\n\nSuperintelligentie komt uit een andere traditie: I. J. Good sprak in de jaren zestig van een \"ultraintelligent machine\". Ambuj Tewari stelt dat het geen goed label voor het hele vakgebied is.",
+      "kern": "Een naam stuurt verwachtingen, en het vakgebied AI is breder dan het hypothetische idee superintelligentie.",
+      "bron": {
+        "titel": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
+        "url": "https://theconversation.com/where-the-name-artificial-intelligence-came-from-and-why-super-intelligence-is-something-else-altogether-294632",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "John McCarthy (computer scientist)",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/John_McCarthy_Stanford.jpg/1280px-John_McCarthy_Stanford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "\"null0\" · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-09",
+      "pijler": "denken",
+      "tags": [
+        "waarneming",
+        "empathie",
+        "psychologie"
+      ],
+      "titel": "Een gedeelde treincoupé is geen gedeelde geur",
+      "tekst": "In de Shinkansen botsen reizigers over varkensvleesbroodjes. Neuroloog Yusuke Fujioka ziet daarachter een denkfout: we verwarren gedeelde ruimte met gedeelde waarneming.\n\nGenetische variatie in geurreceptoren speelt mee. Androstenon, een stof in varkensvet, hangt samen met het gen OR7D4: wie van beide kopieën de gevoelige variant heeft, ruikt het sneller als onaangenaam. Koriander is gekoppeld aan een variant nabij OR6A2. Beide partijen zijn dus oprecht.",
+      "kern": "Wie aanneemt dat anderen hetzelfde ruiken, voelt of ziet als hijzelf, oordeelt te snel.",
+      "bron": {
+        "titel": "On Japan's Shinkansen trains, pork buns split reality in two",
+        "url": "https://psyche.co/ideas/on-japans-shinkansen-trains-pork-buns-split-reality-in-two",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Shinkansen train platform",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Platform_at_Mishima_Station%2C_with_arriving_T%C5%8Dkaid%C5%8D_Shinkansen_train%2C_Mishima%2C_2016.jpg/1280px-Platform_at_Mishima_Station%2C_with_arriving_T%C5%8Dkaid%C5%8D_Shinkansen_train%2C_Mishima%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "DimiTalen · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Platform_at_Mishima_Station,_with_arriving_T%C5%8Dkaid%C5%8D_Shinkansen_train,_Mishima,_2016.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "ruimtevaart",
+        "telescoop"
+      ],
+      "titel": "De Roman-telescoop toont zijn eerste beelden: honderd keer meer gezichtsveld dan Hubble",
+      "tekst": "NASA liet op 7 december tijdens een briefing op de AGU-bijeenkomst in San Francisco de eerste beelden van de Nancy Grace Roman Space Telescope zien. Het gezichtsveld is minstens 100 keer groter dan dat van Hubble, waardoor de telescoop duizenden keren sneller grote stukken ruimte kan afspeuren.\n\nEén beeld telt ongeveer 30.000 bij 20.000 pixels; je hebt bijna 300 HDTV-schermen nodig om het volledig te tonen. De Orionnevel kostte 11 uur waarnemen, de Grote Magellaanse Wolk ongeveer 24 uur.",
+      "kern": "Een veel groter gezichtsveld verandert sterrenkunde van losse foto's in kosmische films en grote surveys.",
+      "bron": {
+        "titel": "See the first images from NASA's Roman space telescope",
+        "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Nancy Grace Roman Space Telescope",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/ROMANNewModelV8RomanStill00049.png/1280px-ROMANNewModelV8RomanStill00049.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:ROMANNewModelV8RomanStill00049.png"
+      }
+    },
+    {
+      "id": "2026-12-08-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "ijzertijd",
+        "handel"
+      ],
+      "titel": "IJzeren staven uit een Keltische kuil kwamen van ver",
+      "tekst": "Onderzoekers analyseerden 20 ijzeren staven uit een kuil in zuidwest-Duitsland. Van 19 daarvan vermoeden ze dat het ijzer uit Lotharingen of het zuiden van Luxemburg kwam, zo'n 60 mijl (ongeveer 100 kilometer) verderop. Elke staaf is ongeveer 45 centimeter lang en weegt ongeveer 5 kilo. De onderzoekers denken dat Keltische handelaars ze als rituele offers achterlieten.",
+      "kern": "IJzer reisde al ver, en soms eindigde het niet als gereedschap maar als offer.",
+      "bron": {
+        "titel": "Celtic Iron Ingots Analyzed",
+        "url": "https://archaeology.org/news/2026/12/04/celtic-iron-ingots-analyzed/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "Iron Age",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/HMB_Keltengrab_M%C3%BCnsingen-Rain_Grab_91.jpg/1280px-HMB_Keltengrab_M%C3%BCnsingen-Rain_Grab_91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "onbekend · CC BY 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:HMB_Keltengrab_M%C3%BCnsingen-Rain_Grab_91.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-12",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "veroudering",
+        "thermodynamica"
+      ],
+      "titel": "Natuurkundigen vatten veroudering in een kom met knikkers",
+      "tekst": "Genen, eiwitten en vetten veranderen lineair met de leeftijd, maar het sterfterisico stijgt exponentieel: volgens de wet van Gompertz verdubbelt het elke acht jaar. Natuurkundigen verklaren dat met een kom met knikkers: de kom is veerkracht, de knikkers zijn de dagelijkse schommelingen.\n\nMet de jaren wordt de kom platter, en rollen knikkers eerder over de rand. Behandelingen die alleen de knikkers aanpakken, kunnen volgens het artikel ongeveer 15 gezonde jaren opleveren, maar veranderen de maximale levensduur niet. In Singapore kwamen ongeveer 160 wetenschappers samen op de eerste wereldconferentie over de natuurkunde van veroudering.",
+      "kern": "Veroudering is deels een stabiliteitsprobleem: een platter wordende kom, geen losse reeks defecten.",
+      "bron": {
+        "titel": "Could Physics Help Us Solve the Mystery of Aging?",
+        "url": "https://nautil.us/could-physics-help-us-solve-the-mystery-of-aging-1283486/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Gompertz–Makeham law of mortality",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/GompertzMakeham-alpha2.svg/1280px-GompertzMakeham-alpha2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Stardust20 · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:GompertzMakeham-alpha2.svg"
+      }
+    },
+    {
+      "id": "2026-12-08-13",
+      "pijler": "denken",
+      "tags": [
+        "politieke-filosofie",
+        "democratie",
+        "besluitvorming"
+      ],
+      "titel": "\"Het volk beslist\", maar wie is het volk?",
+      "tekst": "Democratie klinkt eenvoudig, tot je vraagt wie \"het volk\" is. Het volk kan niet allemaal besturen, dus beslissen vertegenwoordigers, en geen enkel besluit dient alle burgers even goed. Een meerderheid is de helft van de parlementariërs plus één.\n\nDe Britse staatsrechtgeleerde Ivor Jennings zag het kernprobleem: \"the people cannot decide until someone decides who are the people.\" Wie bepaalt wie meetelt, kan dat niet democratisch vooraf beslissen. Hobbes' Leviathan legt de macht daarentegen bij één soeverein.",
+      "kern": "Elke democratie rust op een besluit over wie meetelt dat zij zelf niet democratisch kan nemen.",
+      "bron": {
+        "titel": "Wat is democratie en wie is het volk erin?",
+        "url": "https://www.nemokennislink.nl/publicaties/wat-is-democratie-en-wie-is-het-volk-erin/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Leviathan (Hobbes book)",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Leviathan_frontispiece_cropped_British_Museum.jpg/1280px-Leviathan_frontispiece_cropped_British_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Abraham Bosse · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Museum.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-14",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "magie",
+        "middeleeuwen"
+      ],
+      "titel": "Twee schalen met magische krabbels uit Ramla",
+      "tekst": "In Ramla in centraal Israël vonden archeologen twee schalen in een gebouw uit de achtste tot tiende eeuw, toen het gebied onder het Abbasidische kalifaat viel. Op de binnenkant staat het omcirkelde woord voor bescherming; de rest is gevuld met spiralen die op Arabisch schrift lijken.\n\nRobert Hoyland: reeksen letters en tekens konden magische kracht krijgen, ook zonder samenhangende boodschap. Naama Vilozny: de schalen kunnen ook kopieën zijn van ongeletterde pottenbakkers.",
+      "kern": "Schrift kan beschermen zonder gelezen te worden: de vorm doet het werk.",
+      "bron": {
+        "titel": "Islamic-Era Bowls Bearing \"Magic\" Incantations Unearthed in Israel",
+        "url": "https://archaeology.org/news/2026/12/04/islamic-era-bowls-bearing-magic-incantations-unearthed-in-israel/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "Islamic incantation bowl",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/COLLECTIE_TROPENMUSEUM_Magische_schaal_TMnr_674-849.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Tropenmuseum · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Magische_schaal_TMnr_674-849.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "taal",
+        "energie"
+      ],
+      "titel": "Dezelfde vraag in een andere taal kost een AI veel meer energie",
+      "tekst": "Onderzoekers stelden het model Qwen3-8B 900 meerkeuzevragen in 122 talen. In het Engels was bijna 95 procent goed, bij 19,5 joule per antwoord. In het Zuid-Pasjtoe was ongeveer 40 procent goed, bij 3.496 joule: 179 keer zoveel.\n\nDe oorzaak is tokenisatie, het opknippen van tekst in stukjes, die voor het Engels is geoptimaliseerd. Zuid-Pasjtoe vergde ongeveer 3,7 miljoen tokens tegenover circa 168.000 voor het Engels.",
+      "kern": "Wie een taal in meer tokens hakt, betaalt met energie en krijgt slechtere antwoorden.",
+      "bron": {
+        "titel": "Ask AI the same question in another language and its energy use can soar",
+        "url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "data center servers",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "BalticServers.com · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+      }
+    }
+  ]
+}
