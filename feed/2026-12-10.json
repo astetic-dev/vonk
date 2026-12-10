@@ -1,0 +1,398 @@
+{
+  "datum": "2026-12-10",
+  "kaarten": [
+    {
+      "id": "2026-12-10-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "zwaartekracht",
+        "ruimtevaart",
+        "natuurkunde"
+      ],
+      "titel": "Atomen in een baan om de aarde vallen precies zo snel als Galileo voorspelde",
+      "tekst": "Twee wolken koude rubidiumatomen vielen aan boord van het Chinese ruimtestation Tiangong met vrijwel dezelfde versnelling. De atomen verschilden in massa, omdat ze een ander aantal neutronen hebben. Toch kwamen hun versnellingen overeen met een precisie van 0,05 duizendste procent.\n\nAls zware en trage massa gelijk zijn, valt het massa-effect uit de vergelijking weg. In een baan kan de vrije val onbeperkt doorgaan, wat de meting nauwkeuriger maakt dan op aarde.",
+      "kern": "Alles valt even snel, ook als de massa verschilt, en dat klopt tot op een fractie van een duizendste procent.",
+      "bron": {
+        "titel": "Free-falling atoms in space put a new twist on Galileo's gravity test",
+        "url": "https://www.sciencenews.org/article/atoms-gravity-space-galileo-einstein",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Tiangong space station",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Chinese_Tiangong_Space_Station.jpg/1280px-Chinese_Tiangong_Space_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Shujianyang · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Chinese_Tiangong_Space_Station.jpg"
+      }
+    },
+    {
+      "id": "2026-12-10-02",
+      "pijler": "denken",
+      "tags": [
+        "besluitvorming",
+        "cognitieve-bias",
+        "economie"
+      ],
+      "titel": "Waarom je blijft investeren in iets wat al verloren is",
+      "tekst": "Een sunk cost is geld dat al is uitgegeven en niet terugkomt. Volgens de klassieke economie telt voor een rationele beslissing alleen wat nog komt. Toch lukt dat mensen slecht.\n\nIn een studie van Staw en Fox uit 1977 kregen 96 studenten een investeringscasus van $20 miljoen. Wie zich sterk verantwoordelijk voelde, stopte gemiddeld $12,97 miljoen in het project, tegen $9,43 miljoen bij weinig verantwoordelijkheid. Ook in de luchtvaart speelt het: een NASA-studie uit 2004 vond vasthouden aan een plan terwijl de omstandigheden veranderd waren in 9 van de 19 onderzochte ongevallen.",
+      "kern": "Wat je al hebt uitgegeven, is geen reden om door te gaan; alleen de toekomstige kosten en baten tellen.",
+      "bron": {
+        "titel": "Sunk cost",
+        "url": "https://en.wikipedia.org/wiki/Sunk_cost",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Concorde",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Eduard Marmet · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg"
+      }
+    },
+    {
+      "id": "2026-12-10-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "kompas",
+        "magnetisme",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Een kompas werkt omdat de aarde zelf een magneet is",
+      "tekst": "Kompassen bestaan al meer dan 2.000 jaar; het vroegste bronzen model komt uit de Han-dynastie in China. Pas in 1600 stelde de Engelse natuurkundige William Gilbert vast dat de aarde zelf als een reusachtige magneet werkt.\n\nHet aardmagnetisch veld ontstaat in de buitenkern, waar geleidend vloeibaar metaal stroomt. Samen met de draaiing van de aarde houdt dat het veld in stand. De gemagnetiseerde naald in een kompas wijst daardoor naar het magnetische noorden. Een telefoon in de buurt kan de naald laten afwijken.",
+      "kern": "Eeuwenlang gebruikte men het kompas zonder te weten dat de hele aarde de magneet is.",
+      "bron": {
+        "titel": "How does a compass work?",
+        "url": "https://theconversation.com/how-does-a-compass-work-289238",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Compass",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2016_Busola.JPG/1280px-2016_Busola.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Jacek Halicki · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:2016_Busola.JPG"
+      }
+    },
+    {
+      "id": "2026-12-10-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "dierengedrag",
+        "orang-oetans",
+        "sociaal-gedrag"
+      ],
+      "titel": "Orang-oetanmoeders regelen speelafspraakjes voor hun jongen",
+      "tekst": "Orang-oetans staan bekend als solitair, maar moeders met jongen van vergelijkbare leeftijd delen vaker bosruimte, en die jongen spelen dan vaker samen. Op speeldagen reizen de moeders verder, soms vertrekken ze al een dag eerder.\n\nDe studie in PNAS volgde 31 moeder-kind-paren gedurende 15 jaar, ruim 32.000 uur observatie. Speelafspraakjes kwamen voor op 6 procent van de dagen en duurden ongeveer 20 minuten. De moeders vinden elkaar via \"forest gossip\": ze weten wie hun buren zijn en wanneer die een baby kregen.",
+      "kern": "Zelfs het meest solitaire mensapen investeert in de sociale contacten van zijn jong.",
+      "bron": {
+        "titel": "Single Orangutan Moms Set up Playdates for Their Kids",
+        "url": "https://nautil.us/single-orangutan-moms-set-up-playdates-for-their-kids-1285650/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Bornean orangutan",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tanjung_Puting30477.jpg/1280px-Tanjung_Puting30477.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Nanosanchez · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Tanjung_Puting30477.jpg"
+      }
+    },
+    {
+      "id": "2026-12-10-05",
+      "pijler": "denken",
+      "tags": [
+        "besluitvorming",
+        "intuitie",
+        "schaken"
+      ],
+      "titel": "Wie langer nadenkt, kiest in het schaken slechtere zetten",
+      "tekst": "Gedragseconoom Uwe Sunde (LMU) vergeleek in een PNAS-studie de bedenktijd van schakers met de beoordelingen van schaakcomputers. Na correctie voor complexiteit, verschil tussen alternatieven en tijdsdruk bleek: \"somebody who thinks for longer will make worse decisions.\"\n\nDe verklaring: een lange denkpauze wijst vaak op een positie die de speler subjectief lastig vindt. Wie de situatie niet snel doorgrondt, kan volgens Sunde moeilijk rationeel blijven doorrekenen. Een snelle zet komt daarentegen vaker uit goede intuïtie.",
+      "kern": "Lang piekeren is vaak een teken dat je de situatie niet doorziet, niet dat je zorgvuldig bent.",
+      "bron": {
+        "titel": "Thinking Longer Leads to Worse Decisions",
+        "url": "https://neurosciencenews.com/decision-speed-intuition-30715/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Chess clock",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Schachuhr_mechanisch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Michael Hofmann, Kitzingen. · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Schachuhr_mechanisch.jpg"
+      }
+    },
+    {
+      "id": "2026-12-10-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "metallurgie",
+        "oude-technologie",
+        "china"
+      ],
+      "titel": "Druppeltjes messing in Guangzhou verschuiven de geschiedenis van een legering",
+      "tekst": "Chinese schriftelijke bronnen noemen messing vanaf de tiende eeuw, maar het oudste archeologische bewijs dateerde uit de zestiende. Nu zijn er in een oude metaalwerkplaats in Guangzhou 80 kroezen opgegraven. Op drie ervan, uit de negende en tiende eeuw, zaten kleine druppeltjes messing.\n\nArcheoloog Hongyan Xiao (Peking-universiteit) leidde het onderzoek, verschenen in Antiquity. Volgens hem laat begrijpen hoe mensen messing leerden maken zien hoe kennis zich verspreidde.",
+      "kern": "Een paar korstjes op kroezen kunnen de datering van een technologie eeuwen vervroegen.",
+      "bron": {
+        "titel": "Crucibles Contain Earliest Evidence of Brass Production in East Asia",
+        "url": "https://archaeology.org/news/2026/08/18/crucibles-contain-earliest-evidence-of-brass-production-in-east-asia/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "brass ingot",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Brass_ingot_of_unknown_date_%28FindID_744795%29.jpg/1280px-Brass_ingot_of_unknown_date_%28FindID_744795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Danielle Wootton, Danielle Wootton, 2016-02-18 11:39:27 · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Brass_ingot_of_unknown_date_(FindID_744795).jpg"
+      }
+    },
+    {
+      "id": "2026-12-10-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "scheikunde",
+        "waterstof",
+        "fotochemie"
+      ],
+      "titel": "Atomair waterstof, gemaakt in een kolf met een ledlamp",
+      "tekst": "Vrij waterstofatoom bestaat op aarde nauwelijks, hoewel het de grondstof van het heelal is. Het lab van Roopender Kumar (UCL) maakte het bij 30 graden in een vloeistof: een kolf, een lamp en twee stoffen, hydrazine en thiofenol.\n\nDe twee vormen een tussenproduct dat licht van een gewone LED absorbeert. Daarna verschuift een elektron, valt een kortlevende soort uiteen en komt een waterstofatoom vrij. Eerdere methoden, in 1912 van Langmuir met een gloeiende wolfraamdraad boven 1.700 graden, en in 1922 van Franck met giftige kwikdamp, waren veel omslachtiger.",
+      "kern": "Een reagens dat decennia lang alleen met zware apparatuur lukte, kan nu met een lamp.",
+      "bron": {
+        "titel": "The hydrogen atom: the raw material of the universe barely exists on Earth – now we've made it in a flask",
+        "url": "https://theconversation.com/the-hydrogen-atom-the-raw-material-of-the-universe-barely-exists-on-earth-now-weve-made-it-in-a-flask-291590",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Hydrogen atom",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hydrogen_1.svg/1280px-Hydrogen_1.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Hydrogen-1.png: User:Joanjoc derivative work: Gregors (talk… · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hydrogen_1.svg"
+      }
+    },
+    {
+      "id": "2026-12-10-08",
+      "pijler": "denken",
+      "tags": [
+        "informatie",
+        "psychologie",
+        "emotie"
+      ],
+      "titel": "Waarom we soms bewust liever iets niet willen weten",
+      "tekst": "Informatievermijding is kiezen om gratis beschikbare informatie niet te leren. In een studie van Jeremy Foust en Jennifer Taber vermeden studenten op meer dan 30 procent van de dagen informatie. Van de 181 deelnemers meldden er slechts 14 geen vermijding.\n\nDe redenen: een overtuiging beschermen, ongewenste handelingen vermijden of negatieve emoties dempen. Zo wilde ongeveer 63 procent niet weten hoeveel calorieën een stuk taart bevat. Volgens de auteur loont leren meestal wel bij informatie waarop je kunt handelen, zoals over geld of gezondheid.",
+      "kern": "Vermijd informatie waar je niets mee kunt, maar niet als je er wel iets mee kunt doen.",
+      "bron": {
+        "titel": "Why we choose to avoid information that's right in front of us",
+        "url": "https://psyche.co/ideas/why-we-choose-to-avoid-information-thats-right-in-front-of-us",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-10-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oudheid",
+        "humor",
+        "mesopotamie"
+      ],
+      "titel": "Vierduizend jaar oude grappen op klei",
+      "tekst": "Het spijkerschrift ontstond rond 3000 v.Chr., waarschijnlijk bij de Sumeriërs, en diende oorspronkelijk voor boekhouding. Toch staan er ook grappen op de tabletten. De bekendste, een tablet van ongeveer 4.000 jaar oud, luidt: \"A dog walks into a bar and says, 'I cannot see a thing. I'll open this one.'\"\n\nEen herkenbaardere komt uit Ur, 1900 tot 1600 v.Chr.: \"The dog understands: 'Take it!' It does not understand: 'Put it down!'\" Veel andere zijn voor ons niet meer grappig.",
+      "kern": "Humor is oud, maar wat grappig is hangt sterk af van de cultuur waarin je leeft.",
+      "bron": {
+        "titel": "Ancient Jokes Etched in Clay",
+        "url": "https://nautil.us/ancient-jokes-etched-in-clay-1264706",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Cuneiform",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Xerxes_Cuneiform_Van.JPG/1280px-Xerxes_Cuneiform_Van.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Bjørn Christian Tørrissen · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Xerxes_Cuneiform_Van.JPG"
+      }
+    },
+    {
+      "id": "2026-12-10-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "tijd",
+        "metrologie",
+        "astronomie"
+      ],
+      "titel": "De schrikkelseconde verdwijnt, en het verschil met de aarde mag oplopen tot een uur",
+      "tekst": "Sinds 1972 zijn 27 positieve schrikkelseconden toegevoegd om de atoomtijd UTC bij te houden met de draaiing van de aarde. De laatste was eind 2016. Schrikkelseconden kunnen computers verstoren: Reddit had er in 2012 een storing door.\n\nNu is besloten ze af te schaffen. Het verschil tussen UTC en aardrotatie (UT1) mag daardoor oplopen tot 3.600 seconden, ofwel één uur. De aarde draait sinds ongeveer 2015 sneller; de kortste dag was 29 juni 2022, 1,59 milliseconden korter dan 86.400 atoomseconden.",
+      "kern": "Wie de klok aan de natuur koppelt, krijgt storingen; wie hem loskoppelt, krijgt later een groter verschil.",
+      "bron": {
+        "titel": "Leap seconds have helped keep clocks synchronized with Earth's rotation, but their time is now over – here's why",
+        "url": "https://theconversation.com/leap-seconds-have-helped-keep-clocks-synchronized-with-earths-rotation-but-their-time-is-now-over-heres-why-291017",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Leap second",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Leapsecond2016.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "US Government / NIST · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Leapsecond2016.png"
+      }
+    },
+    {
+      "id": "2026-12-10-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "romeinse-rijk",
+        "archeologie",
+        "epigrafie"
+      ],
+      "titel": "Gaatjes in marmer suggereren dat het Colosseum een andere keizer eerde",
+      "tekst": "In de marmerfragmenten van het Colosseum zitten de gaatjes van verdwenen metalen letters. Een laserscan met punten op 0,035 millimeter afstand liet onderzoekers van Warwick andere letters over die gaatjes leggen. \"Domitianus Augustus\" past beter dan de reconstructie uit de jaren 90, die Vespasianus en Titus noemde.\n\nDomitianus werd na zijn moord in 96 n.Chr. van veel openbare monumenten verwijderd. De inscriptie viert dan misschien zijn verbouwing van de arena. Het marmer werd in de vijfde eeuw hergebruikt.",
+      "kern": "Verdwenen letters laten sporen na, en wie die opnieuw leest, kan een keizer terugschrijven die was gewist.",
+      "bron": {
+        "titel": "Colosseum laser scans suggest lost inscription may have honoured an emperor the Senate tried to erase",
+        "url": "https://warwick.ac.uk/news/pressreleases/colosseum-laser-scans",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Colosseum",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/1280px-Colosseo_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "FeaturedPics · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+      }
+    },
+    {
+      "id": "2026-12-10-12",
+      "pijler": "wetenschap",
+      "tags": [
+        "biofysica",
+        "weefsel",
+        "celbiologie"
+      ],
+      "titel": "Hoe snel een weefsel leegloopt bepaalt of het gaat plooien",
+      "tekst": "Onderzoekers maakten een schaal van één cel dik en bliezen die op met vloeistofdruk. Laat je de druk snel zakken, dan ontstaan plooien. Gaat het langzaam, dan krimpt het weefsel glad, omdat de cellen tijd krijgen om hun spanning te laten wegtrekken en hun eiwitnetwerk te herbouwen.\n\nOok de vorm telt: schalen met een ovale basis vouwen langs de lange as, driehoekige of rechthoekige vanuit de hoeken. Het werk verscheen in Nature.",
+      "kern": "Snelheid, niet alleen kracht, bepaalt of een weefsel plooit.",
+      "bron": {
+        "titel": "Scientists discover how living tissues wrinkle and learn to control it",
+        "url": "https://phys.org/news/2026-12-scientists-tissues-wrinkle.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "epithelium microscope",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Histological_section_of_small_intestine_epithelial_tissue%2C_under_optical_microscope%2C_stained_with_HE.jpg/1280px-Histological_section_of_small_intestine_epithelial_tissue%2C_under_optical_microscope%2C_stained_with_HE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Otávio Astor Vaz Costa · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Histological_section_of_small_intestine_epithelial_tissue,_under_optical_microscope,_stained_with_HE.jpg"
+      }
+    },
+    {
+      "id": "2026-12-10-13",
+      "pijler": "denken",
+      "tags": [
+        "rechtspraak",
+        "cognitieve-bias",
+        "besluitvorming"
+      ],
+      "titel": "Wat een rechter beïnvloedt, zonder dat het ter zake doet",
+      "tekst": "Na een prime-time crimenieuwsverhaal werden straffen in Frankrijk de volgende dag gemiddeld 26 dagen langer, na berichten over justitiële fouten juist 40 dagen korter. In een studie van 5 miljoen Franse uitspraken bleken vonnissen milder op de verjaardag van de verdachte.\n\nJurist Samu Czabán beschrijft hoe snelle, onbewuste processen oordelen sturen, ook in de rechtszaal. Jerome Frank vroeg al in 1931: \"Are judges human?\" Het recht gaat volgens Czabán uit van een te rationeel mensbeeld.",
+      "kern": "Ook wie professioneel moet oordelen, laat zich door dingen sturen die niets met de zaak te maken hebben.",
+      "bron": {
+        "titel": "A lawyer's view of irrelevant influences in the courtroom",
+        "url": "https://psyche.co/ideas/a-lawyers-view-of-irrelevant-influences-in-the-courtroom",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Gavel",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/CourtGavel.JPG/1280px-CourtGavel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Jonathunder · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:CourtGavel.JPG"
+      }
+    },
+    {
+      "id": "2026-12-10-14",
+      "pijler": "geschiedenis",
+      "tags": [
+        "ijzertijd",
+        "oude-technologie",
+        "japan"
+      ],
+      "titel": "Een ijzeren voorwerp van twee inch zou Japans oudste zaag kunnen zijn",
+      "tekst": "Op de vindplaats Hayashi-Fugishima op Honshu is een ijzeren voorwerp met een gebogen uiteinde gevonden: minder dan twee inch lang, met een puntige tip en kleine driehoekige tandjes. Het wordt geïdentificeerd als een mogelijke vroege zaag, uit de late tweede eeuw n.Chr.\n\nTomokatsu Uozu van het archeologisch onderzoekscentrum van Fukui noemt het \"an important piece of evidence\" voor de ijzerbewerking langs de kust van de Japanse Zee. Vergelijkbare zagen uit de tweede en derde eeuw zijn in China gevonden.",
+      "kern": "Een klein, gebogen stuk ijzer kan vertellen hoe gereedschap zich verspreidde.",
+      "bron": {
+        "titel": "Possible Early Saw Technology Uncovered in Japan",
+        "url": "https://archaeology.org/news/2026/06/05/possible-early-saw-technology-uncovered-in-japan/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-10-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "gaia",
+        "aarde",
+        "ideeen"
+      ],
+      "titel": "Gaia: waarom een idee de wetenschap verwierp maar het publiek veroverde",
+      "tekst": "James Lovelock stelde begin jaren zeventig dat leven de gassen in de atmosfeer verandert, zodat de temperatuur stabiel blijft ondanks een steeds warmere zon, ongeveer zoals een lichaam zijn temperatuur regelt. Romancier William Golding stelde de naam Gaia voor; het boek verscheen in 1979.\n\nMichael Ruse beschrijft hoe de wetenschappelijke gemeenschap de hypothese grotendeels verwierp, terwijl het publiek haar omarmde. Hij ziet Lovelock en Lynn Margulis als \"holy fools\".",
+      "kern": "Een idee kan als wetenschap falen en toch als cultuur slagen.",
+      "bron": {
+        "titel": "Earth's holy fool?",
+        "url": "https://aeon.co/essays/gaia-why-some-scientists-think-it-s-a-nonsensical-fantasy",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "James Lovelock",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/James_Lovelock%2C_2005_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Bruno Comby · CC BY-SA 1.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:James_Lovelock,_2005_(cropped).jpg"
+      }
+    }
+  ]
+}
