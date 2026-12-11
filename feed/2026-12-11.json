@@ -1,0 +1,404 @@
+{
+  "datum": "2026-12-11",
+  "kaarten": [
+    {
+      "id": "2026-12-11-01",
+      "pijler": "geschiedenis",
+      "tags": [
+        "boekgeschiedenis",
+        "renaissance",
+        "kennis"
+      ],
+      "titel": "Een bestseller uit 1579 met duizend nuttige weetjes",
+      "tekst": "Thomas Lupton publiceerde in 1579 A Thousand Notable Things: ongeveer duizend korte passages met tips over van alles, van afvallen tot alchemie en het doden van insecten. Het boek beleefde minstens 33 edities en bleef populair tot minstens 1827.\n\nHistoricus James Fox vergelijkt het met korte online content. Lezers zochten volgens hem vooral verwondering en vermaak, niet per se bewezen effect.",
+      "kern": "Wat zich verspreidt is vaak wat verbaast, niet wat bewezen klopt.",
+      "bron": {
+        "titel": "This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs",
+        "url": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-11-02",
+      "pijler": "wetenschap",
+      "tags": [
+        "geologie",
+        "materialen",
+        "verwering"
+      ],
+      "titel": "Rotsen onthouden stress en worden er sterker van",
+      "tekst": "Gesteente bestaat uit mineralen die op hitte en kou verschillend reageren. Als het sterker opwarmt of afkoelt dan gebruikelijk, ontstaan er piepkleine scheurtjes. Die maken het gesteente bij de volgende hitte- of koudegolf juist minder breekbaar. Onderzoekers rond Missy Eppes (University of North Carolina at Charlotte) hoorden die microscheurtjes met sensoren en verhitten monsters in het lab tot bijna 150 graden Fahrenheit.",
+      "kern": "Een beetje schade kan een materiaal voorbereiden op de volgende klap.",
+      "bron": {
+        "titel": "Rocks Remember Their Stress—And it Makes Them More Resilient",
+        "url": "https://nautil.us/rocks-remember-their-stress-and-it-makes-them-more-resilient-1287459",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Weathering",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/KharazaArch.jpg/1280px-KharazaArch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Etan J. Tal · CC BY 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:KharazaArch.jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-03",
+      "pijler": "wetenschap",
+      "tags": [
+        "celbiologie",
+        "thermodynamica",
+        "eiwitten"
+      ],
+      "titel": "Leven geeft warmte af omdat het nauwkeurig wil zijn",
+      "tekst": "Elk levend wezen produceert warmte, van bacterie tot boom. Natuurkundigen van de Universiteit van Freiburg wijzen nu op een mechanisme dat die warmte als bijproduct vrijgeeft terwijl het processen zoals eiwitsynthese nauwkeuriger maakt. Nieuwe eiwitten bevatten daardoor minder fouten.\n\nBij de bacterie Escherichia coli vormt dit een aanzienlijk deel van de totale warmtestroom. Het mechanisme zit volgens de onderzoekers ook in planten, dieren en archaea.",
+      "kern": "Warmte is bij leven geen afval maar de prijs van flexibele precisie.",
+      "bron": {
+        "titel": "A common chemical mechanism helps explain why all living things give off heat",
+        "url": "https://phys.org/news/2026-12-common-chemical-mechanism.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Escherichia coli",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/E_coli_at_10000x%2C_original.jpg/1280px-E_coli_at_10000x%2C_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Photo by Eric Erbe, digital colorization by Christopher Poo… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:E_coli_at_10000x,_original.jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-04",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "begrippen",
+        "religie"
+      ],
+      "titel": "Het woord 'religie' kan niemand definiëren, maar niemand mist het",
+      "tekst": "Oude culturen kenden goden, tempels en rituelen, maar geen woord voor 'religie' als aparte sfeer. Het vergelijkende begrip vestigde zich pas in de 17e eeuw, onder meer met Hugo Grotius en zijn boek uit 1627. Elke latere definitie bleek te ruim of te krap.\n\nToch pleit Kwame Anthony Appiah ervoor het woord te houden. Religie is een 'social kind': hoe we iets indelen, verandert de werkelijkheid mee.",
+      "kern": "Een begrip hoeft niet scherp te zijn om te werken.",
+      "bron": {
+        "titel": "The word 'religion' resists definition but remains necessary",
+        "url": "https://aeon.co/essays/the-word-religion-resists-definition-but-remains-necessary",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Hugo Grotius",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Michiel_Jansz_van_Mierevelt_-_Hugo_de_Groot.jpg/1280px-Michiel_Jansz_van_Mierevelt_-_Hugo_de_Groot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Workshop of Michiel Jansz. van Mierevelt · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Michiel_Jansz_van_Mierevelt_-_Hugo_de_Groot.jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-05",
+      "pijler": "geschiedenis",
+      "tags": [
+        "geneeskunde",
+        "negentiende-eeuw",
+        "drugs"
+      ],
+      "titel": "Cocaïne: van wondermiddel tot gevreesde drug",
+      "tekst": "In 1884 liet Karl Koller in Wenen zien dat cocaïne een lokale verdoving geeft, met ideeën die hij van Sigmund Freud had. Medische tijdschriften stroomden vol, en de stof belandde in producten van hoestmiddel tot tandpasta. Rond 1900 sloeg het beeld om. In Groot-Brittannië kwam er wetgeving in 1920.\n\nVolgens Douglas Small woog het oordeel mee wie de gebruiker was: bij welgestelde witte mannen was het acceptabel, bij armen, vrouwen en mensen van kleur werd het bedreigend genoemd.",
+      "kern": "Hoe we een stof beoordelen, hangt nauw samen met wie we denken dat haar gebruikt.",
+      "bron": {
+        "titel": "Cocaine: a cultural history, from medical wonder to illicit drug",
+        "url": "https://aeon.co/essays/cocaine-a-cultural-history-from-medical-wonder-to-illicit-drug",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Karl Koller",
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/c307fdb8-3b4c-4eec-b380-66312fa5a796/essay-final-nih-cocaine-tooth-drops.jpg?width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: aeon.co",
+        "pagina": "https://aeon.co/essays/cocaine-a-cultural-history-from-medical-wonder-to-illicit-drug"
+      }
+    },
+    {
+      "id": "2026-12-11-06",
+      "pijler": "denken",
+      "tags": [
+        "besluitvorming",
+        "brein",
+        "heuristieken"
+      ],
+      "titel": "Hoe een brein een budget maakt zonder alles door te rekenen",
+      "tekst": "Bij 10 uitgavenposten bestaan er 1.024 mogelijke combinaties, bij 12 al 4.096 en bij 20 meer dan een miljoen. Toch lukt budgetteren. Onderzoekers van de Universiteit van Pittsburgh vonden bij makaken een signaal in de dorsolaterale prefrontale cortex dat bijhoudt wat 'goed genoeg' is: een bovengrens. Eén groep neuronen meldt updates daarvan, een andere codeert het niveau.",
+      "kern": "Goed beslissen is vaak weten wanneer goed genoeg goed genoeg is.",
+      "bron": {
+        "titel": "What Happens in Your Brain When You Make a Budget?",
+        "url": "https://nautil.us/what-happens-in-your-brain-when-you-make-a-budget-1287529",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "Rhesus macaque",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Macaca_mulatta_%2822886604281%29.jpg/1280px-Macaca_mulatta_%2822886604281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Donald Hobern from Copenhagen, Denmark · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Macaca_mulatta_(22886604281).jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "walvissen",
+        "thermoregulatie",
+        "dierenfysiologie"
+      ],
+      "titel": "De vinnen van een bultrug werken als radiatoren",
+      "tekst": "Een bultrug kan tot 50 voet lang worden en reist duizenden mijlen tussen koud en warm water. Een studie in het Journal of Experimental Biology laat zien hoe hij koel blijft: de vinnen en staartvlokken nemen ongeveer 80 procent van de warmteafgifte voor hun rekening, doordat het bloed ernaartoe wordt geleid. In koud water sluit de walvis die bloedstroom juist af om warmte te houden.",
+      "kern": "Een dier regelt zijn temperatuur door bloed naar buiten of binnen te sturen.",
+      "bron": {
+        "titel": "How Humpback Whale Fins Act Like Radiators",
+        "url": "https://nautil.us/how-humpback-whale-fins-act-like-radiators-1287504",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Humpback whale",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg/1280px-Humpback_whale_breaching_off_Cabo_San_Lucas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Juan Cruzado Cortés · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "plantenbiologie",
+        "suiker",
+        "groei"
+      ],
+      "titel": "Hoe een plant weet hoeveel ze mag groeien",
+      "tekst": "Planten koppelen groei aan hun suikervoorraad. Onderzoekers van VIB en Universiteit Gent vonden de ontbrekende schakel: TPS-II-eiwitten voelen het molecuul T6P en binden SnRK1, een remmer van groei. Bij veel suiker verandert T6P de vorm van dat complex, zodat SnRK1 wordt uitgeschakeld. Is er genoeg suiker, dan valt de rem weg.",
+      "kern": "Een plant stuurt groei bij met een suikersensor die een rem loslaat.",
+      "bron": {
+        "titel": "New findings help explain how plants match growth to their sugar supply",
+        "url": "https://phys.org/news/2026-12-growth-sugar.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "Arabidopsis thaliana",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Arabidopsis_thaliana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Original uploader was Brona at en.wikipedia. User:Roepers a… · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Arabidopsis_thaliana.jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "antropologie",
+        "evolutie",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Waarom 'de mens als jager' steeds terugkeert",
+      "tekst": "In 2001: A Space Odyssey (1968) gebruikt een aap een bot als wapen. Het beeld komt uit het idee dat jagen de mens vormde. Raymond Dart schreef in 1953 over 'the ape-man's instinct for violence'; Sherwood Washburn weerlegde in 1957 delen daarvan. Sinds de conferentie van 1966 bestudeert men jagers-verzamelaars als vak.\n\nVolgens Vivek Venkataraman blijft de theorie terugkomen omdat de term drie dingen tegelijk betekent.",
+      "kern": "Een idee blijft terugkeren zolang zijn betekenissen door elkaar lopen.",
+      "bron": {
+        "titel": "Why 'Man the Hunter' continues to die – and return",
+        "url": "https://aeon.co/essays/why-man-the-hunter-continues-to-die-and-return",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Raymond Dart",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Raymond_Dart-_Smithsonian_Institution_Archives_-_SIA-SIA2008-0845_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Smithsonian Institution Archives · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Raymond_Dart-_Smithsonian_Institution_Archives_-_SIA-SIA2008-0845_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "luchtdruk",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Zestien paarden kregen twee lege halve bollen niet uit elkaar",
+      "tekst": "Is lucht niets? Galileo woog het: hij pompte extra lucht in een glazen kolf op een balans, liet die ontsnappen, en de kolf werd lichter. In de zeventiende eeuw liet Otto von Guericke de lucht tussen twee metalen halve bollen wegpompen. Zelfs zestien paarden konden ze nauwelijks uit elkaar trekken.\n\nHet is niet het vacuüm dat de bollen bijeenhoudt, maar de lucht die er van buiten op drukt.",
+      "kern": "Lucht weegt en drukt, ook al voelen we het niet.",
+      "bron": {
+        "titel": "Hoe zestien paarden hielpen bewijzen dat lucht allesbehalve niets is",
+        "url": "https://scientias.nl/hoe-zestien-paarden-hielpen-bewijzen-dat-lucht-allesbehalve-niets-is/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Magdeburg hemispheres",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Magdeburg.jpg/1280px-Magdeburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Gaspar Schott · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Magdeburg.jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-11",
+      "pijler": "denken",
+      "tags": [
+        "opvoeding",
+        "slaap",
+        "cultuur"
+      ],
+      "titel": "Baby's hoeven niet te leren slapen",
+      "tekst": "Slapen is aangeboren, schrijft slaaponderzoeker Sarah Blunden: 'All humans are programmed to sleep', baby's ook. Het dag-nachtritme stabiliseert pas rond drie tot zes maanden, dus slaaptraining daarvoor werkt waarschijnlijk niet. Een magisch aantal uren bestaat niet. Richtlijnen noemen 14-17 uur voor pasgeborenen en 12-15 voor oudere baby's. Training kan vooral ouders helpen, maar verplicht is die niet.",
+      "kern": "Vraag eerst wat het gezin nodig heeft, voordat je een slaapmethode als norm neemt.",
+      "bron": {
+        "titel": "Do babies know how to sleep? Or do we need to teach them?",
+        "url": "https://theconversation.com/do-babies-know-how-to-sleep-or-do-we-need-to-teach-them-292463",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldZoek": "newborn baby sleeping crib",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/776394/original/file-20261205-62-4a80ev.jpg?ixlib=rb-4.1.1&rect=0%2C56%2C1279%2C639&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/do-babies-know-how-to-sleep-or-do-we-need-to-teach-them-292463"
+      }
+    },
+    {
+      "id": "2026-12-11-12",
+      "pijler": "denken",
+      "tags": [
+        "leren",
+        "motivatie",
+        "dierengedrag"
+      ],
+      "titel": "Twee bavianen kiezen vrijwillig de moeilijke taak",
+      "tekst": "Onderzoekers gaven 22 bavianen een aanraakscherm met taken van verschillende moeilijkheid: kies het juiste symbool uit een reeks. Elk goed antwoord leverde dezelfde beloning op. Ongeveer tweederde koos vooral de makkelijkste taken, maar twee, Mako en Lome, kozen vaker de moeilijke. Dat wijst volgens de onderzoekers misschien op voldoening uit leren zelf, al ging het om een kleine groep en is vervolgonderzoek nodig.",
+      "kern": "Sommige dieren, en misschien mensen, werken liever aan een uitdaging dan aan een gegarandeerde beloning.",
+      "bron": {
+        "titel": "Sommige bavianen kiezen liever voor een moeilijke uitdaging dan een makkelijke beloning",
+        "url": "https://scientias.nl/sommige-bavianen-kiezen-liever-voor-een-moeilijke-uitdaging-dan-een-makkelijke-beloning/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Baboon",
+      "beeld": {
+        "url": "https://scientias.nl/wp-content/uploads/2026/12/photo-1555142365-e59b7a7b374f-scaled.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: scientias.nl",
+        "pagina": "https://scientias.nl/sommige-bavianen-kiezen-liever-voor-een-moeilijke-uitdaging-dan-een-makkelijke-beloning/"
+      }
+    },
+    {
+      "id": "2026-12-11-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "archeologie",
+        "isotopen",
+        "romeinse-rijk"
+      ],
+      "titel": "Wat at het Romeinse leger in Britannië, en waar kwam het vandaan?",
+      "tekst": "Onderzoekers rond Richard Madgwick (Cardiff University) analyseerden koolstof-, stikstof- en strontiumisotopen in meer dan 450 botten en tanden van 15 vindplaatsen, van Wales tot de Antoninuswal. Conclusie: soldaten kregen vee dat over lange afstanden werd aangevoerd, runderen het verst. Er was geen formeel, gestandaardiseerd netwerk en geen eenduidige manier van fokken.",
+      "kern": "Isotopen in een bot vertellen hoe ver een maaltijd heeft gereisd.",
+      "bron": {
+        "titel": "What Did the Roman Army in Britannia Eat?",
+        "url": "https://archaeology.org/news/2026/12/10/what-did-the-roman-army-in-britannia-eat/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "Hadrian's Wall",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Hadrians_Wall_map.svg/1280px-Hadrians_Wall_map.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Hadrians_Wall_map.png: Created by NormanEinstein, September… · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hadrians_Wall_map.svg"
+      }
+    },
+    {
+      "id": "2026-12-11-14",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oude-technologie",
+        "neanderthalers",
+        "oker"
+      ],
+      "titel": "Neanderthalers bewerkten huiden met rode oker",
+      "tekst": "In Salzgitter-Lebenstedt in Noord-Duitsland vond men in de jaren vijftig drie gereedschappen van paardenribben. Microscopen toonden afgeronde randen en gepolijste oppervlakken, passend bij het bewerken van zacht materiaal. Elektronenmicroscopie en röntgenspectroscopie vonden roodachtige mineraalresten in scheuren van één werktuig. Sabine Gaudzinski-Windheuser en collega's concluderen dat Neanderthalers daar ongeveer 51.000 jaar geleden huiden met oker bewerkten.",
+      "kern": "Een oude vondst kan nieuwe antwoorden geven als je haar met nieuwe technieken bekijkt.",
+      "bron": {
+        "titel": "Neanderthals Processed Hides with Red Ocher",
+        "url": "https://archaeology.org/news/2026/12/10/neanderthals-processed-hides-with-red-ocher/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": true,
+      "beeldWiki": "Neanderthal",
+      "beeld": {
+        "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261210-Germany-Tools-Featured.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: archaeology.org",
+        "pagina": "https://archaeology.org/news/2026/12/10/neanderthals-processed-hides-with-red-ocher/"
+      }
+    },
+    {
+      "id": "2026-12-11-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "scheepswrak",
+        "archeologie",
+        "tudortijd"
+      ],
+      "titel": "Een hangslot uit een wrak van 1583 verraadt zijn code",
+      "tekst": "Het Engelse schip Ann Francis verging in 1583. In 1996 vond metaaldetectorist Peter Hughes het wrak bij Margam in Wales, en hij groef er 21 jaar. Onderzoekers van Cardiff University en Amgueddfa Cymru maakten micro-CT-scans van een koperen hangslot en reconstrueerden de binnenkant, om te zien hoe de inkepingen bij de letters buiten pasten. De code blijkt ANCE, de betekenis is onbekend.",
+      "kern": "Je hoeft een slot niet open te breken om zijn geheim te lezen.",
+      "bron": {
+        "titel": "Researchers Crack the Code of a Brass Padlock from 400-Year-Old Shipwreck",
+        "url": "https://nautil.us/researchers-crack-the-code-of-a-brass-padlock-from-400-year-old-shipwreck-1287433",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "brass padlock antique",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2887d_Curatorial_Collection_Image_%2854990450029%29.jpg/1280px-2887d_Curatorial_Collection_Image_%2854990450029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "San Diego Air & Space Museum Archives · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:2887d_Curatorial_Collection_Image_(54990450029).jpg"
+      }
+    }
+  ]
+}
