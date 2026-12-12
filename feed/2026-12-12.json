@@ -1,0 +1,404 @@
+{
+  "datum": "2026-12-12",
+  "kaarten": [
+    {
+      "id": "2026-12-12-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "magnetisme",
+        "sterrenwinden"
+      ],
+      "titel": "Magnetische stormen op een stervende ster slingeren materiaal weg",
+      "tekst": "Mira, een rode reus op 330 lichtjaar afstand, blijkt magnetische stormen te hebben. Na bijna tien jaar waarnemen met de ALMA-telescoop in Chili zagen astronomen van Chalmers dat zulke uitbarstingen delen van de buitenlagen van de ster optillen en de ruimte in lanceren. Een uitbarsting in 2023 vormde een gaslus die in 2025 tot ongeveer de afstand van Saturnus tot de zon reikte.\n\nLang gold sterlicht dat stofdeeltjes wegduwt als verklaring voor sterrenwinden. Leider Wouter Vlemmings suggereert nu dat sterke magnetische velden die winden ook aandrijven, en dat de aarde er mogelijk haar bestaan aan dankt. Dat laatste is een speculatieve uitspraak, geen vaststaand feit.",
+      "kern": "Sterrenwinden worden mogelijk niet alleen door licht aangedreven, maar ook door magnetische uitbarstingen.",
+      "bron": {
+        "titel": "Earth may owe its existence to giant magnetic storms on dying stars",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Mira",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/A_Wide-field_view_of_the_sky_around_a_field_studied_in_the_MASSIV_survey_%28eso1212d%29%28cropped%29.jpg/1280px-A_Wide-field_view_of_the_sky_around_a_field_studied_in_the_MASSIV_survey_%28eso1212d%29%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Digitized Sky Survey 2. Acknowledgment: Davide De Martin. · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:A_Wide-field_view_of_the_sky_around_a_field_studied_in_the_MASSIV_survey_(eso1212d)(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-02",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "aandacht",
+        "gaslighting"
+      ],
+      "titel": "Gaslighting werkt omdat het brein vertrouwen als gewicht gebruikt",
+      "tekst": "Het brein voorspelt wat het verwacht. Een afwijking heet een 'prediction error', en hoe meer je de bron ervan vertrouwt, hoe zekerder die fout telt. Volgens een nieuw model van Willis Klein, Jennifer Bartz en Suzanne Wood buit gaslighting dat uit. De gaslighter biedt de uitleg dat het slachtoffer iets vergat of irrationeel is. Worden de beschuldigingen ernstiger en vaker, dan kan het slachtoffer zichzelf als onbetrouwbare denker gaan zien.\n\nHet model is theoretisch en nog niet empirisch getest. Als tegengif noemen de auteurs steun van vertrouwde mensen die emoties erkennen zonder onterechte twijfel te zaaien.",
+      "kern": "Wie een bron vertrouwt, laat haar afwijkende uitleg zwaar wegen, ook als die de eigen waarneming ondermijnt.",
+      "bron": {
+        "titel": "The neuroscience of how gaslighting makes you doubt your own mind",
+        "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Gaslight 1944 film",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Angoscia_%28film_1944%29_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Angoscia_(film_1944)_-_2.jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "slavernij",
+        "portugal",
+        "koloniale-geschiedenis"
+      ],
+      "titel": "Het lichaam als formulier: brandmerken in de slavenhandel",
+      "tekst": "In 1526 klaagde koning Afonso I van Kongo bij de Portugese koning João III dat mensen onmiddellijk met vuur werden gebrandmerkt. Een essay in The Conversation laat zien dat brandmerken meer waren dan eigendomstekens. Een monogram liet een investeerder zijn eigen lading herkennen, een koninklijk merk op de borst hoorde bij de belasting, en een kruis op de arm gold als bewijs van de doop.\n\nHet lichaam werd zo een administratief document. Afrikanen verzetten zich door te ontsnappen en via juridische procedures. In 1807 stelde de gouverneur van Angola een document op dat littekens niet als eigendomsbewijs mochten gelden.",
+      "kern": "Een brandmerk was administratie, en Afrikanen konden dat papierwerk ook tegen de handelaren keren.",
+      "bron": {
+        "titel": "How the slave trade turned human skin into paperwork – and how Africans defied it",
+        "url": "https://theconversation.com/how-the-slave-trade-turned-human-skin-into-paperwork-and-how-africans-defied-it-297804",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Atlantic slave trade",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Slave_Auction_Ad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Slave_Auction_Ad.jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "neutrino",
+        "antarctica"
+      ],
+      "titel": "Een kubieke kilometer Antarctisch ijs als telescoop",
+      "tekst": "Neutrino's zijn bijna onzichtbaar. Om ze te vangen liet Francis Halzen sensoren in het Antarctische ijs zakken: IceCube, één kubieke kilometer ijs met 86 kabels en 5.160 lichtsensoren, in gebruik sinds 2011. Raakt een neutrino een atoomkern, dan ontstaan geladen deeltjes. Die geven licht af als ze door een helder medium zoals ijs reizen, en de sensoren registreren dat licht.\n\nHalzen kreeg in 2026 de Nobelprijs voor natuurkunde. In 2013 gold de ontdekking van IceCube al als 'physics breakthrough of the year'.",
+      "kern": "Een helder medium plus lichtsensoren maakt van ijs een detector voor bijna onzichtbare deeltjes.",
+      "bron": {
+        "titel": "Nobel laureate Francis Halzen on turning Antarctic ice into a cosmic telescope",
+        "url": "https://theconversation.com/nobel-laureate-francis-halzen-on-turning-antarctic-ice-into-a-cosmic-telescope-298629",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "IceCube Neutrino Observatory",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/IceCube_Neutrino_Observatory_in_2023_02.jpg/1280px-IceCube_Neutrino_Observatory_in_2023_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Christopher Michel · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:IceCube_Neutrino_Observatory_in_2023_02.jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-05",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "cognitieve-bias",
+        "zelfinschatting"
+      ],
+      "titel": "Plezier maakt dat je jezelf overschat",
+      "tekst": "Wie iets leuk vindt, denkt er beter in te zijn dan hij is. Onderzoeker Robert Smith van Tilburg University vond dit 'enjoy-able effect' in zeven experimenten met 3.029 deelnemers. In één proef leerden 399 mensen zeven Nederlandse woorden. De groep met de leukere oefening haalde gemiddeld 4,83 van de zeven goed, de gewone groep 5,21. Toch zorgde het plezier voor een te hoge zelfinschatting.\n\nVolgens Smith denken we snel dat we ergens goed in zijn als het leuk is. Het effect verdween toen deelnemers hun eigen score zagen voordat ze hun inschatting maakten.",
+      "kern": "Dat iets leuk voelt, zegt niets over hoe goed je erin bent; feedback haalt het effect weg.",
+      "bron": {
+        "titel": "Leuk betekent niet altijd kundig: we overschatten onze vaardigheden als we iets leuk vinden",
+        "url": "https://scientias.nl/leuk-betekent-niet-altijd-kundig-we-overschatten-onze-vaardigheden-als-we-iets-leuk-vinden/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-12-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "natuurkunde",
+        "wetenschapsfilosofie",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Planck noemde Mach een valse profeet, tot de quantummechanica kwam",
+      "tekst": "In 1908 hield Max Planck in Leiden een lezing tegen Ernst Mach. Fysica moet echte natuurlijke processen beschrijven, 'in complete independence from us', vond Planck, en Mach noemde hij een 'false prophet'. Mach meende dat een ding een verzameling waarnemingen is en atomen wiskundige modellen zijn.\n\nEen essay in Aeon stelt dat de quantummechanica Mach grotendeels in het gelijk stelt. Experimenten rond de ongelijkheid van Bell sloten lokale verborgen-variabelenmodellen uit, wat Clauser, Aspect en Zeilinger in 2022 de Nobelprijs opleverde. Planck erkende in 1948 zelf dat elke meting een waarnemer veronderstelt.",
+      "kern": "Of de natuurkunde een werkelijkheid zonder waarnemer beschrijft, is na een eeuw nog niet beslist.",
+      "bron": {
+        "titel": "The vindication of Ernst Mach?",
+        "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Ernst Mach",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ernst_Mach_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Heliogravüre by H. F. Jütte, Leipzig; Scanned, image proces… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Ernst_Mach_01.jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "geologie",
+        "vulkanisme",
+        "diepzee"
+      ],
+      "titel": "Explosieve vulkanen op 6.148 meter diepte",
+      "tekst": "Een robotduikboot vond in de Marianentrog gesteenten van explosieve uitbarstingen op 6.148 meter diepte: volgens de onderzoekers 'the deepest pyroclastic rocks documented to date from anywhere in the ocean'. Door de waterdruk kunnen gassen in magma zich minder uitzetten, dus zijn zulke explosies zwakker dan op land, zegt geoloog Robert Stern.\n\nDe vondst komt uit een gebied waar magmavorming onwaarschijnlijk gold. Het ROV Jason/Medea dook eind 2024 zeven keer over ongeveer 300 kilometer van het 550 kilometer lange forearc, het gebied tussen de trog en de vulkanische boog.",
+      "kern": "Zelfs onder enorme waterdruk kan magma exploderen, alleen zwakker dan op land.",
+      "bron": {
+        "titel": "Robot submarine makes a record-breaking volcanic discovery in Earth's deepest ocean trench",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Mariana Trench",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Marianatrenchmap.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "wallace · CC BY 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Marianatrenchmap.png"
+      }
+    },
+    {
+      "id": "2026-12-12-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "hongkong",
+        "herinnering",
+        "politiek"
+      ],
+      "titel": "Vergeten op bevel: Tiananmen in Hongkong",
+      "tekst": "In 2019 telden vijf grote Chinese kranten 377 vermeldingen van 'June 4'. In 2026 waren het er 25, een daling van 93%. In 2009 had Hongkong 149 Tiananmen-titels in openbare bibliotheken. In 2025 was geen daarvan nog uitleenbaar.\n\nAuteur Louisa Lim noemt dit 'coerced forgetting'. Na de nationale veiligheidswet van juni 2020 werd de jaarlijkse wake, in 2019 met 180.000 deelnemers, verboden. In december 2021 verdween het Pillar of Shame-beeld. De herinnering leeft nu vooral voort bij Taiwanese en diaspora-gemeenschappen.",
+      "kern": "Een herinnering uitwissen lukt niet met één verbod, maar met wetten, boeken, beelden en angst.",
+      "bron": {
+        "titel": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
+        "url": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Tank Man",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/776500/original/file-20261206-62-hxg1h2.jpg?ixlib=rb-4.1.1&rect=0%2C762%2C6000%2C3000&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471"
+      }
+    },
+    {
+      "id": "2026-12-12-09",
+      "pijler": "denken",
+      "tags": [
+        "cognitieve-bias",
+        "psychologie",
+        "besluitvorming"
+      ],
+      "titel": "Wat makkelijk opkomt, lijkt vaker voor te komen",
+      "tekst": "Begint een Engels woord vaker met een K, of staat de K op de derde plek? Proefpersonen in het onderzoek van Amos Tversky en Daniel Kahneman (1973) schatten woorden met K vooraan te hoog in en met K op plek drie te laag. In een gemiddelde tekst staat de K ruwweg twee keer zo vaak op de derde plek.\n\nDe verklaring is de beschikbaarheidsheuristiek: wat makkelijk te herinneren is, lijkt vaker voor te komen. In een ander experiment hoorden proefpersonen lijsten met 19 bekende vrouwen en 20 minder bekende mannen, of andersom. De meesten dachten dat de sekse met de bekendere namen groter was.",
+      "kern": "We schatten kansen op hoe makkelijk voorbeelden te binnen schieten, niet op hoe vaak iets voorkomt.",
+      "bron": {
+        "titel": "Availability heuristic",
+        "url": "https://en.wikipedia.org/wiki/Availability_heuristic",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Daniel Kahneman",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Daniel_Kahneman_%283283955327%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "nrkbeta · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "materialen",
+        "engineering",
+        "metalen"
+      ],
+      "titel": "Een metaal herstructureren zonder hitte",
+      "tekst": "Molybdeen smelt pas boven 2.600 °C en herkristalliseert normaal bij ongeveer 1.000 °C. Onderzoekers van de University of Rochester en het Technion lieten het bij kamertemperatuur van structuur veranderen met alleen druk. Een diamanten punt duwt een paar nanometer in het metaal. Bij een kritieke kracht ontstaat een 'pop-in' met nieuwe kristalkorrels. Stopt de punt direct erna, dan blijft die zone behouden. Mogelijk wordt molybdeen zo een alternatief voor koper in chips.",
+      "kern": "Druk kan doen wat normaal 1.000 graden vraagt: een metaal van korrelstructuur laten veranderen.",
+      "bron": {
+        "titel": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Molybdenum",
+      "beeld": {
+        "url": "https://www.sciencedaily.com/images/1920/molybdenite-mos2-mineral-sample.webp",
+        "soort": "bron",
+        "credit": "Afbeelding: sciencedaily.com",
+        "pagina": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm"
+      }
+    },
+    {
+      "id": "2026-12-12-11",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "dromen",
+        "bewustzijn"
+      ],
+      "titel": "Dagdromen zijn net zo vreemd als dromen",
+      "tekst": "Dromen zijn bizar, dagdromen niet? Jennifer Windt en Manuela Kirberg vergeleken tien dagen lang droomverslagen en dagdroomverslagen. Op de grove maat bevatte ruim 50 procent van de droomverslagen minstens één bizar element, tegen net onder 40 procent van de dagdroomverslagen. Maar dromen waren langer. Per element was slechts 8 procent van de droomelementen en 9 procent van de dagdroomelementen bizar.\n\nDagdromen hadden ongeveer twee keer zo vaak plotselinge veranderingen. Gefuseerde identiteiten en transformaties kwamen vrijwel alleen in dromen voor.",
+      "kern": "Of dromen bizarrer zijn dan dagdromen hangt af van hoe je bizarriteit meet.",
+      "bron": {
+        "titel": "Your daydreams are stranger than you think",
+        "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Daydream",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Daydreaming_Gentleman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Daydreaming_Gentleman.jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-12",
+      "pijler": "denken",
+      "tags": [
+        "besluitvorming",
+        "zelfvertrouwen",
+        "schaken"
+      ],
+      "titel": "Magnus Carlsen over te veel pessimisme",
+      "tekst": "Schaker Magnus Carlsen zei als 22-jarige tegen Charlie Rose: 'it's always better to be overly confident than pessimistic'. Sommige spelers zijn te pessimistisch en 'see too many dangers that are not there'. Zijn eigen overmoed leidde eerst tot verliezen, tot 'my playing strength caught up to my optimism'.\n\nShane Parrish onderscheidt 'phony confidence, borne of ignorance' van 'expert confidence, borne of deep fluency'. Bij twijfel ga je ervan uit dat je vertrouwen nep is en houd je een grotere veiligheidsmarge aan.",
+      "kern": "Schat risico's niet te laag in, maar ook niet te hoog: beide kosten, en nep-zelfvertrouwen is gevaarlijk.",
+      "bron": {
+        "titel": "The Winner's Edge",
+        "url": "https://fs.blog/winners-edge/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Magnus Carlsen",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Frans Peeters Photography · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "ecologie",
+        "klimaat",
+        "regenwoud"
+      ],
+      "titel": "Het Amazonewoud verandert meer met de seizoenen dan gedacht",
+      "tekst": "Het Amazoneregenwoud, ongeveer 5,4 miljoen km², verandert meer met de seizoenen dan gedacht. Onderzoekers van de University of Hong Kong combineerden Sentinel-2-satellietbeelden (pixels van ongeveer tien meter) met machine learning. In 70% van het gebied vallen oude bladeren minstens drie maanden voordat nieuwe uitlopen.\n\nMet de nieuwe modellen komt de bruto koolstofopname 9,4% hoger uit, ongeveer 1,4 miljard ton per jaar. Nuance: dat cijfer komt uit modellen, niet uit metingen in het bos, en het gaat om bruto opname; wat planten later afgeven is niet verrekend.",
+      "kern": "Meer seizoensverschil in het bladerdak betekent een andere koolstofbalans dan eerdere modellen aannamen.",
+      "bron": {
+        "titel": "Het Amazoneregenwoud hield wetenschappers jarenlang voor de gek",
+        "url": "https://scientias.nl/het-amazoneregenwoud-hield-wetenschappers-jarenlang-voor-de-gek/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Amazon rainforest",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Amazon17_%285641020319%29.jpg/1280px-Amazon17_%285641020319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "CIAT · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Amazon17_(5641020319).jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "evolutie",
+        "dinosauriers"
+      ],
+      "titel": "De velociraptor bestaat niet: het zijn er vier",
+      "tekst": "De bekende Velociraptor mongoliensis blijkt volgens nieuw onderzoek uit fossielen van vier soorten te bestaan. De methode PRION scoort schedelkenmerken in acht groepen en vergelijkt fossielen paarsgewijs. Ze is geijkt op twee levende alligatorsoorten en deelde paren in 93,55 procent van de gevallen goed in. Tot de nieuwe indeling horen V. galtuul, V. djadokhtari en het nieuwe geslacht Pterolestes fenex.\n\nKanttekening: alleen schedels zijn bekeken, dus of de soorten er levend verschillend uitzagen, is niet vast te stellen. De onderzoekers kozen bovendien zelf het vergelijkingsmateriaal.",
+      "kern": "Een nieuwe methode splitst één beroemde dinosaurus in vier soorten, met een kanttekening.",
+      "bron": {
+        "titel": "Dé velociraptor bestaat niet: bekende fossielen blijken van vier verschillende soorten te komen",
+        "url": "https://scientias.nl/de-velociraptor-bestaat-niet-bekende-fossielen-blijken-van-vier-verschillende-soorten-te-komen/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Velociraptor",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Velociraptor_skeleton_white_background.jpg/1280px-Velociraptor_skeleton_white_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Eduard Solà Vázquez · CC BY 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Velociraptor_skeleton_white_background.jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-15",
+      "pijler": "denken",
+      "tags": [
+        "productiviteit",
+        "focus",
+        "leiderschap"
+      ],
+      "titel": "Focus is vooral nee zeggen",
+      "tekst": "Focus betekent nee zeggen, ook tegen goede kansen, schrijft Shane Parrish van Farnam Street: 'Focus is about saying no.' Warren Buffett en Bill Gates noemden focus als sleutel tot hun succes, en Jonny Ive zei dat hij van Steve Jobs vooral focus leerde.\n\nParrish stelt dat je focus niet op maandag kiest, maar 'every minute' moet doen, en dat 'the only people you should hire are focused ones'. Buffett was pas in de jaren tachtig bekend, bijna dertig jaar nadat hij begon.",
+      "kern": "Focus is geen keuze van maandagochtend, maar iets wat je elke minuut opnieuw doet.",
+      "bron": {
+        "titel": "The Ultimate Productivity Hack is Focus",
+        "url": "https://fs.blog/focus-to-win/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Warren Buffett",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "USA International Trade Administration · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg"
+      }
+    }
+  ]
+}
