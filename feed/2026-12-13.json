@@ -1,0 +1,399 @@
+{
+  "datum": "2026-12-13",
+  "kaarten": [
+    {
+      "id": "2026-12-13-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "dinosaurussen",
+        "gedrag"
+      ],
+      "titel": "Spinosauriërs beten elkaar in het gezicht",
+      "tekst": "Een onderkaak van een spinosauriër uit de Kem Kem Group in Noord-Afrika draagt elf verwondingen, onder meer een bijt-en-sleepgroef en dubbele rijen gaatjes. Andere roofdieren vielen af als dader: de tanden of de schedelgrootte pasten niet. De wonden zitten in verschillende stadia van genezing, verdeeld over drie aparte incidenten.\n\nOnderzoekster Megan Jacobs (Portsmouth): “We can say with confidence that, at some point, these animals were biting each other in the face and fighting.” Wie won, is niet te zien.",
+      "kern": "Genezen bijtwonden verraden dat spinosauriërs elkaar bevochten en overleefden.",
+      "bron": {
+        "titel": "Spinosaurs Engaged in Fierce Face-Biting Battles",
+        "url": "https://nautil.us/spinosaurs-engaged-in-fierce-face-biting-battles-1287554",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Spinosaurus",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/FSAC-KK-11888.jpg/1280px-FSAC-KK-11888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "3blindMies · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:FSAC-KK-11888.jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-02",
+      "pijler": "denken",
+      "tags": [
+        "cognitieve-bias",
+        "kansrekening",
+        "logica"
+      ],
+      "titel": "Linda is bankmedewerker, en ook feministe?",
+      "tekst": "Linda is 31, vrijgezel, uitgesproken en zeer slim; ze studeerde filosofie en liep mee in antikernwapendemonstraties. Wat is waarschijnlijker: dat Linda bankmedewerker is, of dat ze bankmedewerker is én actief in de feministische beweging? De meerderheid kiest het tweede, wat logisch onmogelijk is: A én B kan nooit waarschijnlijker zijn dan A.\n\nTversky en Kahneman beschreven dit in 1983 als de conjunctiedrogreden. Als de vraag in frequenties werd gesteld (‘100 personen’), daalde de fout van 85 naar ongeveer 20 procent.",
+      "kern": "Een extra detail maakt een verhaal aannemelijker, maar nooit waarschijnlijker.",
+      "bron": {
+        "titel": "Conjunction fallacy",
+        "url": "https://en.wikipedia.org/wiki/Conjunction_fallacy",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-13-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "wetenschapsfraude",
+        "paleoantropologie",
+        "hoax"
+      ],
+      "titel": "Piltdown: de schedel die 41 jaar lang werd geloofd",
+      "tekst": "In 1912 meldde amateurarcheoloog Charles Dawson botten van een onbekende vroege mens, Eoanthropus dawsoni. Pas in 1953 bleek het een vervalsing: een middeleeuwse menselijke schedel, een ongeveer 500 jaar oude orang-oetankaak en fossiele chimpansee-tanden. Fluorabsorptiedatering liet zien dat kaak en schedel niet bij elkaar hoorden; vijlsporen op de tanden en een kleurbehandeling met ijzer en chroomzuur deden de rest.\n\nEen onderzoek uit 2016 concludeerde dat Dawson waarschijnlijk alleen werkte.",
+      "kern": "Een vervalsing die in het verwachtingspatroon past, blijft tientallen jaren onbetwist.",
+      "bron": {
+        "titel": "Piltdown Man",
+        "url": "https://en.wikipedia.org/wiki/Piltdown_Man",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Piltdown Man",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Piltdown_gang_%28dark%29.jpg/1280px-Piltdown_gang_%28dark%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "John Cooke · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Piltdown_gang_(dark).jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-04",
+      "pijler": "denken",
+      "tags": [
+        "systeemdenken",
+        "verkeer",
+        "spelttheorie"
+      ],
+      "titel": "Een extra weg kan het verkeer trager maken",
+      "tekst": "Dietrich Braess toonde in 1968 dat het toevoegen van een weg aan een netwerk het totale verkeer kan vertragen. Elke bestuurder kiest de route die voor hem het snelst lijkt, en samen levert dat een evenwicht op dat niet optimaal is. In het getallenvoorbeeld rijden 4.000 bestuurders elk 65 minuten; na een nieuwe verbinding duurt het voor iedereen 80 minuten.\n\nDe wiskunde heeft werkelijke echo's: in Seoel versnelde het verkeer toen de Cheonggye-snelweg verdween.",
+      "kern": "Wat voor één bestuurder sneller is, hoeft voor het hele systeem niet beter te zijn.",
+      "bron": {
+        "titel": "Braess's paradox",
+        "url": "https://en.wikipedia.org/wiki/Braess%27s_paradox",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Braess's paradox",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-13-05",
+      "pijler": "wetenschap",
+      "tags": [
+        "oceaan",
+        "windenergie",
+        "plankton"
+      ],
+      "titel": "Het gezoem van windturbines laat algen sneller groeien",
+      "tekst": "Het gezoem van offshore windturbines is een laagfrequent onderwatergeluid, door trillende generatoronderdelen. Onderzoekers van de Noorse universiteit NTNU speelden 22 uur opgenomen turbinegeluid af bij plankton in kooien. Groene algen groeiden tot 521 procent sneller, diatomeeën tot 81 procent; de graasdruk van zooplankton veranderde niet significant.\n\nHet gaat om kooi-experimenten: dat er in open water meer voedsel komt, is niet aangetoond.",
+      "kern": "Geluid kan de basis van het voedselweb beïnvloeden, maar kooiproeven bewijzen nog geen effect op zee.",
+      "bron": {
+        "titel": "Humming of Offshore Wind Turbines Boosts Ocean Food Supply",
+        "url": "https://nautil.us/humming-of-offshore-wind-turbines-boosts-ocean-food-supply-1287544",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "offshore wind farm",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Barrow_Offshore_wind_turbines_NR.jpg/1280px-Barrow_Offshore_wind_turbines_NR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Original: Andy Dingley; Edit: Muhammad · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Barrow_Offshore_wind_turbines_NR.jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-06",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "haaien",
+        "gedrag"
+      ],
+      "titel": "Walvishaaien eten door de hele waterkolom",
+      "tekst": "Aan de rugvin van jonge walvishaaien bij Ningaloo Reef in West-Australië zat een tag met camera en bewegingssensor, die na 24 uur vanzelf losliet. Uit de beelden, aangevuld met meer dan 100 wetenschappelijke publicaties, stelden onderzoekers een catalogus van 36 gedragingen op.\n\nDe haaien eten niet alleen aan het oppervlak, maar tot 70 meter diep. Ze brengen de meeste tijd door met zes inspanningsarme eetgedragingen, en schakelen over naar actief foerageren zodra ze een zwerm krill vinden.",
+      "kern": "De grootste vis ter wereld is een flexibele eter die zijn inspanning aanpast aan het aanbod.",
+      "bron": {
+        "titel": "Shark-mounted cameras reveal the secret lives of the world's largest fish",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Whale shark",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Abe Khao Lak · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-07",
+      "pijler": "denken",
+      "tags": [
+        "rechtspraak",
+        "cognitieve-bias",
+        "tunnelvisie"
+      ],
+      "titel": "Bijna 1.000 jaar vrijheid kwijt door onterechte veroordelingen",
+      "tekst": "Het European Registry of Exonerations telt 150 zaken in 20 landen sinds 1981, samen goed voor meer dan 970 jaar verloren vrijheid. Tomasz Komenda uit Polen zat 18 jaar vast voordat hij in 2018 vrijkwam.\n\nEen rol spelen valse bekentenissen, vooral bij kwetsbare verdachten: een bekentenis kleurt hoe iedereen de zaak ziet, waardoor tunnelvisie ontstaat. Gebrekkig forensisch bewijs speelde in 24 procent van de zaken mee. Het echte aantal ligt volgens de auteurs vrijwel zeker hoger dan elk register kan vangen.",
+      "kern": "Een vroege conclusie kleurt al het latere bewijs, ook als die conclusie fout is.",
+      "bron": {
+        "titel": "We’ve documented almost 1,000 years lost to wrongful convictions across Europe – and we’re still counting",
+        "url": "https://theconversation.com/weve-documented-almost-1-000-years-lost-to-wrongful-convictions-across-europe-and-were-still-counting-294759",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "courtroom gavel",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Joe Gratz · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "klimaat",
+        "erfgoed",
+        "waterbeheer"
+      ],
+      "titel": "Vijf lessen uit het verleden tegen hitte en water",
+      "tekst": "Europa warmt ongeveer twee keer zo snel op als het wereldgemiddelde. Carina Ren en Kata Szekeres (Aalborg University) wijzen op oplossingen uit het verleden. Lichte klei- en steenhuizen in het Middellandse-Zeegebied houden de warmte buiten. Eeuwenoude Spaanse acequias, ruim duizend jaar oud, laten smeltwater de bodem in trekken. Aarhus haalde een rivier uit een buis. En Waddenbewoners bouwden al rond 600 v.Chr. terpen om bij hoog water droog te blijven.",
+      "kern": "Oude oplossingen voor hitte en water werken vaak met het landschap in plaats van ertegen.",
+      "bron": {
+        "titel": "Five lessons from the past that could help Europe adapt to a hotter, more extreme future",
+        "url": "https://theconversation.com/five-lessons-from-the-past-that-could-help-europe-adapt-to-a-hotter-more-extreme-future-294003",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Terp",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hallig_Hooge_2005.jpg/1280px-Hallig_Hooge_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Sandra Buhmann · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hallig_Hooge_2005.jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "ijstijdkunst",
+        "steentijd"
+      ],
+      "titel": "Een vogeltje van 2 centimeter, 40.000 jaar oud",
+      "tekst": "In de Hohle Fels-grot in Zuid-West-Duitsland vonden archeologen in 2025 twee vogelbeeldjes van mammoetivoor, elk zo'n 2 centimeter lang en ongeveer een gram zwaar. Ze lagen ongeveer 1,5 meter van elkaar in dezelfde laag, en tonen realistische details, waarschijnlijk van een sneeuwhoen.\n\nProfessor Nicholas Conard noemt ze ‘among the smallest and most delicate examples of Ice Age art ever found’.",
+      "kern": "De vroegste kunstenaars waren al meesterlijke ivoorsnijders.",
+      "bron": {
+        "titel": "40,000-Year-Old Bird Figurines Found in German Cave",
+        "url": "https://www.sci.news/archaeology/hohle-fels-cave-bird-figurines-14956.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": true,
+      "beeldWiki": "Hohle Fels",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Hohler_Fels.jpg/1280px-Hohler_Fels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Dr. Eugen Lehle · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hohler_Fels.jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-10",
+      "pijler": "denken",
+      "tags": [
+        "logica",
+        "drogreden",
+        "buitenaards-leven"
+      ],
+      "titel": "Waarom een verklaring die past nog niet waar is",
+      "tekst": "Waarom hoort niemand buitenaardse beschavingen? Michael Garrett opperde in 2024 dat kunstmatige intelligentie het ‘great filter’ is dat beschavingen uitschakelt. Peter Vickers, Christopher Cowie en Sean McMahon wijzen op een denkfout: dat de hypothese de stilte verklaart, maakt haar nog niet waar. Dat heet affirming the consequent.\n\nBovendien is er maar één geval om uit te redeneren, en zegt ons eigen bestaan weinig. Tijdens de Koude Oorlog werden kernwapens als de oorzaak gezien, nu AI.",
+      "kern": "Een verklaring die bij de feiten past, is nog niet de enige of de juiste.",
+      "bron": {
+        "titel": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
+        "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Fermi paradox",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Enrico_Fermi_1943-49.jpg/1280px-Enrico_Fermi_1943-49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Department of Energy-Office of Public Affairs, restored by … · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-11",
+      "pijler": "wetenschap",
+      "tags": [
+        "dieren",
+        "uv-licht",
+        "communicatie"
+      ],
+      "titel": "Staarten van herten gloeien onder uv-licht",
+      "tekst": "Onderzoekers van de University of Georgia bekeken 48 dode witstaartherten onder uv-licht. De staarten bleken te gloeien, en ook klieren tussen de tenen en achterpoten lichtten op. Hoe ouder het hert, hoe sterker het gloeide; herten die in de herfst stierven gloeiden het helderst, die uit de winter het zwakst.\n\nHerten kunnen die golflengten zien, wat wijst op communicatie binnen de soort. Het signaal is dus helderder dan eerder gedacht.",
+      "kern": "Dieren sturen signalen in kleuren die wij niet zien.",
+      "bron": {
+        "titel": "Some Deer Tails Glow in the Dark",
+        "url": "https://nautil.us/some-deer-tails-glow-in-the-dark-1287582",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "White-tailed deer",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/White-tailed_deer.jpg/1280px-White-tailed_deer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "USDA photo by Scott Bauer · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:White-tailed_deer.jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "taal",
+        "indo-europees",
+        "getallen"
+      ],
+      "titel": "Getallen verraden een verloren oertaal",
+      "tekst": "Tel in het Latijn, Grieks of Sanskriet en het valt op: twee is duo, dýo, dvá; drie is tres, treîs, tráyas; tien is decem, déka, daśa. Taalkundigen reconstrueerden daaruit het Proto-Indo-Europees, met bijvoorbeeld dwó voor twee en dék-m̥ voor tien.\n\nIn de 18e eeuw werd zo ontdekt dat deze talen verwant zijn. Getalnamen zijn het duidelijkste bewijs. Alleen zes en zeven zijn waarschijnlijk uit Semitische talen overgenomen.",
+      "kern": "Waar getalwoorden op elkaar lijken, delen talen waarschijnlijk dezelfde voorouder.",
+      "bron": {
+        "titel": "Learn to count like an ancient Indo-European",
+        "url": "https://theconversation.com/learn-to-count-like-an-ancient-indo-european-298528",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Proto-Indo-European language",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/776618/original/file-20261114-64-etxifg.png?ixlib=rb-4.1.1&rect=0%2C694%2C1205%2C602&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/learn-to-count-like-an-ancient-indo-european-298528"
+      }
+    },
+    {
+      "id": "2026-12-13-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "geologie",
+        "tsunami",
+        "kust"
+      ],
+      "titel": "Tsunami's tekenen kusten en grenzen opnieuw",
+      "tekst": "Tsunami's zijn ook geologische krachten: ze eroderen stranden en duinen, bouwen kustbanken en veranderen riviergeulen. Sommige afzettingen blijven duizenden jaren bewaard, zodat onderzoekers oude tsunami's kunnen reconstrueren, zoals een Romeinse gebeurtenis tussen 218 en 209 v.Chr. in de Baai van Cádiz.\n\nDe aardbeving van Lissabon in 1755 veranderde de Guadiana, en daarmee de natuurlijke grens tussen Spanje en Portugal.",
+      "kern": "Een enkele golf kan een landschap, en soms een landsgrens, blijvend verleggen.",
+      "bron": {
+        "titel": "How tsunamis redraw coastlines, rivers and borders",
+        "url": "https://theconversation.com/how-tsunamis-redraw-coastlines-rivers-and-borders-298634",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "1755 Lisbon earthquake",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/1755_Lisbon_Earthquake_Location.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "USGS · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:1755_Lisbon_Earthquake_Location.png"
+      }
+    },
+    {
+      "id": "2026-12-13-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "materialen",
+        "warmte",
+        "kunststoffen"
+      ],
+      "titel": "Een kunststof die warmte tegenhoudt met atomaire chaos",
+      "tekst": "Warmte reist door kunststof doordat atomen trillen en energie aan hun buren doorgeven. Onderzoekers van UMass Amherst verstoorden die gecoördineerde overdracht met ‘vibrational engineering’: een polymeerhybride van polyurethaan en THDBT heeft minder trillingskanalen die warmte kunnen voeren. Het materiaal wordt zo vlamvertragend zonder dat de sterkte lijdt.\n\nDe winst is bescheiden: in deze vroege experimenten daalde de warmtegeleiding met 17 procent.",
+      "kern": "Wie warmtetransport wil remmen, hoeft het materiaal niet dikker te maken, maar kan de trillingen verstoren.",
+      "bron": {
+        "titel": "New plastic uses atomic chaos to block heat without sacrificing strength",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "polymer plastic pellets",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Polypropylene_Pellets_-_DPLA_-_f7c2fa29d14525ce21219452f4a1a316.jpg/1280px-Polypropylene_Pellets_-_DPLA_-_f7c2fa29d14525ce21219452f4a1a316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Quantum Chemical Corporation · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Polypropylene_Pellets_-_DPLA_-_f7c2fa29d14525ce21219452f4a1a316.jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "wiskunde",
+        "kunstmatige-intelligentie",
+        "natuurkunde"
+      ],
+      "titel": "AI bouwt stukken van het Yang-Mills-probleem",
+      "tekst": "In november 2026 publiceerden twee groepen rigoureuze constructies van het Yang-Mills-veld, gebouwd met interne AI-modellen van OpenAI en Anthropic. Geen van beide lost het Millennium-probleem op: de mass gap is niet bewezen.\n\nDe OpenAI-constructie toont voor korte afstanden een uniek veld, maar voor lange afstanden alleen dat statistieken binnen een bereik blijven; John Imbrie noemt dat ‘a bit of a cop-out’. Het bewijs van Sussman en Alpöge telt 1.400 pagina's.",
+      "kern": "AI haalt deels in wat natuurkundigen vermoedden, maar het grote probleem blijft open.",
+      "bron": {
+        "titel": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+        "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "Yang-Mills equations",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Formula_for_a_Lagrangian_in_Yang-Mills_theory.jpg/1280px-Formula_for_a_Lagrangian_in_Yang-Mills_theory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Yang Chen-Ning and Robert Laurence Mills · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Formula_for_a_Lagrangian_in_Yang-Mills_theory.jpg"
+      }
+    }
+  ]
+}
