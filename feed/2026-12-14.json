@@ -1,0 +1,399 @@
+{
+  "datum": "2026-12-14",
+  "kaarten": [
+    {
+      "id": "2026-12-14-01",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "china",
+        "ethiek"
+      ],
+      "titel": "De zeevogel die stierf van een banket",
+      "tekst": "Een zeevogel landt in het land Lu. De markies neemt hem mee, geeft een banket en laat muziek spelen. De vogel eet en drinkt niets en is binnen drie dagen dood. In de Zhuangzi, een daoïstische tekst uit de vierde eeuw voor Christus, staat de reden: de markies voedde de vogel met wat hemzelf voedde, niet met wat de vogel nodig had.\n\nHistoricus Lucas Tse leest hierin een les over zorg: wie zorgt voor iemand die niet kan zeggen wat hij nodig heeft, moet leren luisteren zonder de eigen behoeften te projecteren.",
+      "kern": "Goed zorgen begint met aandachtig waarnemen wat de ander nodig heeft, niet met geven wat jou zou helpen.",
+      "bron": {
+        "titel": "What an ancient Chinese parable tells us about caring well",
+        "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Zhuangzi",
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/19c6891e-beda-4af6-96d2-74ebcae6544a/final-dp-16225-003.jpg?top=134&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: psyche.co",
+        "pagina": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well"
+      }
+    },
+    {
+      "id": "2026-12-14-02",
+      "pijler": "geschiedenis",
+      "tags": [
+        "geneeskunde",
+        "evolutie",
+        "archeologie"
+      ],
+      "titel": "Malaria hield vroege mensen mogelijk tienduizenden jaren op afstand",
+      "tekst": "Een team combineerde modellen van malariamuggen, klimaatreconstructies en archeologische vondsten tot kaarten van malariarisico in Afrika ten zuiden van de Sahara over de afgelopen 74.000 jaar. Jagers-verzamelaars meden die gebieden grotendeels, of konden er niet overleven. Rond 15.000 jaar geleden breidden mensen zich vanuit West-Afrika uit naar gebieden die eerder ontoegankelijk leken.\n\nDat valt samen met de verspreiding van de sikkelcelmutatie, die gedeeltelijk beschermt tegen ernstige malaria. Volgens auteur Margherita Colucci kan malaria zelfs een motor van menselijke evolutie zijn geweest.",
+      "kern": "Een ziekte bepaalde mogelijk niet alleen hoeveel mensen stierven, maar ook waar mensen konden wonen.",
+      "bron": {
+        "titel": "Malaria changed us more profoundly than we thought: the impact of malaria on early human populations",
+        "url": "https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Anopheles",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Anopheles_stephensi.jpeg/1280px-Anopheles_stephensi.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Jim Gathany · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Anopheles_stephensi.jpeg"
+      }
+    },
+    {
+      "id": "2026-12-14-03",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "tijd",
+        "quantummechanica"
+      ],
+      "titel": "Mogelijk heeft tijd zelf een ingebouwde onnauwkeurigheid",
+      "tekst": "Zelfs een perfecte klok kent misschien een grens. Spontane collapsmodellen veronderstellen dat quantumsuperposities vanzelf instorten, zonder meting of waarnemer. Een team onder leiding van Nicola Bortolotti legde voor het eerst een kwantitatief verband tussen een van die modellen, CSL, en zwaartekrachtfluctuaties in ruimtetijd, naast het Diósi-Penrose-model.\n\nDe uitkomst: tijd zelf heeft een intrinsieke onzekerheid. Die ligt volgens de tekst vele ordes van grootte onder wat nu meetbaar is, en geldt alleen als zulke onconventionele theorieën kloppen.",
+      "kern": "Als collapsmodellen kloppen, is de precisie van elke klok fundamenteel begrensd, hoe goed we haar ook bouwen.",
+      "bron": {
+        "titel": "Time itself may have a tiny flaw that no clock can escape",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://www.sciencedaily.com/images/1920/alarm-clock-dissolving-flow-of-time.webp",
+        "soort": "bron",
+        "credit": "Afbeelding: sciencedaily.com",
+        "pagina": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
+      }
+    },
+    {
+      "id": "2026-12-14-04",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "metaal",
+        "samenwerking"
+      ],
+      "titel": "Een offerschat met veel handen: gouden figuurtjes van de Muisca",
+      "tekst": "Uit drie aardewerken vaten bij Divino Niño in de Colombiaanse Andes analyseerde een team onder leiding van Agnese Benzonelli (Cambridge) vijf gouden figuurtjes van de Muisca, naast negen smaragden. Met röntgenfluorescentie maten ze goud, zilver en koper. De figuurtjes lijken door meerdere ambachtslieden gemaakt, met uiteenlopende vaardigheid en in aparte batches.\n\nDie vele handen waren volgens de onderzoekers geen toeval, maar hoorden bij de betekenis van de offers.",
+      "kern": "Een offer kan zijn waarde ontlenen aan het aantal mensen dat eraan meewerkte.",
+      "bron": {
+        "titel": "Gold Objects Made by Colombia’s Muisca People Analyzed",
+        "url": "https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Muisca raft",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Gold_Museum%2C_Bogota_%2836145671394%29.jpg/1280px-Gold_Museum%2C_Bogota_%2836145671394%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Pedro Szekely from Los Angeles, USA · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Gold_Museum,_Bogota_(36145671394).jpg"
+      }
+    },
+    {
+      "id": "2026-12-14-05",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "genetica",
+        "veroudering"
+      ],
+      "titel": "De genen achter de onsterfelijke kwal",
+      "tekst": "Turritopsis dohrnii keert bij stress of ziekte terug naar het poliepstadium. Een studie in Cell zocht naar de genetica. Het genoom bevat veel rolling-circle DNA-transposons en veel Wnt- en RAS-genen, betrokken bij ontwikkeling, groei en regeneratie. Volgens onderzoeker Evgeny Rogaev zijn vooral bepaalde subfamilies van RAS-genen sterk vermenigvuldigd, en remming van RAS kon omgekeerde ontwikkeling opwekken. Ook de FoxO-route wordt daarbij geactiveerd, interessant voor onderzoek naar veroudering.",
+      "kern": "Terugkeren naar een eerder levensstadium lijkt te draaien om vermenigvuldigde genen voor groei en ontwikkeling.",
+      "bron": {
+        "titel": "The Genetic Secrets of the Immortal Jellyfish",
+        "url": "https://nautil.us/the-genetic-secrets-of-the-immortal-jellyfish-1287532",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Turritopsis dohrnii",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Turritopsis_dohrnii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Bachware · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Turritopsis_dohrnii.jpg"
+      }
+    },
+    {
+      "id": "2026-12-14-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "paleontologie",
+        "evolutie"
+      ],
+      "titel": "Een slachtoffer van 2,6 miljoen jaar oud",
+      "tekst": "Op de vindplaats Ali Toyta 2 in de Afar in het noordoosten van Ethiopië liggen resten van een olifant met slachtsporen, ongeveer 2,6 miljoen jaar oud. Er lagen meer dan 500 afgeslagen stenen werktuigen en twee hamerstenen bij, meldt onderzoeker David Braun van George Washington University. Vroege mensachtigen gingen waarschijnlijk op het kadaver af, mogelijk in georganiseerd verband.",
+      "kern": "Een enkel kadaver met werktuigen kan het vroegste menselijke gedrag datteren.",
+      "bron": {
+        "titel": "Butchered Elephant Carcass Dated to 2.6 Million Years Ago",
+        "url": "https://archaeology.org/news/2026/12/11/butchered-elephant-carcass-dated-to-2-6-million-years-ago/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "Afar Region",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Afar_in_Ethiopia.svg/1280px-Afar_in_Ethiopia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "TUBS · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Afar_in_Ethiopia.svg"
+      }
+    },
+    {
+      "id": "2026-12-14-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "deeltjesfysica",
+        "cern"
+      ],
+      "titel": "Een Higgsverval van één op 5.000 begint zich te laten zien",
+      "tekst": "Het Higgsboson vervalt maar in ongeveer één op de 5.000 gevallen in twee muonen. Toch is dat verval de beste kans op de LHC om te meten hoe het Higgsveld het muon zijn massa geeft. Het ATLAS-experiment bij CERN meldt nu sterk bewijs: een significantie van 4,3 standaarddeviaties, op gegevens uit 2015-2018 en 2022-2026. Verwacht was 3,0. De signaalsterkte is 1,45 ± 0,36, waar het Standaardmodel 1 voorspelt. Het is dus nog geen ontdekking.",
+      "kern": "Een zeldzaam verval toetst of het Higgsveld alle deeltjes op dezelfde manier massa geeft.",
+      "bron": {
+        "titel": "A one-in-5,000 Higgs boson decay could reveal a fundamental secret of nature",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Large Hadron Collider",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/CERN_LHC_map_en_AB.svg/1280px-CERN_LHC_map_en_AB.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱 · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:CERN_LHC_map_en_AB.svg"
+      }
+    },
+    {
+      "id": "2026-12-14-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "zwarte-gaten",
+        "melkweg"
+      ],
+      "titel": "Twee superzware zwarte gaten, 570 lichtjaar van elkaar",
+      "tekst": "Met Chandra is het dichtstbijzijnde bevestigde paar superzware zwarte gaten uit het vroege heelal gevonden: MG B2016+112, op 11,8 miljard lichtjaar. Een sterrenstelsel ertussen buigt het licht als lens, en diepe röntgenwaarnemingen toonden een tweede zwart gat, verborgen achter dikke gaswolken. De twee staan 570 lichtjaar uit elkaar en zijn nog niet aan elkaar gebonden; ze kwamen vermoedelijk samen toen hun sterrenstelsels botsten. Over ongeveer twee miljard jaar zouden ze kunnen samensmelten.",
+      "kern": "Botsende sterrenstelsels brengen hun zwarte gaten bij elkaar, en röntgenlicht ziet wat gas verbergt.",
+      "bron": {
+        "titel": "Astronomers discover a record-breaking pair of supermassive black holes",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Chandra X-ray Observatory",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Chandra_artist_illustration.jpg/1280px-Chandra_artist_illustration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA/CXC/NGST · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Chandra_artist_illustration.jpg"
+      }
+    },
+    {
+      "id": "2026-12-14-09",
+      "pijler": "wetenschap",
+      "tags": [
+        "geneeskunde",
+        "voeding",
+        "gezondheid"
+      ],
+      "titel": "Vetweefsel onthoudt jojodiëten als ontsteking",
+      "tekst": "Bij vrouwen die na een maagverkleining weer aankwamen en opnieuw geopereerd werden, ziet het vet er onder de microscoop hetzelfde uit als bij een eerste operatie. Op moleculair niveau niet. RNA-sequencing bij 56 vrouwen, van wie 21 een tweede operatie ondergingen, liet 90 genen met afwijkende activiteit zien, waaronder die voor interleukine-6, interleukine-8, NF-κB en tumornecrosefactor: ontstekingssignalen. Onbekend is of de tweede operatie dit veroorzaakte of dat het weefsel al zo was, waardoor die operatie nodig werd.",
+      "kern": "Wat onder de microscoop gelijk lijkt, kan moleculair verschillen; oorzaak en gevolg zijn hier nog niet gescheiden.",
+      "bron": {
+        "titel": "A Look at Yo-Yo Dieting at the Molecular Level",
+        "url": "https://nautil.us/a-look-at-yo-yo-dieting-at-the-molecular-level-1287551",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2451140071.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/a-look-at-yo-yo-dieting-at-the-molecular-level-1287551"
+      }
+    },
+    {
+      "id": "2026-12-14-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "ruimtevaart",
+        "natuurkunde",
+        "sterrenkunde"
+      ],
+      "titel": "Zo klinkt de zonnewind, vertaald uit de data van de Parker Solar Probe",
+      "tekst": "Zonnewind is een plasma van protonen, elektronen en andere ionen, met elektrische en magnetische velden. NASA-wetenschappers zetten gegevens van de Parker Solar Probe om in geluid: de verstoringen in de ruimte worden geluidsgolven. Het geluid verandert met de afstand tot de zon, van plasmaoscillaties via whistler-golven tot \"dispersive chirping waves\". Een huidige hypothese is dat zulke golven energie aan deeltjes overdragen, zodat die versnellen en niet afkoelen zoals verwacht. De sonde werd in augustus 2018 gelanceerd en de missie is verlengd tot 2029.",
+      "kern": "Door data om te zetten in geluid hoor je patronen in het plasma rond de zon die op een grafiek makkelijk ontgaan.",
+      "bron": {
+        "titel": "Here’s What Solar Wind Sounds Like",
+        "url": "https://nautil.us/heres-what-solar-wind-sounds-like-1287547",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Parker Solar Probe",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Parker_Solar_Probe.jpg/1280px-Parker_Solar_Probe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA/Johns Hopkins APL/Steve Gribben · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Parker_Solar_Probe.jpg"
+      }
+    },
+    {
+      "id": "2026-12-14-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "economie",
+        "kolonialisme",
+        "geschiedenis-van-ideeen"
+      ],
+      "titel": "Het kapitalisme is minstens evenveel Aziatisch als Europees",
+      "tekst": "Rond 1800 zat volgens Sven Beckert nog ongeveer 60 procent van de wereldeconomie in Azië. Hij stelt dat de gebruikelijke verhalen van Weber tot Acemoglu en Robinson kapitalisme als uniek Europees zien, en dat daardoor de huidige verschuivingen in economische macht onbegrijpelijk lijken. Kooplieden in havens als Aden, ruwweg van de tiende tot de vijftiende eeuw, koppelden al handel tussen drie continenten. Vandaag worden zeven van de tien octrooien in Azië ingediend.",
+      "kern": "Wie kapitalisme alleen als Europees verhaal vertelt, kan het heden niet verklaren.",
+      "bron": {
+        "titel": "The whole of capitalism",
+        "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Aden",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/MallaDistrict.jpg/1280px-MallaDistrict.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Ahmedxalkatheri · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:MallaDistrict.jpg"
+      }
+    },
+    {
+      "id": "2026-12-14-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "oude-grieken",
+        "religie"
+      ],
+      "titel": "Een Grieks graf van 2.200 jaar oud bij de Zwarte Zee",
+      "tekst": "In de Movila Dulceşti-heuvel in Zuid-Roemenië, vlak bij Callatis, een handelsstad die Griekse kolonisten stichtten, onderzoeken archeologen een Grieks graf van ongeveer 2.200 jaar oud. Een gang van ruim tien meter leidt naar de grafkamer, met een kind van acht tot elf jaar en een jongere van zestien tot achttien. Er lagen drie vergulde grafkransen en vier ceremoniële haarden. Onderzoeker Maria-Magdalena Ştefan van het Nationaal Museum van de Roemeense Geschiedenis werkte met 3D-weerstandstomografie.",
+      "kern": "Moderne opsporing kan een grafkamer in kaart brengen voordat iemand graaft.",
+      "bron": {
+        "titel": "Elaborate Greek Tomb Investigated in Romania",
+        "url": "https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261209-Romania-Burial-Mound.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: archaeology.org",
+        "pagina": "https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/"
+      }
+    },
+    {
+      "id": "2026-12-14-13",
+      "pijler": "denken",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "wiskunde",
+        "onderzoek"
+      ],
+      "titel": "AI lost in één december-week serieuze open wiskundevragen op",
+      "tekst": "Sinds begin december hebben AI-modellen volgens Quanta grote open vragen opgelost in analyse, topologie, algebraïsche meetkunde en getaltheorie. Op 2 december vond een model van Anthropic een tegenvoorbeeld over invariante deelruimten. Op 4 december kwam OpenAI met een exotische vierdimensionale bol. Op 6 december volgde een oplossing van singulariteiten, gebouwd met 4,5 miljoen regels Lean-code. Het artikel noemt ook 41 formele stellingen.",
+      "kern": "In december 2026 volgden AI-resultaten in de wiskunde elkaar in dagen op.",
+      "bron": {
+        "titel": "The AI Avalanche Continues to Sweep Over Math",
+        "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Social.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: quantamagazine.org",
+        "pagina": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+      }
+    },
+    {
+      "id": "2026-12-14-14",
+      "pijler": "denken",
+      "tags": [
+        "economie",
+        "klimaat",
+        "werk"
+      ],
+      "titel": "Hittegolven kosten miljarden die je niet ziet",
+      "tekst": "Overstromingen vernielen in uren, hitte schaadt geleidelijk: onderhoud wordt duurder, materialen slijten sneller, werknemers presteren minder en het stroomverbruik stijgt. Abdullahi Ahmed schrijft dat extreem weer de economische output in getroffen EU-regio's dit jaar met 112 miljard euro kan verlagen, waarvan bijna 58 miljard door hittegolven. Die troffen deze zomer 630 Europese regio's, tegenover 21 bij overstromingen. Zijn conclusie: investeringsbeslissingen moeten naast bouwkosten ook onderhoud, energieverbruik en volksgezondheid meewegen.",
+      "kern": "Schade door sluipende oorzaken zit niet in de koppen, maar wel in de rekening.",
+      "bron": {
+        "titel": "Heatwaves cause billions in economic damage – much of it out of sight",
+        "url": "https://theconversation.com/heatwaves-cause-billions-in-economic-damage-much-of-it-out-of-sight-298406",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://images.theconversation.com/files/776651/original/file-20261207-62-512idh.jpg?ixlib=rb-4.1.1&rect=0%2C708%2C8490%2C4245&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/heatwaves-cause-billions-in-economic-damage-much-of-it-out-of-sight-298406"
+      }
+    },
+    {
+      "id": "2026-12-14-15",
+      "pijler": "denken",
+      "tags": [
+        "besluitvorming",
+        "ondernemen",
+        "innovatie"
+      ],
+      "titel": "Kodak vond de digitale camera uit en verloor toch",
+      "tekst": "Kodak telde 140.000 medewerkers en vond in 1975 intern de digitale camera uit. Het omarmde de omslag naar digitaal toch niet en verloor terrein. Charlie Munger noemt dit competitive destruction: snelle technologische verandering maakt oude bedrijven overbodig. Wie als eerste de golf te pakken heeft, kan volgens hem \"a long, long time\" doorgaan, wie eraf stapt blijft \"mired in the shallows\". Farnam Street maakt er een beeld van: surfen, je bepaalt het water niet, alleen hoe je erop rijdt.",
+      "kern": "Uitvinden is niet genoeg: wie de golf niet berijdt, verliest het voordeel van de uitvinding.",
+      "bron": {
+        "titel": "Ride the Wave",
+        "url": "https://fs.blog/ride-wave/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    }
+  ]
+}
