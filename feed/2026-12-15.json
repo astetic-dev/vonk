@@ -1,0 +1,410 @@
+{
+  "datum": "2026-12-15",
+  "kaarten": [
+    {
+      "id": "2026-12-15-01",
+      "pijler": "geschiedenis",
+      "tags": [
+        "landbouw",
+        "archeologie",
+        "voeding"
+      ],
+      "titel": "Het brood dat de Amazone begroef",
+      "tekst": "Wat lang voor schimmelklompen doorging, blijkt brood. Onderzoekers analyseerden 44 broden uit het Amazonegebied en vonden zetmeel van onder meer maniok, zoete aardappel, yam, mais en chilipeper. Malen, verhitten en gisten laten elk eigen sporen na op de korrels, en in sommige broden zat amylase: het deeg werd met speeksel aan het gisten gebracht.\n\nHet brood werd langzaam gebakken of gerookt tot een harde korst en daarna begraven, wat het bederf waarschijnlijk remde. Het oudste gedateerde exemplaar is gemaakt tussen 1215 en 1435.",
+      "kern": "Wat voor een schimmel doorging, was een slim bewaarde voorraad: brood onder de grond.",
+      "bron": {
+        "titel": "Begraven voor later: inheemse volken in de Amazone maakten eeuwenlang brood van knollen",
+        "url": "https://scientias.nl/begraven-voor-later-inheemse-volken-in-de-amazone-maakten-eeuwenlang-brood-van-knollen/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Cassava",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Manihot_esculenta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-090.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Franz Eugen Köhler, Köhlers Medizinal-Pflanzen · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Manihot_esculenta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-090.jpg"
+      }
+    },
+    {
+      "id": "2026-12-15-02",
+      "pijler": "wetenschap",
+      "tags": [
+        "volksgezondheid",
+        "ecologie",
+        "dierengedrag"
+      ],
+      "titel": "Hoe ver vliegt een mug voor een bloedmaaltijd?",
+      "tekst": "Onderzoekers kweekten 22.000 muggen van de soort Culex pipiens, de belangrijkste overbrenger van het West-Nijlvirus, bestoven ze met fluorescerende kleurstof en lieten ze vrij. Koolstofdioxidevallen in ringen om het uitzetpunt toonden waar ze terechtkwamen.\n\nIn stedelijk Griekenland werd 90 procent gevangen binnen ongeveer 300 meter, in landelijk Spanje binnen ongeveer 1.000 meter. Bestrijdingsrichtlijnen houden daar nog weinig rekening mee.",
+      "kern": "Muggen blijven meestal dichtbij; bestrijding werkt het best op de schaal van een buurt.",
+      "bron": {
+        "titel": "This is How Far Mosquitoes Can Travel to Drink Your Blood",
+        "url": "https://nautil.us/this-is-how-far-mosquitoes-can-travel-to-drink-your-blood-1287613",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "Culex pipiens",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Culex_pipiens_2007-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Alvesgaspar · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Culex_pipiens_2007-1.jpg"
+      }
+    },
+    {
+      "id": "2026-12-15-03",
+      "pijler": "wetenschap",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "wetenschapsfilosofie",
+        "biologie"
+      ],
+      "titel": "Als AI het antwoord geeft, wat blijft er over van begrijpen?",
+      "tekst": "Mohammed AlQuraishi (Columbia University) werkte aan eiwitvouwing tot DeepMind in 2018 met AlphaFold kwam, dat meer dan twee keer zo nauwkeurig was. AlphaFold2 (2020) voorspelde met meer dan 90 procent nauwkeurigheid. Het probleem was grotendeels opgelost.\n\nZijn les voor wiskundigen: 'There's no point fighting it.' Hij verwacht dat de wetenschap splitst in onderzoek dat werkt zonder begrijpelijke uitleg en onderzoek dat een menselijk verhaal uit de modellen destilleert. 'The journey was what mattered, and now it's all about the destination.'",
+      "kern": "Wie een probleem door AI ziet oplossen, moet bewust kiezen wat hij daarnaast nog wil begrijpen.",
+      "bron": {
+        "titel": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+        "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "AlphaFold",
+      "beeld": {
+        "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Social.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: quantamagazine.org",
+        "pagina": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+      }
+    },
+    {
+      "id": "2026-12-15-04",
+      "pijler": "geschiedenis",
+      "tags": [
+        "uitvindingen",
+        "wetenschapsgeschiedenis",
+        "elektriciteit"
+      ],
+      "titel": "Granville Woods: 45 octrooien en dozijn rechtszaken",
+      "tekst": "Granville T. Woods was een zelfgeleerd uitvinder in de elektrotechniek, bekend als de 'Black Edison'. Hij kreeg 45 octrooien. Een van zijn uitvindingen werd gekocht door Alexander Graham Bell, en toen Edison van hem verloor, bood die hem meteen een baan aan.\n\nToch bleef hij tegen geldproblemen en het Amerikaanse kastensysteem aanlopen, en hij voerde meer dan een dozijn rechtszaken. Woods overleed in 1910 op 53-jarige leeftijd.",
+      "kern": "Zelfs een uitvinder die Bell en Edison te slim af was, kwam zonder kapitaal en gelijke kansen niet ver.",
+      "bron": {
+        "titel": "Granville T. Woods: Smartest Guy in the Room",
+        "url": "https://spectrum.ieee.org/granville-t-woods",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Granville Woods",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Woodsgr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "William J. Simmons · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Woodsgr.jpg"
+      }
+    },
+    {
+      "id": "2026-12-15-05",
+      "pijler": "wetenschap",
+      "tags": [
+        "geneeskunde",
+        "gezondheid",
+        "statistiek"
+      ],
+      "titel": "Waarom kerstavond gevaarlijk is voor het hart",
+      "tekst": "In Zweden telde men tussen 1998 en 2013 alle 283.014 hartaanvallen. Rond kerst en oud en nieuw lag het aantal 15 procent hoger, en op kerstavond 37 procent: gemiddeld 69 tegen 50 op een controledag, met een piek rond 22 uur.\n\nDe oorzaken zijn waarschijnlijk, niet bewezen: kou, griep (in de week na een bevestigde griepinfectie was het risico ruim zes keer zo hoog), veel alcohol, emoties en uitgestelde zorg. Het individuele risico blijft klein: het ging om zo'n 19 extra aanvallen op ruim 9 miljoen inwoners.",
+      "kern": "Een kleine verhoging in het relatieve risico betekent voor één persoon nog weinig, maar wel dat klachten rond de feestdagen geen uitstel verdienen.",
+      "bron": {
+        "titel": "Op kerstavond krijgen opvallend veel mensen een hartaanval. Hoe komt dat?",
+        "url": "https://scientias.nl/op-kerstavond-krijgen-opvallend-veel-mensen-een-hartaanval-hoe-komt-dat/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Christmas dinner table",
+      "beeld": {
+        "url": "https://scientias.nl/wp-content/uploads/2026/12/karlneo-medical-2414782_1280.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: scientias.nl",
+        "pagina": "https://scientias.nl/op-kerstavond-krijgen-opvallend-veel-mensen-een-hartaanval-hoe-komt-dat/"
+      }
+    },
+    {
+      "id": "2026-12-15-06",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "cultuur",
+        "samenwerking"
+      ],
+      "titel": "Tryghed: veiligheid als gedeelde verantwoordelijkheid",
+      "tekst": "Het Deense tryg wordt vaak vertaald als 'veilig', maar betekent meer: een lichamelijke staat van ontspanning en vertrouwde warmte. Psycholoog Ruth Aharoni Nielsen beschrijft hoe scholen, werkplekken en voorzieningen in Denemarken zijn ingericht om onzekerheid te verminderen.\n\nWie zich veilig voelt, richt aandacht minder op dreiging en meer op openheid en samenwerking. De prijs: besluitvorming kan traag zijn en onbekende denkwijzen voelen minder tryg.",
+      "kern": "Veiligheid is niet alleen de afwezigheid van gevaar, maar een gedeelde voorwaarde om open te kunnen zijn.",
+      "bron": {
+        "titel": "What life in Denmark shows about the power of emotional safety",
+        "url": "https://psyche.co/ideas/what-life-in-denmark-shows-about-the-power-of-emotional-safety",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Nyhavn",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Nyhavn_Canal_3.jpg/1280px-The_Nyhavn_Canal_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "European Commission · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg"
+      }
+    },
+    {
+      "id": "2026-12-15-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "dinosaurussen",
+        "paleontologie",
+        "evolutie"
+      ],
+      "titel": "Een dinosaurus met korte armen die geen T. rex was",
+      "tekst": "Zo'n 24 jaar geleden werd in Mongolië een skelet ontdekt dat nu een naam heeft: Vividavenatrix pandonyx, een troodontide uit het Krijt. Zijn armen waren slechts 36 procent van de lengte van zijn benen.\n\nOnderzoekers van Johns Hopkins vergeleken bijna 250 dinosauriërs en vonden geen rechte lijn naar kortere ledematen. Armlengte kon los van lichaamsgrootte evolueren, bij elke groep op een eigen manier. Dat spreekt een eerdere studie tegen, die de kleine armen van T. rex aan zijn zware kop toeschreef.",
+      "kern": "De weg van dinosaurus naar vogel was een wirwar, geen rechte lijn.",
+      "bron": {
+        "titel": "New Short-Armed Dinosaur is Rewriting What We Know About the Evolution of Birds",
+        "url": "https://nautil.us/new-short-armed-dinosaur-is-rewriting-what-we-know-about-the-evolution-of-birds-1287603",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Troodontidae",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Troodontidae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "File:Mei Long.jpg (Bruce McAdam) File:Alaskan_troodont.jpg … · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Troodontidae.jpg"
+      }
+    },
+    {
+      "id": "2026-12-15-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "psychiatrie",
+        "geschiedenis-van-ideeen",
+        "psychologie"
+      ],
+      "titel": "Schizofrenie was nooit alleen een hersenziekte",
+      "tekst": "In 1908 gaf Eugen Bleuler de aandoening haar naam, ter vervanging van Kraepelins 'dementia praecox'. Onderzoek van Faris en Dunham in Chicago (1922-1934) toonde hogere diagnosecijfers in arme, ontwrichte wijken.\n\nNa de DSM-III (1980) en de 'Decade of the Brain' won de biologische visie. Toch bleef de verwachte doorbraak uit, en er bestaat nog steeds geen biologische test. Historica Orna Ophir pleit daarom voor brede preventie: tegen armoede, slechte huisvesting en eenzaamheid.",
+      "kern": "Een diagnose die uit de biologie niet te halen is, moet ook in de samenleving worden gezocht.",
+      "bron": {
+        "titel": "Schizophrenia was never just a brain disease",
+        "url": "https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Eugen Bleuler",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Eugen_Bleuler.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Eugen_Bleuler.png"
+      }
+    },
+    {
+      "id": "2026-12-15-09",
+      "pijler": "wetenschap",
+      "tags": [
+        "geneeskunde",
+        "evolutie",
+        "biologie"
+      ],
+      "titel": "Waarom bloeden mensen elke maand? Niemand weet het zeker",
+      "tekst": "De functie van menstruatie is nog steeds onbekend. Margie Profet stelde in 1993 dat het de baarmoeder beschermt tegen ziekteverwekkers die met sperma binnenkomen. Beverly Strassmann testte dat en vond geen bewijs. Zij wijst erop dat het onderhouden van het slijmvlies energie kost, zodat afstoten goedkoper kan zijn.\n\nColin Finn ziet bloeding als onvermijdelijk gevolg van een gespecialiseerd slijmvlies en een diep indringend embryo. Emera, Romero en Wagner (2012) opperden dat spontane decidualisatie de baarmoeder selectiever maakt.",
+      "kern": "Een alledaags verschijnsel kan wetenschappelijk nog een open vraag zijn.",
+      "bron": {
+        "titel": "Waarom worden mensen ongesteld?",
+        "url": "https://www.nemokennislink.nl/publicaties/waarom-worden-mensen-ongesteld/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Menstrual cycle",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/MenstrualCycle2_en.svg/1280px-MenstrualCycle2_en.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Isometrik · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:MenstrualCycle2_en.svg"
+      }
+    },
+    {
+      "id": "2026-12-15-10",
+      "pijler": "denken",
+      "tags": [
+        "ecologie",
+        "systeemdenken",
+        "natuurbeheer"
+      ],
+      "titel": "Landen kennen hun eigen ecosystemen niet",
+      "tekst": "In 1935 introduceerde Arthur Tansley het woord 'ecosystem'. Bijna negentig jaar later hebben de meeste van de 196 partijen bij het biodiversiteitsverdrag hun ecosystemen nog niet in kaart gebracht, schrijft ecologe Nathalie Pettorelli.\n\nDe focus op losse soorten kan averechts werken: na de verhuizing van Tasmaanse duivels naar Maria Island verdwenen de pinguïnkolonies. Bij het Britse Knepp-project steeg het aantal geteld vogels van 55 (22 soorten) in 2007 naar 559 (51 soorten) in 2025.",
+      "kern": "Wie natuur wil beschermen, moet eerst het hele systeem kennen, niet alleen de beroemde soort.",
+      "bron": {
+        "titel": "Why do so few nations know which ecosystems they have?",
+        "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Arthur Tansley",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Arthur-Tansley-1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Anonymous · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Arthur-Tansley-1893.jpg"
+      }
+    },
+    {
+      "id": "2026-12-15-11",
+      "pijler": "wetenschap",
+      "tags": [
+        "dierengedrag",
+        "ecologie",
+        "volksgezondheid"
+      ],
+      "titel": "Muizen poetsen elkaar vaker als er teken zijn",
+      "tekst": "Witvoetmuizen poetsen hun broers en zussen twee keer zo vaak als er teken in de buurt zijn. Dat helpt: in slechts 8 procent van de gevallen lukte het teken zich vast te zetten. Onderzoeker Erika Machtinger denkt dat dit de verspreiding van de ziekte van Lyme kan beperken.",
+      "kern": "Een beetje onderlinge verzorging kan een parasiet buiten de deur houden.",
+      "bron": {
+        "titel": "Elkaar een handje helpen met schoonmaken: muizen doen het in de buurt van teken",
+        "url": "https://scientias.nl/elkaar-een-handje-helpen-met-schoonmaken-muizen-doen-het-in-de-buurt-van-teken/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "White-footed mouse",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/White-footed_Mouse%2C_Cantley%2C_Quebec.jpg/1280px-White-footed_Mouse%2C_Cantley%2C_Quebec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "D. Gordon E. Robertson · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:White-footed_Mouse,_Cantley,_Quebec.jpg"
+      }
+    },
+    {
+      "id": "2026-12-15-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "romeinse-rijk",
+        "militair"
+      ],
+      "titel": "Goud, Jupiter en een kom van Martinus aan de Romeinse grens",
+      "tekst": "Studenten van Newcastle University groeven bij Redesdale, aan de Romeinse grens in het noordoosten van Engeland, voorwerpen op die bij elites en militaire dienst horen.\n\nDe vondsten: een gouden ketting van bijna acht centimeter, een carneolen intaglio met Jupiter, een Victoria-figuur en een adelaar (de vierde op deze plek) en een kom met de gedeeltelijke naam 'Martin', waarschijnlijk Martinus.",
+      "kern": "Op een enkele opgraving komen gewone namen en kostbare sieraden van legerdienst samen.",
+      "bron": {
+        "titel": "Students Recover Roman Military Artifacts in Northern England",
+        "url": "https://archaeology.org/news/2026/11/20/students-recover-roman-military-artifacts-in-northern-england/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldZoek": "Roman intaglio Jupiter",
+      "beeld": {
+        "url": "https://archaeology.org/wp-content/uploads/2026/11/News-20261120-England-Roman-Peltate.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: archaeology.org",
+        "pagina": "https://archaeology.org/news/2026/11/20/students-recover-roman-military-artifacts-in-northern-england/"
+      }
+    },
+    {
+      "id": "2026-12-15-13",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "relaties",
+        "gedrag"
+      ],
+      "titel": "Ambivalentie: zorgen en toch twijfelen",
+      "tekst": "Ambivalentie in een relatie is niet hetzelfde als onverschilligheid. Het is 'I care a lot, but I'm torn', terwijl onverschilligheid dichter bij 'I'm not especially drawn in' ligt. Psycholoog Francesca Righetti (VU Amsterdam) plaatst het in een kader met vier kwadranten: overwegend positief, overwegend negatief, onverschillig en ambivalent.\n\nHet kost iets: ambivalentie hangt samen met slechtere relatiekwaliteit, meer piekeren en vroege tekenen van hart- en vaatrisico, zoals hogere bloeddruk. De partner ervaart de wisselingen als onvoorspelbaar. Righetti noemt het 'the emotional equivalent of a blinking yellow light': de relatie doet er nog toe.",
+      "kern": "Wie twijfelt terwijl hij zorgt, zit niet in een eindstation maar bij een knipperend geel licht.",
+      "bron": {
+        "titel": "What does it mean to have relationship ambivalence?",
+        "url": "https://psyche.co/ideas/what-does-it-mean-to-have-relationship-ambivalence",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "yellow traffic light blinking",
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/0cb0c655-5652-45a8-a076-b67ccd91c864/sz-panos_00376515.jpg?top=130&left=0&cropWidth=2496&cropHeight=1404&width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: psyche.co",
+        "pagina": "https://psyche.co/ideas/what-does-it-mean-to-have-relationship-ambivalence"
+      }
+    },
+    {
+      "id": "2026-12-15-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "hartziekten",
+        "genetica",
+        "kunstmatige-intelligentie"
+      ],
+      "titel": "Een filmtruc laat het kloppende hart zien",
+      "tekst": "Onderzoekers zetten meer dan 78.000 stilstaande MRI-scans uit de UK Biobank om in bewegende 3D-beelden, met motion-capturetechniek uit de filmwereld. Per beeld volgden ze zo'n 1.200 punten, met 50 beelden per hartslag.\n\nAI zocht naar kleine verschillen in hartbeweging en koppelde die aan DNA: 39 genetische loci. Ze wezen op meer celtypen dan alleen spiercellen, zoals zenuw- en immuuncellen.",
+      "kern": "Niet alleen de spier bepaalt hoe het hart beweegt: een heel team van cellen doet mee.",
+      "bron": {
+        "titel": "Scientists Use Movie Magic to Create Mesmerizing Videos of the Beating Heart",
+        "url": "https://nautil.us/scientists-use-movie-magic-to-create-mesmerizing-videos-of-the-beating-heart-1287594",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "Heart",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Heart_anterior_exterior_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Jerm · CC BY 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.png"
+      }
+    },
+    {
+      "id": "2026-12-15-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "slaap",
+        "gezondheid",
+        "hersenen"
+      ],
+      "titel": "Helpt geluid echt om te slapen?",
+      "tekst": "Witte en roze ruis maskeren storend lawaai, en natuurgeluiden kunnen ontspanning oproepen. Een meta-analyse uit 2025 concludeerde dat geluidsinterventies de ernst van slapeloosheid verminderen.\n\nEen nieuwere route: korte geluiden afspelen op de pieken van trage hersengolven in diepe slaap, een 'pacemaker' voor die golven, zegt Marc Züst van de Universiteit van Bern. Roze ruis de hele nacht bleek in een studie wel de remslaap te verkorten. Het bewijs groeit, maar is nog niet volledig.",
+      "kern": "Geluid is een stuk van de puzzel tegen slapeloosheid, geen wondermiddel.",
+      "bron": {
+        "titel": "Are bedtime sounds actually helpful for getting to sleep?",
+        "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "sleeping bedroom night",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Vogtsbauernhof_-_Bedroom_01.JPG/1280px-Vogtsbauernhof_-_Bedroom_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "H. Zell · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Vogtsbauernhof_-_Bedroom_01.JPG"
+      }
+    }
+  ]
+}
