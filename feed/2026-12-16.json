@@ -1,0 +1,386 @@
+{
+  "datum": "2026-12-16",
+  "kaarten": [
+    {
+      "id": "2026-12-16-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "echolocatie",
+        "vleermuizen",
+        "dierlijke-cognitie"
+      ],
+      "titel": "Vleermuizen gebruiken geluidsspiegels om om de hoek te kijken",
+      "tekst": "Een grote bruine vleermuis (Eptesicus fuscus) kan objecten waarnemen die om een hoek liggen. Het trucje: ze richten hun gerichte sonarbundel op een reflecterend paneel en gebruiken dat als een akoestische spiegel.\n\nBij lastiger opdrachten passen ze hun echolocatie aan. Ze sturen snelle salvo's van roepjes, korten die in naarmate ze het doel naderen en verbreden hun toonhoogtebereik voor meer geluidsdetail. Nikita Finger van Johns Hopkins University presenteerde het onderzoek op de 191e bijeenkomst van de Acoustical Society of America.",
+      "kern": "Echolocatie werkt ook indirect: wie geluid laat terugkaatsen, ziet verder dan de rechte lijn.",
+      "bron": {
+        "titel": "How Bats See Around Corners",
+        "url": "https://nautil.us/how-bats-see-around-corners-1287647",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Big brown bat",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Big_brown_bat_crawl.png/1280px-Big_brown_bat_crawl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "John MacGregor (Land Between the Lakes KY/TN) · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Big_brown_bat_crawl.png"
+      }
+    },
+    {
+      "pijler": "geschiedenis",
+      "tags": [
+        "verenigde-staten",
+        "politieke-filosofie",
+        "geschiedenis-van-ideeen"
+      ],
+      "titel": "Louis Hartz: het Amerikaanse liberalisme als nationaal geloof",
+      "tekst": "In The Liberal Tradition in America (1955) noemde de Harvard-historicus Louis Hartz het Amerikaanse liberalisme een nationaal geloof dat geen ruimte laat voor afwijkende meningen. Volgens historicus Harvey Neptune is het boek geen lofzang maar een scherpe kritiek, die ten onrechte patriottisch is gelezen.\n\nHartz' verklaring: de koloniën kenden vrijwel geen feodaal verleden, waardoor Lockeaanse ideeën vanzelfsprekend waren. Shays' opstand van 1787 was in zijn woorden de uiterste grens van het Amerikaanse radicalisme. Hij pleitte voor intellectuele openheid naar de rest van de wereld.",
+      "kern": "Een idee dat iedereen deelt, wordt onzichtbaar, en dus ook ongetoetst.",
+      "bron": {
+        "titel": "Liberal absolutism",
+        "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Louis Hartz",
+      "id": "2026-12-16-02",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: aeon.co",
+        "pagina": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america"
+      }
+    },
+    {
+      "pijler": "denken",
+      "tags": [
+        "leren",
+        "productiviteit",
+        "werk"
+      ],
+      "titel": "Waarom werkgevers leren in de weg zitten",
+      "tekst": "Volgens Farnam Street bevorderen de meeste organisaties een cultuur die leren en spelen tegenwerkt: wie niet zichtbaar bezig is, voelt zich schuldig. Lyndon Johnson mocht 's middags op kantoor een dutje doen, waarschijnlijk omdat hij president was; de meeste mensen hebben die vrijheid niet.\n\nBarbara Oakley beschrijft in A Mind for Numbers de diffuse denkmodus, die ontstaat als je je aandacht ontspant en de geest laat dwalen. Dennis Tirch ziet zelfcompassie als manier om dat schuldgevoel te verminderen.",
+      "kern": "Rust en dwalen horen bij leren, maar schuldgevoel houdt ze weg.",
+      "bron": {
+        "titel": "Let Go of the Learning Baggage",
+        "url": "https://fs.blog/learning-baggage/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Lyndon B. Johnson",
+      "id": "2026-12-16-03",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Arnold Newman · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(2).jpg"
+      }
+    },
+    {
+      "pijler": "wetenschap",
+      "tags": [
+        "neurowetenschap",
+        "farmacologie",
+        "geestelijke-gezondheid"
+      ],
+      "titel": "Hoe werkt ketamine tegen depressie? Dat is nog niet zeker",
+      "tekst": "Eén infuus met een lage dosis ketamine kan bij behandelingsresistente depressie de klachten sterk verminderen. Een lage dosis ligt rond 0,5 milligram per kilogram lichaamsgewicht, tegenover ongeveer 2 voor narcose.\n\nKetamine remt de NMDA-receptor voor glutamaat. De disinhibitiehypothese stelt dat het vooral remmende neuronen blokkeert, waardoor de glutamaatafgifte stijgt. Bij mensen is dat nog niet bewezen. Mogelijk werkt het ook via astrocyten, schrijft promovendus Samantha Schwarz. In 2019 kreeg esketamine (Spravato) als neusspray FDA-goedkeuring.",
+      "kern": "Een medicijn kan aantoonbaar werken terwijl het mechanisme nog een open vraag is.",
+      "bron": {
+        "titel": "A Neuroscientist Explains Ketamine's Curious Biochemistry",
+        "url": "https://nautil.us/a-neuroscientist-explains-ketamines-curious-biochemistry-1287625",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Ketamine",
+      "id": "2026-12-16-04",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ketamine2DCSD.svg/1280px-Ketamine2DCSD.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Fuse809 · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Ketamine2DCSD.svg"
+      }
+    },
+    {
+      "pijler": "geschiedenis",
+      "tags": [
+        "romeinse-rijk",
+        "archeologie",
+        "oudheid"
+      ],
+      "titel": "Een Romeins opschrift dat mogelijk Domitianus wiste",
+      "tekst": "Nieuwe laserscans suggereren dat het 2000 jaar oude opschrift van het Colosseum mogelijk niet alleen de bouw door Vespasianus en Titus erkende, maar ook de verbouwing door Domitianus. Hij liet doorgangen, liften en valluiken aanleggen, waardoor dieren en decors de arena in konden.\n\nAls het opschrift hem noemde, verklaart dat volgens Alison Cooley (University of Warwick) waarom de letters later zijn verwijderd: na zijn moord in 96 n.Chr. werd Domitianus van veel openbare monumenten gewist. Het blijft een voorlopige herlezing.",
+      "kern": "Gewiste namen laten sporen na, en nieuwe scans kunnen ze weer leesbaar maken.",
+      "bron": {
+        "titel": "Laser Scans Offer New Look at Roman Colosseum Inscription",
+        "url": "https://archaeology.org/news/2026/12/08/laser-scans-offer-new-look-at-roman-colosseum-inscription/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Colosseum",
+      "id": "2026-12-16-05",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/1280px-Colosseo_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "FeaturedPics · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+      }
+    },
+    {
+      "pijler": "denken",
+      "tags": [
+        "relaties",
+        "psychologie",
+        "gezondheid"
+      ],
+      "titel": "Waarom een relatie voor mannen zwaarder weegt",
+      "tekst": "Onderzoeker Iris Wahring analyseerde meer dan 50 empirische studies en meta-analyses en concludeert dat romantische relaties voor mannen belangrijker zijn dan voor vrouwen. Een meta-analyse van Yafeng Wang (Wuhan University, 2020) met 7,9 miljoen personen vond dat ongehuwde mannen een 46 procent hoger sterfterisico hadden dan gehuwde mannen, tegenover 22 procent bij vrouwen.\n\nMannen krijgen buiten de relatie weinig emotionele steun, een 'intimacy deficit'. Volgens studies uit de VS, Duitsland en Nederland gaat 60 tot 70 procent van de breuken en scheidingen van vrouwen uit.",
+      "kern": "Wie vriendschappen en emotionele openheid verwaarloost, maakt één relatie tot enige reddingslijn.",
+      "bron": {
+        "titel": "Why romantic relationships matter more to men than to women",
+        "url": "https://psyche.co/ideas/why-romantic-relationships-matter-more-to-men-than-to-women",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "id": "2026-12-16-06",
+      "leesmin": 2,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-16-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "supernova",
+        "witte-dwergen"
+      ],
+      "titel": "Dertig jaar van een supernova-overblijfsel in dertig seconden",
+      "tekst": "Een time-lapse van NASA combineert beelden van 1988 tot 2016 van het overblijfsel van Tycho's supernova. De Deense astronoom Tycho Brahe zag de explosie meer dan 450 jaar geleden twee weken lang overdag.\n\nWaarschijnlijk explodeerde een witte dwerg: óf door materie van een metgezel op te zuigen, óf in een 'death spiral' van twee witte dwergen. De schokgolf reist met zo'n 5 miljoen mijl per uur, maar gas en stof tussen de sterren remmen hem af. De wolk is zo'n 25 lichtjaar breed.",
+      "kern": "Ook een explosie van vierhonderd jaar oud blijft in beweging, en dat is te filmen.",
+      "bron": {
+        "titel": "This Time-Lapse Video Captures 30 Years of Tycho's Supernova Remnant in Just 30 Seconds",
+        "url": "https://nautil.us/this-time-lapse-video-captures-30-years-of-tychos-supernova-remnant-in-just-30-seconds-1287631",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Tycho's Supernova",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Tycho-supernova-xray.jpg/1280px-Tycho-supernova-xray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA/CXC/Rutgers/J.Warren & J.Hughes et al. · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Tycho-supernova-xray.jpg"
+      }
+    },
+    {
+      "id": "2026-12-16-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "oudheid",
+        "religie"
+      ],
+      "titel": "Mogelijk het vroegste wierook ter wereld, in een Saoedische steenstructuur",
+      "tekst": "Bij Jebel Dhaya, een mustatil (grote rechthoekige steenstructuur) in het noorden van Saoedi-Arabië, vonden archeologen een kleine stenen nis met vijf duidelijke sporen van roet en as. Radiokoolstofdatering plaatst de lagen in minder dan een eeuw rond 4800 v.Chr.\n\nChemische analyse vond hars van coniferen (den of jeneverbes) waarvan de dichtstbijzijnde bron meer dan 450 mijl verderop lag, plus sporen van Pistacia. Het team van het Max Planck Institute of Geoanthropology publiceerde in PNAS. Het eerder oudst bekende wierook stamt uit het Egypte van de 4e eeuw v.Chr.",
+      "kern": "Mensen brandden mogelijk al zesduizend jaar vóór Egypte geurende hars, met materiaal van ver weg.",
+      "bron": {
+        "titel": "Archeologists May Have Discovered the Earliest Evidence of Incense Burning",
+        "url": "https://nautil.us/archeologists-may-have-discovered-the-earliest-evidence-of-incense-burning-1287416",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Mustatil Saudi Arabia",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/pnas_2026-39632_Figure_1.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/archeologists-may-have-discovered-the-earliest-evidence-of-incense-burning-1287416"
+      }
+    },
+    {
+      "id": "2026-12-16-09",
+      "pijler": "denken",
+      "tags": [
+        "communicatie",
+        "taal",
+        "taalfilosofie"
+      ],
+      "titel": "Taal is geen code",
+      "tekst": "'Peter werd boos en Mary vertrok' en 'Mary vertrok en Peter werd boos' bevatten dezelfde woorden, maar de tweede zin suggereert dat Peter iets van Mary wil. Volgens Deirdre Wilson en Dan Sperber is menselijke taal geen code, want een echte code heeft een één-op-één relatie met betekenis.\n\nZegt Mary na een saai feest 'Dat was leuk', dan drukt ze minachting uit. Wie wil begrijpen wat iemand bedoelt, moet context en toon meelezen. De les van Farnam Street: wees niet pedant.",
+      "kern": "Betekenis zit niet alleen in de woorden, maar in de context waarin ze vallen.",
+      "bron": {
+        "titel": "Language: Why We Hear More Than Words",
+        "url": "https://fs.blog/language-not-just-code/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-16-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "zintuigen",
+        "evolutie",
+        "biologie"
+      ],
+      "titel": "Smaak zonder tong: van kwallen tot kolibries",
+      "tekst": "Smaak is niet voorbehouden aan de menselijke tong. Bij een kwal komt glutathion vrij zodra prooi de netelcellen van de tentakels raakt. Sensorcellen merken dat op en de mond gaat open, zonder hersenen.\n\nMuggen proeven met hun poten de huid voordat ze bijten; bittere stoffen zoals DEET activeren daar bittere receptoren. Kolibries missen de receptor voor zoet, maar gebruiken hun umami-receptor, met veranderde structuur, om suikers waar te nemen.",
+      "kern": "Evolutie bouwt smaak telkens opnieuw om uit dezelfde moleculaire receptoren.",
+      "bron": {
+        "titel": "How do jellyfish, mosquitoes and hummingbirds taste food without a vertebrate tongue?",
+        "url": "https://theconversation.com/how-do-jellyfish-mosquitoes-and-hummingbirds-taste-food-without-a-vertebrate-tongue-294963",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Hummingbird",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Trinidad_and_Tobago_hummingbirds_composite.jpg/1280px-Trinidad_and_Tobago_hummingbirds_composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Trinidad_and_Tobago_hummingbirds_composite.jpg"
+      }
+    },
+    {
+      "id": "2026-12-16-11",
+      "pijler": "wetenschap",
+      "tags": [
+        "amazone",
+        "natuurbehoud",
+        "recht"
+      ],
+      "titel": "Wat beschermt de Peruaanse Amazone eigenlijk?",
+      "tekst": "De bescherming van de Peruaanse Amazone berust grotendeels op afgelegenheid, schrijft onderzoeker Paula Lozada na drie maanden vrijwilligerswerk bij de bosdienst van reservaat Megantoni. Stijgende metaalprijzen voeden illegale mijnbouw, en de officiële mijnbouwinvestering in Peru groeide ten opzichte van vorig jaar met 42,7 procent.\n\nKwik vervuilt het leefgebied en boswachters zonder wapens kunnen weinig doen. Een geplande weg kan dorpen helpen koffie te verkopen, maar 'gaat altijd twee kanten op'. Lozada pleit ervoor de Urubamba en het regenwoud juridisch als een levend geheel te erkennen.",
+      "kern": "Een natuurgebied is pas veilig als de wet het hele ecosysteem beschermt, niet alleen de grens.",
+      "bron": {
+        "titel": "Hoe veilig is de beschermde Amazone?",
+        "url": "https://nemokennislink.nl/publicaties/hoe-veilig-is-de-beschermde-amazone/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Megantoni National Sanctuary",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Santuario_Nacional_Megantoni_002_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Uriel caballero quispitupa · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Santuario_Nacional_Megantoni_002_17.jpg"
+      }
+    },
+    {
+      "pijler": "denken",
+      "tags": [
+        "sociale-media",
+        "digitale-autonomie",
+        "maatschappij"
+      ],
+      "titel": "Stoppen met social media is lastiger dan het lijkt",
+      "tekst": "Auteur Kas Jansma vroeg zijn Meta-gegevens op en zag dat zijn advertentie-interesses uit vijf onderwerpjes bestonden: podcasts, muziek, muziekles, journalistiek en reizen. Marissa Memelink van SETUP stelt dat het verdienmodel van Meta woede en polarisatie beloont: 'Het is eigenlijk meer asociale dan sociale media geworden.'\n\nWeggaan is volgens haar ook emotioneel zwaar: 'Dat is een proces van rouw.' Alternatieven als Bluesky en Pixelfed hebben weinig gebruikers. Jansma deactiveert Instagram als proef, die hij kan terugdraaien.",
+      "kern": "Een platform verlaten is deels een rekensom, deels een afscheid.",
+      "bron": {
+        "titel": "Wel of niet stoppen met social media",
+        "url": "https://nemokennislink.nl/publicaties/wel-of-niet-stoppen-met-social-media/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "id": "2026-12-16-12",
+      "leesmin": 2,
+      "geenBeeld": true
+    },
+    {
+      "pijler": "wetenschap",
+      "tags": [
+        "honden",
+        "genetica",
+        "middeleeuwen"
+      ],
+      "titel": "Europese hondenrassen blijken middeleeuws",
+      "tekst": "Rond 4000 jaar geleden leefde in een groot deel van Europa een genetisch homogene hondenpopulatie. In de ijzertijd bestonden al hondentypen voor specifieke taken, maar daaruit ontstonden de huidige rassen niet.\n\nOnderzoekers analyseerden 51 hondengenomen uit Spanje, Duitsland en Hongarije en combineerden die met onder meer meer dan 300 genomen van moderne rassen en dorpshonden. De belangrijkste Europese lijnen ontstonden pas in de middeleeuwen, volgens Laura Botigué door economische groei, mobiliteit en handelsnetwerken. Een hond uit Barcelona uit de 12e of 13e eeuw lijkt nauw verwant aan de Spaanse greyhound.",
+      "kern": "Rassen zijn geen oeroude lijnen maar een product van handel en verkeer.",
+      "bron": {
+        "titel": "Genome Study Examines Roots of Europe's Modern Dog Breeds",
+        "url": "https://archaeology.org/news/2026/12/11/genome-study-examines-roots-of-europes-modern-dog-breeds/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": true,
+      "beeldWiki": "Greyhound",
+      "id": "2026-12-16-13",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/GraceTheGreyhound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Neurodoc · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:GraceTheGreyhound.jpg"
+      }
+    },
+    {
+      "id": "2026-12-16-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "eiwitten",
+        "wetenschapsfilosofie"
+      ],
+      "titel": "AlphaFold voorspelt eiwitten, maar verklaart het vouwen niet",
+      "tekst": "AlphaFold voorspelt de driedimensionale vorm van een eiwit uit de aminozuurvolgorde. Dat is het voorspellende deel van het eiwitvouwingsprobleem, niet het hele probleem. Filosoof Gregor Greslehner wijst erop dat het niet verklaart hoe en waarom eiwitten vouwen.\n\nHet systeem heeft blinde vlekken, bijvoorbeeld bij transmembraaneiwitten en intrinsiek ongestructureerde eiwitten. Persberichten die het probleem 'opgelost' noemden, waren volgens hem hype. Zijn conclusie: AI blijft een wetenschappelijk hulpmiddel, niet meer, maar ook niet minder.",
+      "kern": "Voorspellen is niet hetzelfde als begrijpen.",
+      "bron": {
+        "titel": "AI is a good scientific tool – no more, but also no less",
+        "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "AlphaFold",
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: aeon.co",
+        "pagina": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
+      }
+    },
+    {
+      "id": "2026-12-16-15",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "sociale-psychologie",
+        "angst"
+      ],
+      "titel": "Stilletjes weggaan: onbeleefd of slimme zelfzorg?",
+      "tekst": "'French leave' en 'Irish goodbye': het stilletjes verlaten van een feest heeft meerdere namen. Trudy Meehan van het RCSI schrijft dat het voor mensen met angst, introversie, neurodivergentie of een chronische ziekte juist energie kan sparen. Sommige psychologen zien het als copingstrategie.\n\nHaar adviezen: laat de gastheer vooraf weten dat je misschien zonder afscheid vertrekt, vraag je af of je vertrek je sociale leven vergroot of verkleint, en toets je zelfkritiek achteraf aan de werkelijkheid, want angst vertekent hoe je je gedrag beoordeelt.",
+      "kern": "Een afscheid overslaan kan zorg voor jezelf zijn, mits je het bewust en eerlijk doet.",
+      "bron": {
+        "titel": "From 'French leave' to 'Irish goodbyes': why you may be right to exit a party without saying goodbye",
+        "url": "https://theconversation.com/from-french-leave-to-irish-goodbyes-why-you-may-be-right-to-exit-a-party-without-saying-goodbye-281994",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    }
+  ]
+}
