@@ -1,0 +1,392 @@
+{
+  "datum": "2026-12-17",
+  "kaarten": [
+    {
+      "id": "2026-12-17-01",
+      "pijler": "denken",
+      "tags": [
+        "wetenschapsfilosofie",
+        "falsificatie",
+        "karl-popper"
+      ],
+      "titel": "Eén zwarte zwaan weerlegt een regel die duizend witte bevestigen",
+      "tekst": "Europeanen zagen eeuwenlang alleen witte zwanen. Duizend, een miljoen, een miljard: geen aantal bewijst dat alle zwanen wit zijn. In 1697 trof de Nederlandse ontdekkingsreiziger Willem de Vlamingh in Australië zwarte zwanen aan, en die ene vondst volstond om de regel onderuit te halen. Dat is de kern van falsifieerbaarheid, het principe dat wetenschapsfilosoof Karl Popper bekend maakte.",
+      "kern": "Een bewering is pas wetenschappelijk als één tegenvoorbeeld haar kan ontkrachten.",
+      "bron": {
+        "titel": "Wist je dat Europeanen pas sinds het einde van de 17de eeuw wisten dat er zwarte zwanen bestaan?",
+        "url": "https://scientias.nl/wist-je-dat-europeanen-pas-sinds-het-einde-van-de-17de-eeuw-wisten-dat-er-zwarte-zwanen-bestaan/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "Black swan",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Black_swan_%28Cygnus_atratus%29_Scottsdale.jpg/1280px-Black_swan_%28Cygnus_atratus%29_Scottsdale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Black_swan_(Cygnus_atratus)_Scottsdale.jpg"
+      }
+    },
+    {
+      "id": "2026-12-17-02",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "vroege-heelal",
+        "sterrenvorming"
+      ],
+      "titel": "Een gaswolk met 11.000 keer minder koolstof dan de zon",
+      "tekst": "Astronomen vonden in een sterrenstelsel van 1,1 miljard jaar na de oerknal de meest ongerepte gaswolk tot nu toe: ruim 11.000 keer minder koolstof dan de zon. Het gas verraadt zich via het licht van een quasar erachter, want elk element houdt licht van een eigen golflengte tegen.\n\nKoolstof en zuurstof helpen gas afkoelen. Zonder genoeg daarvan klontert het slecht samen tot kleine brokken, en konden er vooral zware sterren ontstaan. Het blijft wel één wolk, gezien langs één zichtlijn.",
+      "kern": "Hoe schoner het gas, hoe zwaarder de sterren die eruit konden groeien.",
+      "bron": {
+        "titel": "Astronomen vinden een bijna onaangeroerd stukje van het vroege heelal",
+        "url": "https://scientias.nl/astronomen-vinden-een-bijna-onaangeroerd-stukje-van-het-vroege-heelal/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Quasar",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Artist%27s_rendering_ULAS_J1120%2B0641.jpg/1280px-Artist%27s_rendering_ULAS_J1120%2B0641.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "ESO/M. Kornmesser · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Artist%27s_rendering_ULAS_J1120%2B0641.jpg"
+      }
+    },
+    {
+      "id": "2026-12-17-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "pearl-harbor",
+        "tweede-wereldoorlog",
+        "archieven"
+      ],
+      "titel": "Negen woorden over Pearl Harbor, na 85 jaar teruggevonden",
+      "tekst": "\"HOSTILITIES WITH JAPAN COMMENCED WITH AIR RAID ON PEARL.\" Dit telegram van negen woorden, verstuurd door admiraal Husband E. Kimmel, werd op 7 december 1941 om 15.38 uur in Washington ontvangen: 10.08 uur in Hawaï, dat 5,5 uur achterliep.\n\nHet National Archives vond het document terug en toont het tot 5 januari 2027. Volgens William Brown, waarnemend inspecteur-generaal, ontving het ministerie van Oorlog het kort na, of zelfs tijdens, de aanval.",
+      "kern": "Een archiefstuk van negen woorden legt vast hoe snel het nieuws van een aanval Washington bereikte.",
+      "bron": {
+        "titel": "A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'",
+        "url": "https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Attack on Pearl Harbor",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Attack_on_Pearl_Harbor_Japanese_planes_view.jpg/1280px-Attack_on_Pearl_Harbor_Japanese_planes_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Imperial Japanese Navy · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Attack_on_Pearl_Harbor_Japanese_planes_view.jpg"
+      }
+    },
+    {
+      "id": "2026-12-17-04",
+      "pijler": "denken",
+      "tags": [
+        "politiek",
+        "besluitvorming",
+        "publiek-debat"
+      ],
+      "titel": "Het Overton-venster: politici volgen vaker dan ze sturen",
+      "tekst": "Het Overton-venster is de reeks ideeën die op een bepaald moment politiek aanvaardbaar is voor de brede bevolking. Joseph Overton schetste het begin jaren negentig als een spectrum van meer naar minder vrijheid ten opzichte van de overheid. Collega Joseph Lehman, die het naar hem noemde, ziet een veelgemaakte denkfout: wetgevers verschuiven het venster niet, ze zoeken juist uit waar het zit. Joshua Treviño onderscheidde zes niveaus, van \"unthinkable\" tot \"policy\".",
+      "kern": "Politieke haalbaarheid hangt af van wat het publiek aanvaardbaar vindt, niet van wat politici zelf willen.",
+      "bron": {
+        "titel": "Overton window",
+        "url": "https://en.wikipedia.org/wiki/Overton_window",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Overton window",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Overton_Window_diagram.svg/1280px-Overton_Window_diagram.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Hydrargyrum · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Overton_Window_diagram.svg"
+      }
+    },
+    {
+      "id": "2026-12-17-05",
+      "pijler": "wetenschap",
+      "tags": [
+        "klimaat",
+        "wolken",
+        "opwarming"
+      ],
+      "titel": "Wolken verschuiven naar de nacht en versterken de opwarming",
+      "tekst": "Bij hogere temperaturen nemen dikke, hoge tropische wolken overdag sterker af dan 's nachts. Overdag wordt dus minder zonlicht teruggekaatst en neemt de aarde meer zonne-energie op. Onderzoekers van de Universiteit Hamburg schatten het extra effect op 0,11 watt per vierkante meter per graad opwarming in de tropen, ongeveer een kwart van wat eerder aan wolkenveranderingen werd toegeschreven. Waarom het ritme verschuift, is nog onbekend.",
+      "kern": "Niet alleen hoeveel wolken er zijn telt, ook wanneer ze er zijn.",
+      "bron": {
+        "titel": "Wolken veranderen hun dag-nachtritme – en dat is slecht nieuws voor onze planeet",
+        "url": "https://scientias.nl/wolken-veranderen-hun-dag-nachtritme-en-dat-is-slecht-nieuws-voor-onze-planeet/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "cumulonimbus tropical clouds",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cumulonimbus_cloud_over_Africa.jpg/1280px-Cumulonimbus_cloud_over_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_cloud_over_Africa.jpg"
+      }
+    },
+    {
+      "id": "2026-12-17-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "vikingen",
+        "zwaarden",
+        "metaalkunde"
+      ],
+      "titel": "Het Ulfberht-zwaard met een spelfout",
+      "tekst": "Meer dan 150 zwaarden met het opschrift \"Ulfberht\" zijn gevonden in Noord-Europa. Het zwaard van Pöytyä draagt een foutief gespelde inscriptie, en chemisch wijkt het af van de andere Finse Vikingzwaarden die onderzoekers van de Universiteit van Helsinki analyseerden. Volgens Mikko Moilanen wijst dat op een kopie die de oorspronkelijke maaktradities nabootst. Of die kopie in Finland is gemaakt, is nog niet vastgesteld.",
+      "kern": "Ook in de Vikingtijd bestond er al een merknaam die werd nagemaakt.",
+      "bron": {
+        "titel": "Finland's Viking Age Swords Analyzed",
+        "url": "https://archaeology.org/news/2026/12/16/finlands-viking-age-swords-analyzed/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Ulfberht swords",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Lorange_1889_TabI.jpg/1280px-Lorange_1889_TabI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "H Bucher jnr del · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Lorange_1889_TabI.jpg"
+      }
+    },
+    {
+      "id": "2026-12-17-07",
+      "pijler": "denken",
+      "tags": [
+        "geheugen",
+        "psychologie",
+        "herinnering"
+      ],
+      "titel": "Elke keer dat je terugdenkt, bouw je de herinnering opnieuw",
+      "tekst": "Een herinnering is geen opname die je terugspeelt. Bij elk herinneren zet het brein overgebleven fragmenten opnieuw in elkaar en vult het gaten aan met algemene kennis, je huidige stemming en je doelen.\n\nVertellen herschrijft bovendien: details sneuvelen, en daarna onthoud je vaak je eigen versie beter dan de ervaring zelf. Het verhaal dat bij het diner steeds terugkomt, wordt zo gaandeweg de herinnering.",
+      "kern": "Een herinnering die vaak wordt verteld, wordt steeds meer het verhaal en steeds minder het voorval.",
+      "bron": {
+        "titel": "Why Your Holiday Memories Keep Changing",
+        "url": "https://nautil.us/why-your-holiday-memories-keep-changing-1287668",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-17-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "melkweg",
+        "gaia",
+        "sterrenkunde"
+      ],
+      "titel": "Twee miljard sterren op één kaart van de Melkweg",
+      "tekst": "De Gaia-telescoop leverde de meest gedetailleerde 3D-kaart van de Melkweg tot nu toe, met ongeveer twee miljard sterren. De nieuwe dataset, DR4, gebruikt de helft van alle waarnemingen uit de 11 jaar dat de telescoop actief was: ongeveer 400 terabyte en 1,5 biljoen waarnemingen.\n\nDonkere vlekken op de kaart zijn geen leegte, maar interstellair gas en stof dat het licht van verder weg gelegen sterren blokkeert. Ook ontdekte men 23 extra dormante zwarte gaten.",
+      "kern": "Een donkere plek op een sterrenkaart kan een wolk zijn die iets verbergt, en geen leegte.",
+      "bron": {
+        "titel": "The Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way",
+        "url": "https://nautil.us/the-gaia-telescope-has-produced-a-two-billion-star-map-of-the-milky-way-1287688",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Gaia (spacecraft)",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Gaia_spacecraft.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "European Space Agency · CC BY-SA 3.0 igo · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Gaia_spacecraft.jpeg"
+      }
+    },
+    {
+      "id": "2026-12-17-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "migratie",
+        "archeologie",
+        "indonesie"
+      ],
+      "titel": "Mensen namen 42.000 jaar geleden wallaby's mee over zee",
+      "tekst": "Op het eiland Fordata in de Tanimbar-eilanden vonden onderzoekers wallabybotten in de oudste lagen van de rotsschuilplaats Elivavan. Het eiland ligt zo'n 62 mijl van de rand van het Sahul-landmassa, en wallaby's zijn slechte zwemmers. Volgens het team brachten mensen de dieren ongeveer 42.000 jaar geleden over open oceaan. De wallaby's overleefden er tot ergens tussen de zeventiende en negentiende eeuw.",
+      "kern": "Al 42.000 jaar geleden verhuisden mensen levende dieren over open zee.",
+      "bron": {
+        "titel": "Migrants Carried Wallabies to Eastern Indonesia 42,000 Years Ago",
+        "url": "https://archaeology.org/news/2026/12/07/migrants-carried-wallabies-to-eastern-indonesia-42000-years-ago/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Agile wallaby",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Agile_Wallaby_pair_-_East_Point_Reserve.jpg/1280px-Agile_Wallaby_pair_-_East_Point_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "JJ Harrison (https://www.jjharrison.com.au/) · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Agile_Wallaby_pair_-_East_Point_Reserve.jpg"
+      }
+    },
+    {
+      "id": "2026-12-17-10",
+      "pijler": "denken",
+      "tags": [
+        "angst",
+        "psychologie",
+        "geestelijke-gezondheid"
+      ],
+      "titel": "Iedereen heeft angst, maar klinische angst is iets anders",
+      "tekst": "Volgens Elena Touroni zit het verschil niet in angstige gedachten zelf, maar in hoe die zich over tijd ontwikkelen. Duren ze zes maanden of langer, dan onderzoekt men serieus of er een angststoornis is.\n\nNaar schatting krijgt een derde van de mensen ooit met zo'n stoornis te maken, maar wereldwijd krijgt maar één op de vier van hen enige behandeling. Toch behoren angststoornissen volgens Touroni \"among the most treatable conditions\".",
+      "kern": "Alledaagse spanning en een angststoornis verschillen in duur en ernst, en de laatste is goed te behandelen.",
+      "bron": {
+        "titel": "Everyone says they have anxiety. Clinical anxiety is different",
+        "url": "https://psyche.co/ideas/everyone-says-they-have-anxiety-clinical-anxiety-is-different",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-17-11",
+      "pijler": "wetenschap",
+      "tags": [
+        "mensachtigen",
+        "isotopen",
+        "voeding"
+      ],
+      "titel": "Het echte paleodieet wisselde per seizoen",
+      "tekst": "Vroege mensachtigen in het Turkanabekken in Noord-Kenia aten niet het hele jaar hetzelfde. Onderzoekers lazen dat af uit fossiele tanden: glazuur legt koolstofisotopen laag voor laag vast, en een laser nam monsters van een halve millimeter breed.\n\nZo bleek dat het menu al rond 4,1 miljoen jaar geleden per seizoen wisselde. Paranthropus boisei at vrijwel altijd hetzelfde, en dat droeg mogelijk bij aan zijn uitsterven, al is dat een vermoeden.",
+      "kern": "Flexibel eten loonde: wie per seizoen kon wisselen, had op de savanne een voordeel.",
+      "bron": {
+        "titel": "Het echte paleodieet: vroege mensachtigen aten al ruim vier miljoen jaar geleden per seizoen iets anders",
+        "url": "https://scientias.nl/het-echte-paleodieet-vroege-mensachtigen-aten-al-ruim-vier-miljoen-jaar-geleden-per-seizoen-iets-anders/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Paranthropus boisei",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Australophithecus_boisei_%28cast%29%2C_Olduvai_Gorge_-_Springfield_Science_Museum_-_Springfield%2C_MA_-_DSC03368.JPG/1280px-Australophithecus_boisei_%28cast%29%2C_Olduvai_Gorge_-_Springfield_Science_Museum_-_Springfield%2C_MA_-_DSC03368.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Daderot · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Australophithecus_boisei_(cast),_Olduvai_Gorge_-_Springfield_Science_Museum_-_Springfield,_MA_-_DSC03368.JPG"
+      }
+    },
+    {
+      "id": "2026-12-17-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "stedenbouw",
+        "voedsel",
+        "landbouw"
+      ],
+      "titel": "Sydney at zichzelf bijna op",
+      "tekst": "In de jaren 1790 heetten de vlaktes langs de Hawkesbury het \"granary of the colony\". In 1932 telde Sydney 517 geregistreerde zuivelbedrijven, en Chinese tuinders leverden op hun hoogtepunt de helft van de groenten van de stad. Toch is dat voedselbolwerk grotendeels bebouwd.\n\nVolgens Joshua Zeunert en Alys Daroy was dat een bewuste keuze gericht op kapitaalwinst, en geen gevolg van slechte grond of mislukte oogsten. Zij pleiten ervoor landbouwgrond te beschermen als vitale infrastructuur.",
+      "kern": "Een stad die haar eigen voedselgrond bebouwt, wordt afhankelijk van wat elders groeit.",
+      "bron": {
+        "titel": "Sydney once produced its own food – but urban development has devoured the city's food bowl",
+        "url": "https://theconversation.com/sydney-once-produced-its-own-food-but-urban-development-has-devoured-the-citys-food-bowl-263105",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Sydney Hawkesbury River farmland",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/688890/original/file-20250903-56-mioi1m.jpg?ixlib=rb-4.1.1&rect=110%2C82%2C2241%2C1120&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/sydney-once-produced-its-own-food-but-urban-development-has-devoured-the-citys-food-bowl-263105"
+      }
+    },
+    {
+      "id": "2026-12-17-13",
+      "pijler": "geschiedenis",
+      "tags": [
+        "neanderthalers",
+        "archeologie",
+        "rituelen"
+      ],
+      "titel": "Neanderthalers sneden hun doden open, maar waarom?",
+      "tekst": "In Les Pradelles in Frankrijk haalden Neanderthalers zo'n 57.000 jaar geleden vlees van de botten van hun eigen doden. Franse archeologen vergeleken de sneden met die op rendierbotten. Bij rendieren lopen ze in de lengte, passend bij repen vlees om te drogen. Bij de Neanderthalers zijn er meer sneden, dwars op het bot. Volgens het team wijst dat op \"meticulous treatment of the deceased\" en niet op voedselvoorziening.",
+      "kern": "Snijsporen vertellen niet alleen of er gegeten is, maar ook hoe zorgvuldig er gewerkt werd.",
+      "bron": {
+        "titel": "Neanderthals Removed the Flesh From Their Dead—But Why?",
+        "url": "https://nautil.us/neanderthals-removed-the-flesh-from-their-dead-but-why-1287677",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Neanderthal",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/b-LP-RH-cuts.png",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/neanderthals-removed-the-flesh-from-their-dead-but-why-1287677"
+      }
+    },
+    {
+      "id": "2026-12-17-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "nederland",
+        "uitgestorven-dieren"
+      ],
+      "titel": "Het vreemdste dier van Nederland is bekend van één kies",
+      "tekst": "Het chalicotherium is volgens NEMO Kennislink het vreemdste dier dat ooit in Nederland rondliep, met een schouderhoogte van ruim 2,5 meter. We weten van zijn bestaan door één kies, gevonden in Noord-Brabant. Botten van verwanten uit onder meer Slowakije en Spanje vullen het beeld aan.\n\nEén tand als startpunt: zo reconstrueren paleontologen een heel dier.",
+      "kern": "Uit één fossiel onderdeel en vergelijking met verwanten valt een heel dier te reconstrueren.",
+      "bron": {
+        "titel": "Het vreemdste dier van Nederland",
+        "url": "https://nemokennislink.nl/publicaties/het-vreemdste-dier-van-nederland/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldWiki": "Chalicotherium",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/31_-_Chalicotherium_goldfussi_-_Astaracien_-_St_Gaudens_-_MHNT.PAL.2010.31.1_Up.jpg/1280px-31_-_Chalicotherium_goldfussi_-_Astaracien_-_St_Gaudens_-_MHNT.PAL.2010.31.1_Up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Didier Descouens · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:31_-_Chalicotherium_goldfussi_-_Astaracien_-_St_Gaudens_-_MHNT.PAL.2010.31.1_Up.jpg"
+      }
+    },
+    {
+      "id": "2026-12-17-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "bronstijd",
+        "archeologie",
+        "havens"
+      ],
+      "titel": "Een bronstijdhaven onder water voor de kust van Israël",
+      "tekst": "In de Neve Yam-baai voor de kust van Israël ligt Tel Nami, een ondergelopen havenstad uit de bronstijd. Onderzoekers van de Universiteit van Haifa onder leiding van Marko Runjajić brachten de plek in kaart. In het ondiepe water liggen stenen funderingen van waarschijnlijk woonhuizen met lemen muren, drie stenen graven en tien stenen ankers bij twee muren van grote rotsblokken. Het werk verscheen in Antiquity.",
+      "kern": "Ankers en funderingen onder water laten zien hoe een bronstijdhaven was ingedeeld.",
+      "bron": {
+        "titel": "Submerged Bronze Age Harbor Town Mapped",
+        "url": "https://archaeology.org/news/2026/12/16/submerged-bronze-age-harbor-town-mapped/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    }
+  ]
+}
