@@ -1,0 +1,413 @@
+{
+  "datum": "2026-12-18",
+  "kaarten": [
+    {
+      "id": "2026-12-18-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "asteroiden",
+        "sterrenkunde",
+        "planetaire-verdediging"
+      ],
+      "titel": "Asteroïden die zo snel tollen dat ze uit elkaar zouden moeten vliegen",
+      "tekst": "Een vuistregel zegt dat asteroïden die sneller dan eens per 2,2 uur draaien alleen standhouden als ze klein zijn: bij grotere objecten trekken de middelpuntvliedende krachten het puin uit elkaar. Het Rubin Observatory vond nu 66 snelle rotators, bijna allemaal groter dan 150 meter. Een ervan, 2,5 kilometer groot, draait eens per 4,18 minuten.\n\nDan moeten het geen losse puinhopen zijn, maar stevige brokstukken, misschien overblijfselen van het metaalrijke binnenste van grotere lichamen. Dat telt ook voor planetaire verdediging: een stevige asteroïde buigt minder af bij een inslag dan een puinhoop.",
+      "kern": "Wat een asteroïde bij elkaar houdt, bepaalt hoe je hem kunt afbuigen, en snelle tollen verraden dat sommige stevig zijn.",
+      "bron": {
+        "titel": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+        "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Vera C. Rubin Observatory",
+      "beeldZoek": "asteroid spinning",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Clear_Skies_at_Cerro_Pach%C3%B3n_%28rubin-20210219_134546%29.jpg/1280px-Clear_Skies_at_Cerro_Pach%C3%B3n_%28rubin-20210219_134546%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Rubin Observatory/NSF/AURA · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Clear_Skies_at_Cerro_Pach%C3%B3n_(rubin-20210219_134546).jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-02",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "overtuigingen",
+        "cognitieve-dissonantie"
+      ],
+      "titel": "Hoe een geloof zijn eigen massazelfmoord overleeft",
+      "tekst": "In 1997 pleegden 39 leden van Heaven’s Gate zelfmoord om een ruimteschip te bereiken. Twee ex-leden, Mark en Sarah King, geloven nog steeds dat de groep daarin slaagde: \"No doubts or wavering has ever occurred.\"\n\nPsycholoog Natalie Fabert wijst op identiteit: een geloof dat met het zelfbeeld is vergroeid, voelt bij tegenspraak als een aanval op jezelf. Leon Festinger zag dit al in 1956 in When Prophecy Fails: een mislukte voorspelling maakt overtuigden niet twijfelachtiger, maar vaak vuriger.",
+      "kern": "Hoe meer van je identiteit aan een overtuiging hangt, hoe minder tegenbewijs er nog doorheen komt.",
+      "bron": {
+        "titel": "The afterlife of certainty",
+        "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Heaven's Gate (religious group)",
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: aeon.co",
+        "pagina": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
+      }
+    },
+    {
+      "id": "2026-12-18-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oude-teksten",
+        "mesopotamie",
+        "kunstmatige-intelligentie"
+      ],
+      "titel": "Een Babylonisch epos krijgt 120 verloren regels terug",
+      "tekst": "Het Erra-epos, 3000 jaar oud, was door oorlogen in Irak decennialang moeilijk te bestuderen: drie van vier grote kleitabletten lagen onbekeken in Bagdad. Enrique Jiménez en Anmar Fadhil werkten er vanaf 2021 vijf jaar aan, met de Electronic Babylonian Library van ongeveer 50.000 fragmenten.\n\nDe AI verzint niets, maar zoekt in die database passende scherven. Zo kwamen 120 nieuwe regels boven, en een plotwending: de god Marduk zelf beveelt Erra het land te verwoesten. Ongeveer 90 procent van de 806 regels is nu leesbaar.",
+      "kern": "AI kan in een verspreid archief puzzelstukjes aan elkaar passen, maar de historicus leest en duidt de uitkomst.",
+      "bron": {
+        "titel": "For Decades, Modern Wars Prevented Researchers From Learning More About This Bloody, 3,000-Year-Old Babylonian Epic Poem. They’ve Now Recovered 120 Lost Lines and a Plot Twist for the Ages",
+        "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Erra (Babylonian god)",
+      "beeldZoek": "cuneiform tablet",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Proto_cuneiform_tablet_OIM_A02516.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Original: Daderot Derivative work : Zunkir · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "leren",
+        "neurowetenschap"
+      ],
+      "titel": "Een brein dat in één keer leert: synapsen met een tijdvenster van seconden",
+      "tekst": "Donald Hebb formuleerde in 1949 het idee dat synapsen sterker worden als neuronen binnen milliseconden samen vuren. Dat model heerst al meer dan 70 jaar. Maar een nieuw mechanisme, behavioral timescale synaptic plasticity (BTSP), werkt over seconden: synapsen worden gemarkeerd met biochemische \"eligibility traces\", en een dendritisch plateau-potentiaal versterkt ze allemaal tegelijk.\n\nSynapsen die zes tot acht seconden voor of na het plateau actief waren, kunnen worden versterkt. Zo kan een plek of ervaring na één keer worden vastgelegd. Daniel Dombeck waarschuwt dat BTSP maar in beperkte omstandigheden is gezien.",
+      "kern": "Leren hoeft niet traag te zijn: een tijdvenster van seconden kan één ervaring genoeg maken.",
+      "bron": {
+        "titel": "A New Type of Neuroplasticity Rewires the Brain After a Single Experience",
+        "url": "https://www.quantamagazine.org/a-new-type-of-neuroplasticity-rewires-the-brain-after-a-single-experience-20260424/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Hippocampus",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Gray739-emphasizing-hippocampus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Henry Vandyke Carter · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png"
+      }
+    },
+    {
+      "id": "2026-12-18-05",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "kosmologie",
+        "sterrenstelsels"
+      ],
+      "titel": "Een sterrenstelsel dat bijna alleen uit waterstof en helium bestaat",
+      "tekst": "UMP-DLA-1, ontdekt met de Gemini South-telescoop in Chili, is volgens een studie in Nature het meest pristiene sterrenstelsel dat ooit is vastgelegd. Het licht is meer dan 12 miljard jaar onderweg en toont het stelsel 1,1 miljard jaar na de oerknal, met vrijwel alleen waterstof en helium.\n\nHet jongste bekende stelsel, MoM z14, is bekeken 280 miljoen jaar na de oerknal, maar bevat veel meer koolstof en zuurstof. Sarah Bosman: zo'n zuiver stelsel werd in dit tijdperk niet verwacht.",
+      "kern": "In het vroege heelal kunnen stelsels chemisch heel verschillend zijn, ook als ze even oud lijken.",
+      "bron": {
+        "titel": "We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before",
+        "url": "https://nautil.us/weve-never-seen-a-galaxy-as-chemically-pristine-as-this-one-before-1287703",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Gemini South telescope dome",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/prinstine_galaxy_header.jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/weve-never-seen-a-galaxy-as-chemically-pristine-as-this-one-before-1287703"
+      }
+    },
+    {
+      "id": "2026-12-18-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "vikingen",
+        "middeleeuwen"
+      ],
+      "titel": "Een Vikingzwaard met een spelfout: de eerste namaak-Ulfberht?",
+      "tekst": "Ulfberht-zwaarden, in de 9e tot 11e eeuw gemaakt in het Frankische Rijk, waren topproducten. Er zijn ongeveer 170 in Europa gevonden. Een zwaard uit Pöytyä in Finland draagt het woord \"Ulfberht\", maar fout gespeld, en metaalanalyses tonen een duidelijk andere samenstelling dan bij de andere onderzochte wapens.\n\nOnderzoekers van de Universiteit van Helsinki analyseerden 14 Vikingzwaarden uit Finland en denken aan een goedkope imitatie, mogelijk lokaal gemaakt. Meer onderzoek moet dat bevestigen.",
+      "kern": "Merkvervalsing is oud: een spelfout in een inscriptie kan een goedkope kopie verraden.",
+      "bron": {
+        "titel": "A 1,000-Year-Old Sword With a Typo Was Probably a Cheap Knockoff of a Prized Viking Age Blade",
+        "url": "https://www.smithsonianmag.com/smart-news/a-1000-year-old-sword-with-a-typo-was-probably-a-cheap-knockoff-of-a-prize-viking-age-blade-180990067/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Ulfberht swords",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Lorange_1889_TabI.jpg/1280px-Lorange_1889_TabI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "H Bucher jnr del · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Lorange_1889_TabI.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "veroudering",
+        "kwallen"
+      ],
+      "titel": "De kwal die terug kan naar zijn jeugd",
+      "tekst": "Turritopsis dohrnii, kleiner dan een pinknagel, kan als volwassen kwal terug in de tijd. Bij stress krimpt de medusa tot een bolvormige cyste met een achtste van het aantal cellen, die daarna weer een poliep wordt. Sommige cellen veranderen daarbij van type: spiercellen worden huidcellen.\n\nEen genoomstudie in Cell (10 december) vond extra kopieën van Wnt- en RAS-genen, betrokken bij groei en celdifferentiatie. Onderzoekers kweekten kolonies uit een grot op Capri acht jaar lang. Theoretisch kan het dier zo onbeperkt doorleven.",
+      "kern": "Veroudering hoeft geen eenrichtingsweg te zijn: één kwal herstart zijn levenscyclus met extra groeigenen.",
+      "bron": {
+        "titel": "Here’s How This ‘Immortal’ Jellyfish Can Revert to a Younger Form, Theoretically Allowing It to Live Forever",
+        "url": "https://www.smithsonianmag.com/smart-news/heres-how-this-immortal-jellyfish-can-revert-to-a-younger-form-theoretically-allowing-it-to-live-forever-180990059/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Turritopsis dohrnii",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Turritopsis_dohrnii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Bachware · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Turritopsis_dohrnii.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-08",
+      "pijler": "denken",
+      "tags": [
+        "economie",
+        "duurzaamheid",
+        "systeemdenken"
+      ],
+      "titel": "Genoeg is genoeg: leven in een economie zonder groei",
+      "tekst": "Econoom Paul Schenderling noemt de focus op groei een doodlopende weg: voor groene groei bestaat volgens hem geen wetenschappelijk bewijs. De Jevons-paradox laat zien waarom: een efficiëntere stoommachine leidde tot meer steenkoolverbruik, omdat producten goedkoper werden.\n\nZijn voorstel is nulgroei, geen krimp. Elk product krijgt een materiaalpaspoort, bedrijven krijgen een verhandelbaar quotum, en de werkweek mag korter: van 60 uur in 1900 naar gemiddeld 32 nu, mogelijk 20 uur in 2100. Ondernemers blijven vrij binnen een sociale vloer en een ecologisch plafond.",
+      "kern": "Efficiëntie alleen spaart geen grondstoffen: zolang goedkoper tot meer verbruik leidt, is een plafond nodig.",
+      "bron": {
+        "titel": "Het goede leven in een economie zonder groei",
+        "url": "https://www.nemokennislink.nl/publicaties/het-goede-leven-in-een-economie-zonder-groei/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Jevons paradox",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/CottonopolisCropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Cottonopolis1.jpg: Original uploader was Mapmark at en.wiki… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:CottonopolisCropped.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-09",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "vriendschap",
+        "sociologie"
+      ],
+      "titel": "Vraag vijf mensen wat vriendschap is en je krijgt vijf antwoorden",
+      "tekst": "Socioloog Beate Völker (Vrije Universiteit Amsterdam) zegt: \"Vraag aan vijf verschillende mensen wat ze onder vriendschap verstaan en je krijgt minstens vijf verschillende antwoorden.\" Dat ligt volgens haar niet aan slordigheid, maar aan de aard van vriendschap.\n\nVrienden hoeven niet exclusief of levenslang te zijn en zijn niet gebonden aan strikte normen of hiërarchie; een vriendschap kan decennia slapen en weer ontwaken. De welvaartsstaat maakte van vriendschap een vrije keuze in plaats van een overlevingsnoodzaak. Tegelijk bieden vrienden perspectieven die we zelf missen.",
+      "kern": "Juist omdat vriendschap zich niet laat vastleggen, is ze zo flexibel en waardevol.",
+      "bron": {
+        "titel": "Vriendschap als ongrijpbare kracht",
+        "url": "https://www.nemokennislink.nl/publicaties/vriendschap-als-ongrijpbare-kracht/",
+        "soort": "boek",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Friendship",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Best_friends_%281934%29%2C_by_Romualdo_Locatelli.jpg/1280px-Best_friends_%281934%29%2C_by_Romualdo_Locatelli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Romualdo Locatelli · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Best_friends_(1934),_by_Romualdo_Locatelli.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "engineering",
+        "materialen",
+        "architectuur"
+      ],
+      "titel": "Het Wright-huis dat door de klei werd uiteengetrokken",
+      "tekst": "Fountainhead in Jackson, Mississippi, het laatste Frank Lloyd Wright-huis van de staat, staat op Yazoo-klei. Curator Jennifer Baughn noemt die \"one of the most expansive clays in the world\": bij regen zwelt ze tot twee keer haar omvang, bij droogte krimpt ze.\n\nDecennialang trok die cyclus glas, planken, vloeren en dak uit elkaar. Het huis (1954) begon al in de jaren zestig te verschuiven. Het Mississippi Museum of Art kocht het in 2025 en wil eind 2028 rondleidingen geven.",
+      "kern": "De ondergrond kan een gebouw meer beschadigen dan het weer erboven, zelfs bij een beroemd ontwerp.",
+      "bron": {
+        "titel": "A Highly Expansive Soil Known as Yazoo Clay Tore Apart a Frank Lloyd Wright Home in Mississippi. Now, a Major Restoration Aims to Open It the Public for the First Time",
+        "url": "https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Fountainhead (house)",
+      "beeldZoek": "Frank Lloyd Wright house Mississippi",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Frank_Lloyd_Wright%27s_Fountainhead.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Nataliemaynor · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright%27s_Fountainhead.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-11",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "dinosaurussen",
+        "evolutie"
+      ],
+      "titel": "De pitbull onder de raptors",
+      "tekst": "Atrociraptor marshalli, een roofdinosaurus uit het late Krijt van Alberta, leefde 72 miljoen jaar geleden toen Canada \"considerably warmer and wetter\" was. Twee nieuwe schedelfragmenten, gepubliceerd in het Canadian Journal of Earth Sciences, tonen een brede, robuuste schedel.\n\nDarla Zelenitsky: \"Atrociraptor was sort of a pit bull among raptors.\" Het dier is iets steviger gebouwd dan verwante dromaeosauriden als Saurornitholestes. De soort is vernoemd naar Wayne Marshall, een amateur-fossielenzoeker die in 1995 de eerste vondst deed.",
+      "kern": "Fossielenvondsten van amateurs kunnen jaren later de basis zijn voor nieuwe kennis over hoe een dier eruitzag.",
+      "bron": {
+        "titel": "Meet the “Pit Bull of Raptors”",
+        "url": "https://nautil.us/meet-the-pit-bull-of-raptors-1287700",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Atrociraptor",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Atrociraptor_TMP_95.166.1.jpg/1280px-Atrociraptor_TMP_95.166.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "IJReid · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Atrociraptor_TMP_95.166.1.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "evolutie",
+        "menselijke-evolutie",
+        "klimaat"
+      ],
+      "titel": "Een migratie uit Afrika die vastliep door het klimaat",
+      "tekst": "Stenen kernen uit Dhofar in Oman, 107.000 tot 95.000 jaar oud, wijzen op de Nubian Levallois-techniek, die ongeveer 150.000 jaar geleden in het Nijldal ontstond. Rond 110.000 jaar geleden trokken groepen over de Rode Zee naar het Arabisch Schiereiland.\n\nMaar rond 93.000 jaar geleden werd het droger en kromp de meren. Volgens de studie in Science was het gunstige klimaatvenster \"too narrow\": deze golf zette de reis niet voort. Volgens genetisch bewijs stammen alle niet-Afrikanen af van één populatie die ongeveer 70.000 jaar geleden vertrok.",
+      "kern": "Een gunstig klimaat bepaalde of een migratie slaagde: mislukte pogingen horen bij het verhaal van de mens.",
+      "bron": {
+        "titel": "Stone Tools Point to Stalled Human Migration Out of Africa",
+        "url": "https://nautil.us/stone-tools-point-to-stalled-human-migration-out-of-africa-1287708",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Nubian Levallois",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/stone-tool.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/stone-tools-point-to-stalled-human-migration-out-of-africa-1287708"
+      }
+    },
+    {
+      "id": "2026-12-18-13",
+      "pijler": "geschiedenis",
+      "tags": [
+        "sterrenkunde",
+        "geschiedenis-van-de-wetenschap",
+        "mythe"
+      ],
+      "titel": "Wat was de Ster van Bethlehem eigenlijk?",
+      "tekst": "Matteüs is vaag: de ster ging de magiërs \"voor\" en bleef ergens \"boven\" staan. Kepler dacht in 1614 aan een conjunctie van Jupiter en Saturnus in 7 v.Chr.; Frank Tipler noemde in 2005 een supernova in het Andromedastelsel.\n\nMark Matney (NASA) wijst op de \"broom star\" uit Chinese bronnen van 5 v.Chr., 70 dagen zichtbaar. Een komeet op ongeveer maanafstand zou door de aardrotatie stil lijken te staan. Dat bewijst niets, maar laat zien dat een hemellichaam de tekst kan verklaren. Het slotoordeel: uiteindelijk blijft het \"a matter of faith\".",
+      "kern": "Een oud verhaal laat zich met astronomie toetsen, maar zelden afsluiten.",
+      "bron": {
+        "titel": "What Was the Star of Bethlehem?",
+        "url": "https://nautil.us/what-was-the-star-of-bethlehem-1287696",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Star of Bethlehem",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Giotto_-_Scrovegni_-_-18-_-_Adoration_of_the_Magi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Giotto · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-18-_-_Adoration_of_the_Magi.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "klimaat",
+        "atmosfeer",
+        "chemie"
+      ],
+      "titel": "Het ozongat is niet weg, het wordt alleen kleiner",
+      "tekst": "Eén chlooratoom uit cfk's kan honderdduizend ozonmoleculen vernietigen, en cfk's blijven zo’n tweehonderd jaar in de lucht. In de poolwinter ontstaan stratosferische ijswolken; zodra in september het licht terugkeert, breekt het ozon er razendsnel af.\n\nOnderzoeker Corinne Vigouroux: \"We hebben nog ieder jaar gaten in de ozonlaag.\" Het Montrealprotocol (1987) werkt wel: herstel tot het niveau van 1980 wordt globaal rond 2040 verwacht, boven Antarctica rond 2060. Klimaatverandering kan het herstel op sommige plekken helpen en op andere hinderen.",
+      "kern": "Een goed gesloten verdrag lost een probleem niet direct op, maar zet het wel op het spoor van herstel.",
+      "bron": {
+        "titel": "Het gat in de ozonlaag is nog niet verdwenen",
+        "url": "https://www.nemokennislink.nl/publicaties/het-gat-in-de-ozonlaag-is-nog-niet-verdwenen/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Ozone depletion",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/TOMS_Global_Ozone_65N-65S.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "NASA · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:TOMS_Global_Ozone_65N-65S.png"
+      }
+    },
+    {
+      "id": "2026-12-18-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "ecologie",
+        "natuurherstel",
+        "biodiversiteit"
+      ],
+      "titel": "Grote grazers maken van een grasland een mozaïek",
+      "tekst": "Grote grazers eten niet alles in één keer kaal. Ze grazen het hele jaar door \"pleksgewijs\": waar de planten smakelijker zijn, vaker. Zo ontstaat een mozaïek van sterk begraasde en onbegraasde delen, met per plek andere planten, bodemdieren en insecten.\n\nOok mest en kadavers dragen bij: waar gepoept is, wordt een tijd niet gegraasd, en een kadaver is volgens ecoloog Ronald Goderie \"een goudmijn voor de soorten\". Bij natuurgebied Keent, ten zuidwesten van Nijmegen, lopen Tauros-runderen: een fokresultaat dat het uitgestorven oerrund (1627) benadert.",
+      "kern": "Wie natuur wil herstellen, kan het werk deels overlaten aan dieren die het landschap zelf vormgeven.",
+      "bron": {
+        "titel": "De natuur heeft grote grazers nodig",
+        "url": "https://www.nemokennislink.nl/publicaties/de-natuur-heeft-grote-grazers-nodig/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Tauros cattle",
+      "beeld": {
+        "url": "https://images.nemokennislink.nl/uploads/oeros2-bertvanbeek.jpg?auto=format&crop=focalpoint&domain=images.nemokennislink.nl&fit=crop&fp-x=0.4875&fp-y=0.3931&h=533&ixlib=php-3.3.1&q=82&usm=20&w=800",
+        "soort": "bron",
+        "credit": "Afbeelding: nemokennislink.nl",
+        "pagina": "https://www.nemokennislink.nl/publicaties/de-natuur-heeft-grote-grazers-nodig/"
+      }
+    }
+  ]
+}
