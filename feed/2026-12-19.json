@@ -1,0 +1,398 @@
+{
+  "datum": "2026-12-19",
+  "kaarten": [
+    {
+      "id": "2026-12-19-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "wiskunde",
+        "wetenschapsfilosofie"
+      ],
+      "titel": "Waarom rijmt de natuur op zichzelf?",
+      "tekst": "Zwaartekracht en elektrische kracht nemen allebei af met het kwadraat van de afstand. Supergeleiding en het Higgs-mechanisme gebruiken dezelfde eenvoudige energievergelijking, terwijl de systemen niets met elkaar te maken hebben. Dezelfde kritieke exponent, ongeveer 0,326419, duikt op bij water en bij een neodymiummagneet.\n\nVolgens Quanta is de verklaring deels toeval, deels universaliteit (microscopische details doen er niet toe) en deels menselijk: we kiezen problemen waarvoor we de wiskunde al hebben.",
+      "kern": "Overeenkomsten tussen natuurwetten zijn soms diepe structuur, soms toeval en soms een spiegel van ons eigen gereedschap.",
+      "bron": {
+        "titel": "Why Does Nature Rhyme?",
+        "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "superconductor magnet levitation",
+      "beeld": {
+        "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Social.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: quantamagazine.org",
+        "pagina": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
+      }
+    },
+    {
+      "id": "2026-12-19-02",
+      "pijler": "denken",
+      "tags": [
+        "cognitieve-bias",
+        "psychologie",
+        "besluitvorming"
+      ],
+      "titel": "Waarom scheidsrechters bij 3-0 meer ballen roepen",
+      "tekst": "Bij honkbal verschuift de strikezone zichtbaar met de stand. Bij 3-0 roepen umpires meer ballen, bij 0-2 meer strikes. Masahiro Shinya en Mitsuto Tomomura (Hiroshima University) analyseerden meer dan 450.000 pitches uit 2015 tot 2024 en zien geen slordigheid maar Bayesiaanse verwerking: het brein combineert onduidelijke zintuiglijke informatie met verwachtingen en weegt de betrouwbaarste bron zwaarder.\n\nBij 3-0 mikt de werper op de zone, dus de lastige pitches liggen midden. Bij 0-2 mikt hij op de randen. Het brein leert dat patroon.",
+      "kern": "Wat als een bias oogt, is vaak een redelijke gok van een brein dat verwachtingen gebruikt om onzekerheid te verwerken.",
+      "bron": {
+        "titel": "Why Baseball Umpires Blow Calls",
+        "url": "https://nautil.us/why-baseball-umpires-blow-calls-1287721",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Umpire (baseball)",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Umpire_Bill_Miller_%2826%29%2C_Cleveland_coach%2C_umpire_Adam_Hamari_%2878%29_%2C_umpire_Kerwin_Danley%2C_umpire_Ryan_Blakney.jpg/1280px-Umpire_Bill_Miller_%2826%29%2C_Cleveland_coach%2C_umpire_Adam_Hamari_%2878%29_%2C_umpire_Kerwin_Danley%2C_umpire_Ryan_Blakney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Keith Allison from Hanover, MD, USA · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Umpire_Bill_Miller_(26),_Cleveland_coach,_umpire_Adam_Hamari_(78)_,_umpire_Kerwin_Danley,_umpire_Ryan_Blakney.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "uitvindingen",
+        "luchtvaart",
+        "engineering"
+      ],
+      "titel": "Hoe de gebroeders Wright leerden vliegen",
+      "tekst": "Op 17 december 1903 vloog Orville Wright bij Kitty Hawk 12 seconden en ongeveer 36,5 meter. Het voordeel van de broers zat in controle: met vleugelverdraaiing kon de piloot rollen en sturen. Daarvoor lieten ze in 1899 een vlieger op, bouwden in 1901 een windtunnel, testten meer dan tweehonderd vleugelprofielen en maakten in 1902 meer dan 700 glijvluchten. Met monteur Charles Taylor bouwden ze een benzinemotor van 12 pk.\n\nWilburs vierde vlucht duurde 59 seconden en besloeg 259 meter, tot een windvlaag het toestel kantelde.",
+      "kern": "De Wrights wonnen niet door sterkere motoren maar door eerst stuurbaarheid en vleugelvorm te meten.",
+      "bron": {
+        "titel": "123 jaar na Kitty Hawk: hoe de gebroeders Wright de mensheid leerden vliegen",
+        "url": "https://scientias.nl/123-jaar-na-kitty-hawk/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Wright brothers",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Orville_Wright_1905-crop.jpg/1280px-Orville_Wright_1905-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Orville Wright and Wilbur Wright (credited as photographers… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "neurowetenschap",
+        "biologie"
+      ],
+      "titel": "Waarom slikken je dorst bijna meteen dooft",
+      "tekst": "Een glas water lest dorst al voordat het water je bloed bereikt. Al ruim 150 jaar vragen fysiologen zich af hoe dat kan. Bij muizen vielen de dorstneuronen in het subfornicale orgaan binnen seconden stil zodra ze dronken. Alleen water in de keel dempte ze, en alleen als de keel ook samentrok: druppelend water deed niets. Licht dat het hersenstamritme van drinken nabootste, dempte de neuronen zelfs zonder water.\n\nDrinken en eten verschillen in tempo: muizen slikken vijf keer sneller tijdens het drinken.",
+      "kern": "Het ritme van slikken is het signaal waarmee het brein dorst uitschakelt, nog voordat je lichaam water heeft opgenomen.",
+      "bron": {
+        "titel": "Scientists May Have Solved a 150-Year-Old Mystery About Thirst",
+        "url": "https://nautil.us/scientists-may-have-solved-a-150-year-old-mystery-about-thirst-1287743",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-19-05",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "besluitvorming",
+        "cognitieve-bias"
+      ],
+      "titel": "Het beste voor het laatst bewaren? Niet altijd",
+      "tekst": "De peak-end-regel zegt dat piek en einde bepalen hoe we een ervaring onthouden, dus bewaar het hoogtepunt voor het slot. Onderzoekers analyseerden meer dan 800.000 online beoordelingen van films, boeken, restaurants en attracties en vonden twee tegengestelde krachten. Bij affect assimilation kleurt een prettige ervaring de volgende positiever. Bij quality contrast valt iets gewoons tegen na iets groots. Gemiddeld woog assimilatie zwaarder.\n\nOok de stemming vooraf telt: een chagrijnig gezin beleeft de Sagrada Familia anders dan een ontspannen gezin.",
+      "kern": "De beste volgorde van ervaringen hangt af van je stemming en van hoe sterk ze op elkaar lijken, niet van één vaste regel.",
+      "bron": {
+        "titel": "Should you save the best for last? Not always, according to psychology",
+        "url": "https://theconversation.com/should-you-save-the-best-for-last-not-always-according-to-psychology-297944",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Sagrada Família",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg/1280px-Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "ProtoplasmaKid · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "middeleeuwen",
+        "koken",
+        "savoye"
+      ],
+      "titel": "Het zwijnenhoofd dat vuur spuwde op het kerstbanket",
+      "tekst": "Rond 1420 beschreef Chiquart Amiczo, meesterkok van het hertogdom Savoye, hoe een gegaard zwijnenhoofd vuur kon 'ademen'. Een dubbelpittige bijenwaskaars, gewikkeld in katoen met eau ardente waarin kamfer was opgelost, ging in de bek van het vergulde hoofd. Volgens Terence Scully brandt bijenwas betrouwbaarder dan dierlijk vet, met minder rook en geur.\n\nHet zwijnenhoofd was een statussymbool: in 1343 kostte zwijn zeven shilling, gelijk aan 17 dagen loon.",
+      "kern": "Middeleeuwse banketten waren theater: eten werd een schouwspel om status te tonen.",
+      "bron": {
+        "titel": "How a 15th-century master chef made boar heads breathe fire at medieval Christmas banquets",
+        "url": "https://theconversation.com/how-a-15th-century-master-chef-made-boar-heads-breathe-fire-at-medieval-christmas-banquets-298405",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "boar head banquet",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/776278/original/file-20261204-62-33cb1t.jpg?ixlib=rb-4.1.1&rect=169%2C0%2C1660%2C830&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/how-a-15th-century-master-chef-made-boar-heads-breathe-fire-at-medieval-christmas-banquets-298405"
+      }
+    },
+    {
+      "id": "2026-12-19-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "voeding",
+        "gezondheid",
+        "metabolisme"
+      ],
+      "titel": "Volle of magere melk: het vet is minder simpel dan gedacht",
+      "tekst": "Een glas van 250 ml volle melk levert ongeveer 160 kcal, magere melk ongeveer 85. Eiwit, calcium en lactose zijn vrijwel gelijk. Toch is minder vet niet automatisch gezonder. Ontvetten haalt ook fosfolipiden en sfingolipiden weg uit het vetglobulemembraan, dat onderzoekers in verband brengen met metabolisme, darmmicrobiota en immuunrespons. Verzadigd vet werkt bovendien anders binnen de 'dairy matrix', de structuur van het zuivelproduct, dan los.\n\nEpidemiologisch zien studies geen consistent verband tussen matige consumptie van volvette zuivel en hartziekten.",
+      "kern": "Voeding werkt als geheel: een voedingsstof los beoordelen zegt weinig over wat ze in een product doet.",
+      "bron": {
+        "titel": "Whole or skimmed? The science of milk fat is more complex than we thought",
+        "url": "https://theconversation.com/whole-or-skimmed-the-science-of-milk-fat-is-more-complex-than-we-thought-298770",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "pouring milk glass",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/A_person_is_pouring_white_milk_into_a_glass_cup.jpg/1280px-A_person_is_pouring_white_milk_into_a_glass_cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Shixart1985 · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:A_person_is_pouring_white_milk_into_a_glass_cup.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-08",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "mythe",
+        "geschiedenis-van-ideeen"
+      ],
+      "titel": "Bestaat het Stockholmsyndroom eigenlijk wel?",
+      "tekst": "In 1973 werd Kristin Enmark samen met drie anderen gegijzeld bij een bankoverval in Stockholm. Aan de telefoon zei ze tegen de premier dat ze de politie meer vreesde dan de gijzelnemers. Psychiater Nils Bejerot, die haar nooit onderzocht, noemde dat een afwijkende identificatie met de daders. Enmark zelf zegt dat het overleven was: ze kon de daders beïnvloeden, de politie niet.\n\nEen overzicht uit 2008 vond slechts twaalf relevante publicaties, vooral losse casussen, en geen gevalideerde criteria. Stockholmsyndroom staat niet in de DSM of ICD.",
+      "kern": "Een naam die in het publieke debat blijft hangen, is nog geen gevalideerde diagnose.",
+      "bron": {
+        "titel": "Bestaat het Stockholmsyndroom eigenlijk wel? Wetenschappers zetten er grote vraagtekens bij",
+        "url": "https://scientias.nl/bestaat-het-stockholmsyndroom-eigenlijk-wel-wetenschappers-zetten-er-grote-vraagtekens-bij/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-19-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "genetica",
+        "ijstijd"
+      ],
+      "titel": "Een Française met Siberisch DNA, 23.000 jaar geleden",
+      "tekst": "Een vrouw die zo'n 23.000 jaar geleden bij Cuzoul de Vers in Zuidwest-Frankrijk leefde, droeg Siberische voorouders. Mal'ta bij het Baikalmeer, waar een 24.000 jaar oud individu is gevonden, ligt zo'n 6.900 kilometer verderop. Tijdens het hoogtepunt van de ijstijd trokken jagers-verzamelaars naar zuidelijke toevluchtsgebieden, die men geïsoleerd waande.\n\nVolgens de auteurs ontmoetten groepen met Balko-Italiaanse en Siberische voorouders elkaar waarschijnlijk in Oost-Europa. Hun nakomelingen bereikten Frankrijk.",
+      "kern": "Ook midden in de ijstijd reisden genen duizenden kilometers, veel verder dan gedacht.",
+      "bron": {
+        "titel": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long distance contacts during the ice age",
+        "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Lascaux",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "EU · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "wiskunde",
+        "natuurkunde",
+        "rivieren"
+      ],
+      "titel": "Waarom zijn rivieren zo wiskundig?",
+      "tekst": "In 1957 vond John Hack van de U.S. Geological Survey een vaste regel: de lengte van een rivier schaalt met het stroomgebied tot de macht 0,6. Bij een vierkant stuk land zou je 0,5 verwachten, dus grote stroomgebieden zijn langgerekter dan zelfgelijkvormige patronen. Twee verklaringen concurreren: netwerken die door wrijving zo min mogelijk energie verliezen, en landschappen waarin kleine oneffenheden zichzelf versterken omdat een dieper kanaal meer water aantrekt.\n\nIn 2026 liet Tian Dong in Science zien dat dezelfde macht 0,6 ook voor delta's geldt, al is onduidelijk waarom.",
+      "kern": "Dezelfde wiskundige regel regeert rivieren en delta’s, hoewel ze water in tegengestelde richting vervoeren.",
+      "bron": {
+        "titel": "Why Are Rivers So Mathematical?",
+        "url": "https://www.quantamagazine.org/why-are-rivers-so-mathematical-20260810/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Drainage basin",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Major_River_Systems_within_the_Mississippi_River_Basin.svg/1280px-Major_River_Systems_within_the_Mississippi_River_Basin.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Environmental Protection Agency · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Major_River_Systems_within_the_Mississippi_River_Basin.svg"
+      }
+    },
+    {
+      "id": "2026-12-19-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "mesopotamie",
+        "literatuur",
+        "bronstijd"
+      ],
+      "titel": "120 nieuwe regels voor een Mesopotamisch epos",
+      "tekst": "Op planken van het Iraq National Museum vonden Enrique Jiménez (München) en Anmar Fadhil (Bagdad) ongeveer 120 eerder onbekende regels van het Erra-epos. Het zijn vijf grote kleitabletten, aangevuld met kleinere fragmenten die met AI-hulpmiddelen zijn herkend. Er staat een toespraak in van Marduk, patroongod van Babylon, die de vernietiging van zijn eigen land beveelt.\n\nVolgens Jiménez is het de grootste uitbreiding van de tekst in ongeveer 100 jaar. Nu zou zo'n 90 procent compleet zijn. Het epos gaat over de onrust na de ineenstorting aan het einde van de Late Bronstijd.",
+      "kern": "Op museumplanken liggen nog onbekende stukken van beroemde teksten, en AI helpt om fragmenten te herkennen.",
+      "bron": {
+        "titel": "120 Lines Added to Mesopotamian Literary Work",
+        "url": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "cuneiform clay tablet",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Cuneiform_tablet_with_ritual_to_counteract_witchcraft.jpg/1280px-Cuneiform_tablet_with_ritual_to_counteract_witchcraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Superraptor123 · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet_with_ritual_to_counteract_witchcraft.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-12",
+      "pijler": "wetenschap",
+      "tags": [
+        "slaap",
+        "gezondheid",
+        "biologische-klok"
+      ],
+      "titel": "Regelmatig slapen telt mogelijk zwaarder dan genoeg uren",
+      "tekst": "Wie elke dag op andere tijden slaapt, heeft mogelijk meer last dan wie af en toe kort slaapt. Onderzoekers rond Annemarie Koster (Maastricht) volgden ruim 14.000 volwassenen in vijf landen met bewegingssensors op het bovenbeen. Onregelmatig slapen hing bijna drie keer zo sterk samen met slechtere cardiometabole gezondheid als kort slapen, en onregelmatige slapers hadden een ruim drie centimeter grotere taille.\n\nHet is een samenhang, geen bewezen oorzaak. Mogelijk verstoort onregelmatigheid de biologische klok, wat eerder aan bloeddruk, suikerhuishouding en ontsteking is gekoppeld.",
+      "kern": "Een vast slaapritme zegt mogelijk meer over je gezondheid dan het aantal uren dat je slaapt.",
+      "bron": {
+        "titel": "Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken",
+        "url": "https://scientias.nl/regelmatig-slapen-is-mogelijk-belangrijker-dan-genoeg-uren-pakken/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "alarm clock bedside",
+      "beeld": {
+        "url": "https://scientias.nl/wp-content/uploads/2026/12/woman-sleeping-peacefully-in-soft-morning-light-2026-09-22-06-28-47-utc-scaled.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: scientias.nl",
+        "pagina": "https://scientias.nl/regelmatig-slapen-is-mogelijk-belangrijker-dan-genoeg-uren-pakken/"
+      }
+    },
+    {
+      "id": "2026-12-19-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "psychologie",
+        "neuroplasticiteit"
+      ],
+      "titel": "Eenzaamheid verandert je brein, en dat kan terug",
+      "tekst": "Neuroplasticiteit werkt in twee richtingen. Langdurige eenzaamheid past het brein aan, en gerichte oefening kan dat weer omdraaien, zegt hersenwetenschapper Natalie Nielsen (Donders Instituut). De oude aanname dat het brein tot halverwege de twintig plastisch blijft, noemt zij achterhaald.\n\nSociaal psycholoog Tila Pronk (Tilburg) beschrijft een valkuil: wie negatieve verwachtingen heeft, zoekt bewijs dat ze bevestigt, waardoor het gevoel toeneemt. Stress maakt leren bovendien moeilijker, dus eerst moet het leervermogen herstellen.",
+      "kern": "Eenzaamheid is geen vaste eigenschap: gedachtepatronen en hersenverbindingen blijven te trainen.",
+      "bron": {
+        "titel": "Wat eenzaamheid doet met je brein",
+        "url": "https://nemokennislink.nl/publicaties/wat-eenzaamheid-doet-met-je-brein/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "brain neurons illustration",
+      "beeld": {
+        "url": "https://images.nemokennislink.nl/uploads/NEMO-Eenzaamheid-in-de-brein.jpg?auto=format&crop=focalpoint&domain=images.nemokennislink.nl&fit=crop&fp-x=0.5&fp-y=0.5&h=533&ixlib=php-3.3.1&q=82&w=800",
+        "soort": "bron",
+        "credit": "Afbeelding: nemokennislink.nl",
+        "pagina": "https://nemokennislink.nl/publicaties/wat-eenzaamheid-doet-met-je-brein/"
+      }
+    },
+    {
+      "id": "2026-12-19-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "weer",
+        "atmosfeer"
+      ],
+      "titel": "Bliksem blijkt in stukken uiteen te vallen",
+      "tekst": "Een bliksemflits lijkt één stroom, maar UV-opnames tonen iets anders. Onderzoekers filmden twee flitsen op ongeveer 320 meter van hun meetstation. In 14 van de 15 strokes brak het geladen kanaal vlak na de zichtbare return stroke op in pulserende stukken. Latere strokes pulseerden langer, en onderin zagen ze een 'blob' die uitzette en samentrok.\n\nDe vermoedelijke oorzaak is een wisselwerking tussen de bliksemkern en de omringende lucht, de corona sheath. Let op: de steekproef is klein, dus of dit de norm is, staat niet vast.",
+      "kern": "Zelfs iets zo vertrouwds als bliksem gedraagt zich anders zodra je met een UV-camera dichtbij genoeg kijkt.",
+      "bron": {
+        "titel": "Rare Ultraviolet Imagery Reveals a New Type of Lightning Behavior",
+        "url": "https://nautil.us/rare-ultraviolet-imagery-reveals-a-new-type-of-lightning-behavior-1287734",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Lightning",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg/1280px-Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Maxime Raynal from France · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "mesopotamie",
+        "handel"
+      ],
+      "titel": "Een voorraadhuis in Sumerisch Nigin, 5000 jaar oud",
+      "tekst": "Ongeveer 5000 jaar geleden werd in Nigin, een Sumerische stad in het zuiden van Irak die toen dicht bij de zee lag, voedsel bewaard in aangrenzende opslagruimten. In de ene ruimte stonden kruiken, veel met een gebogen schenktuit, in de andere kommen. Een tablet in proto-spijkerschrift noemt hoeveelheden vis en manden met vis. Verder vonden onderzoekers van Sapienza in Rome stenen gereedschap, gewichten, verkoolde zaden en dierlijke botten.",
+      "kern": "Vroege steden organiseerden voedsel al met opslag, boekhouding en gewichten.",
+      "bron": {
+        "titel": "Food Warehouse Found in Sumerian City",
+        "url": "https://archaeology.org/news/2026/12/17/food-warehouse-found-in-sumerian-city/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Sumerian clay jar",
+      "beeld": {
+        "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261217-Iraq-Nigin-Excavation.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: archaeology.org",
+        "pagina": "https://archaeology.org/news/2026/12/17/food-warehouse-found-in-sumerian-city/"
+      }
+    }
+  ]
+}
