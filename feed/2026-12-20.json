@@ -1,0 +1,403 @@
+{
+  "datum": "2026-12-20",
+  "kaarten": [
+    {
+      "id": "2026-12-20-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "exoplaneten",
+        "ruimtevaart"
+      ],
+      "titel": "Drie exomanen bij één planeet? Eerst bevestigen",
+      "tekst": "Astronomen melden drie kandidaat-manen rond een planeet in de Orionnevel, 1.300 lichtjaar ver. De planeet in het systeem STORM 58 is 8,5 keer zwaarder dan Jupiter; de manen zouden drie, vijf en zeven keer zo groot zijn als de aarde. De aanwijzing komt van de James Webb-telescoop: trekt een maan voor de planeet langs, dan dimt het licht even, en een dip die regelmatig terugkeert wijst op een baan.\n\nMaar enorme stofwolken in een schijf kunnen manen nabootsen. Van ruim een dozijn claims in vijftien jaar zijn de meeste weerlegd of onbevestigd gebleven.",
+      "kern": "Een terugkerende lichtdip is een aanwijzing, geen bewijs: eerst moet uitgesloten zijn dat stof dezelfde dip veroorzaakt.",
+      "bron": {
+        "titel": "‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first",
+        "url": "https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Orion Nebula",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/778850/original/file-20261215-62-1qva6v.jpg?ixlib=rb-4.1.1&rect=0%2C500%2C6000%2C3000&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074"
+      }
+    },
+    {
+      "id": "2026-12-20-02",
+      "pijler": "denken",
+      "tags": [
+        "selectiebias",
+        "statistiek",
+        "cognitieve-bias"
+      ],
+      "titel": "Pantser waar geen kogelgaten zitten",
+      "tekst": "Bommenwerpers keren terug vol kogelgaten. Op welke plekken hoort extra pantser? Statisticus Abraham Wald draaide de vraag om: de Britten konden alleen vliegtuigen onderzoeken die terugkwamen. Gaten laten dus zien waar een toestel geraakt kan worden en toch thuiskomt. Pantser hoort waar de overlevenden juist heel zijn.\n\nWald nam aan dat de kogels willekeurig troffen. Wie het advies kreeg, verschilt per verhaal: de Britten of de Amerikaanse marine. Zijn memorandum uit 1943 heet \"A Method of Estimating Plane Vulnerability Based on Damage of Survivors\".",
+      "kern": "Kijk niet alleen naar wat je ziet, maar ook naar wat er ontbreekt in je steekproef en waarom.",
+      "bron": {
+        "titel": "Selection bias and bombers",
+        "url": "https://www.johndcook.com/blog/2008/01/21/selection-bias-and-bombers",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Abraham Wald"
+    },
+    {
+      "id": "2026-12-20-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "uitvindingen",
+        "navigatie",
+        "engineering"
+      ],
+      "titel": "Waarom Harrisons zeeklok niet van slag raakte",
+      "tekst": "Na de Longitude Act van 1714 werd John Harrison herinnerd als de man die het lengteprobleem oploste. Zijn eerste zeeklok, H1, had twee onderling verbonden slingerende balansen, zodat de bewegingen van het schip de klok niet verstoorden. Bij H4 koos hij een radicaal ander type balans: groot, met snellere en grotere slagen dan een gewoon horloge. De klok tikt vijf keer per seconde.\n\nDe uitrol ging toch langzaam, want de eerste scheepschronometers waren erg duur.",
+      "kern": "Een goed instrument houdt de storing buiten het mechanisme: Harrison liet de schommelende zee elkaar opheffen in de klok zelf.",
+      "bron": {
+        "titel": "Longitude found: the story of Harrison's timekeepers",
+        "url": "https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "John Harrison",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/John_Harrison_%28Gem%C3%A4lde%29.jpg/1280px-John_Harrison_%28Gem%C3%A4lde%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Thomas King († circa 1796) · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:John_Harrison_(Gem%C3%A4lde).jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "dieren",
+        "communicatie"
+      ],
+      "titel": "Blinde molratten kloppen elkaar toe door de grond",
+      "tekst": "Blinde molratten leven meestal alleen, maar ze communiceren wel: ze stoten met de kop tegen de tunnelwand. In een ondergrondse proefopstelling met meer dan dertig sensoren registreerden onderzoekers zo'n 3,5 trillingen per minuut als de indringer van hetzelfde geslacht was, en ongeveer 6,5 bij het andere geslacht.\n\nDe trillingen zijn het sterkst in de richting van de indringer. Hoe de dieren dat precies richten, is nog onduidelijk. Een algoritme kon uit de stoten wel afleiden welk dier sprak en of het bewoner of indringer was.",
+      "kern": "Ook een solitair dier heeft sociale signalen nodig, en de grond zelf kan als zendmast dienen.",
+      "bron": {
+        "titel": "Blinde molratten communiceren met kopstoten door de grond",
+        "url": "https://scientias.nl/blinde-molratten-communiceren-met-kopstoten-door-de-grond/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Blind mole-rat",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Palestine_Mole-rat_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Bassem18 at English Wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Palestine_Mole-rat_1.jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-05",
+      "pijler": "denken",
+      "tags": [
+        "besluitvorming",
+        "democratie",
+        "wiskunde"
+      ],
+      "titel": "Drie kiezers, drie keuzes, geen winnaar",
+      "tekst": "Drie kiezers rangschikken kandidaten A, B en C. Kiezer 1 kiest A, B, C; kiezer 2 B, C, A; kiezer 3 C, A, B. Twee van de drie verkiezen A boven B. Twee van de drie verkiezen B boven C. En twee van de drie verkiezen C boven A. De meerderheid kiest dus A > B > C > A: een kring zonder winnaar, ook al heeft elke kiezer consistente voorkeuren.\n\nRamon Llull ontdekte dit al in de 13e eeuw; zijn werk ging verloren tot de 21e eeuw. De markies de Condorcet vond het aan het eind van de 18e eeuw opnieuw, in een werk uit 1785.",
+      "kern": "Een meerderheid kan zichzelf tegenspreken: bij drie of meer opties hangt de uitkomst af van de volgorde van de keuzes.",
+      "bron": {
+        "titel": "Condorcet paradox",
+        "url": "https://en.wikipedia.org/wiki/Condorcet_paradox",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Nicolas de Condorcet",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nicolas_de_Condorcet.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unidentified painter / Formerly attributed to Jean-Baptiste… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Nicolas_de_Condorcet.PNG"
+      }
+    },
+    {
+      "id": "2026-12-20-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "wetenschapsgeschiedenis",
+        "politiek",
+        "genetica"
+      ],
+      "titel": "Toen een congres de genetica verbood",
+      "tekst": "Op de VASKhNIL-sessie van 31 juli tot 7 augustus 1948 verdedigden slechts 8 van de 56 sprekers de genetica. Trofim Lysenko had sinds 1935 steun van Stalin; in oktober 1947 schreef die hem: \"The future belongs to Michurin\". Zijn rivaal Nikolai Vavilov was in 1935 ontslagen, in 1940 gearresteerd en stierf in 1943 in de gevangenis.\n\nNa de sessie greep de partij in. In het najaar van 1948 werden 127 docenten ontslagen, onder wie 66 hoogleraren. Volgens de auteurs leidde het tot grote verliezen in landbouw, genetica, evolutietheorie en moleculaire biologie.",
+      "kern": "Als een partij bepaalt wat waar is, kost dat niet alleen debat maar ook onderzoekers en oogsten.",
+      "bron": {
+        "titel": "Lysenkoism Against Genetics: The Meeting of the Lenin All-Union Academy of Agricultural Sciences of August 1948, Its Background, Causes, and Aftermath",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6499510",
+        "soort": "paper",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Trofim Lysenko",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Trofim_Lysenko_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Trofim_Lysenko_portrait.jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "neurowetenschap",
+        "geheugen"
+      ],
+      "titel": "Het werkgeheugen zit misschien niet alleen voorin",
+      "tekst": "Om informatie even vast te houden moeten neuronen een poos actief blijven, en NMDA-receptoren spelen daarbij een sleutelrol. Onderzoekers verwachtten de meeste daarvan in de prefrontale cortex te vinden. De dichtheid bleek juist hoger in hersengebieden die zintuiglijke informatie verwerken.\n\nIn een computermodel van de hersenschors bleef activiteit na een visuele prikkel van een halve seconde in meerdere gebieden verhoogd. Verstoorde communicatie tussen gebieden verzwakte het geheugen; het weghalen van de verschillen in receptordichtheid deed dat niet. Het is een modelstudie, dus nog geen bewijs bij mensen.",
+      "kern": "Onthouden lijkt een samenwerking van hersengebieden, niet het werk van één plek achter het voorhoofd.",
+      "bron": {
+        "titel": "Ons werkgeheugen werkt mogelijk anders dan we jarenlang dachten",
+        "url": "https://scientias.nl/ons-werkgeheugen-werkt-mogelijk-anders-dan-we-jarenlang-dachten/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "human brain anatomy",
+      "beeld": {
+        "url": "https://scientias.nl/wp-content/uploads/2026/12/Digital-brain-twin-954x537.png",
+        "soort": "bron",
+        "credit": "Afbeelding: scientias.nl",
+        "pagina": "https://scientias.nl/ons-werkgeheugen-werkt-mogelijk-anders-dan-we-jarenlang-dachten/"
+      }
+    },
+    {
+      "id": "2026-12-20-08",
+      "pijler": "denken",
+      "tags": [
+        "statistiek",
+        "besluitvorming",
+        "voorspellen"
+      ],
+      "titel": "Het gemiddelde van de menigte raadde het gewicht van de os",
+      "tekst": "In 1907 schatte een groep mensen in een wedstrijd het gewicht van een os. Francis Galton onderzocht de uitslag. In 2014 herlas Kenneth Wallis de gegevens in de archieven. Na correctie van enkele fouten viel het gemiddelde van de schattingen precies samen met de uitkomst.\n\nWallis ziet de wedstrijd als een vroege voorloper van \"forecast combination\": voorspellingen combineren in plaats van op één kampioen te vertrouwen.",
+      "kern": "Individuele schattingen dwalen, maar hun gemiddelde kan opvallend dicht bij de waarheid zitten.",
+      "bron": {
+        "titel": "Revisiting Francis Galton's Forecasting Competition",
+        "url": "https://arxiv.org/abs/1410.3989",
+        "soort": "paper",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Francis Galton",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Francis_Galton_1850s.jpg/1280px-Francis_Galton_1850s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "not stated · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Francis_Galton_1850s.jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oude-grieken",
+        "wiskunde",
+        "legendes"
+      ],
+      "titel": "Hypatia: wat we weten, en wat legende is",
+      "tekst": "Van Hypatia van Alexandrië (ca. 370 tot maart 415) is haar eigen werk verloren; alleen titels en verwijzingen bleven over. Er is geen bewijs voor eigen origineel wiskundig onderzoek. Deakin (1994) ziet haar vooral als uitstekend redacteur en bewaarder van eerder werk.\n\nZe hielp haar vader Theon bij zijn commentaar op Ptolemaeus’ Almagest en stelde vermoedelijk met hem een nieuwe editie van Euclides’ Elementen samen. Het beeld van de mooie, bescheiden geleerde is vooral legende. Zeker is dat christenen haar vermoordden, midden in een politieke strijd tussen prefect Orestes en patriarch Cyrillus.",
+      "kern": "Een beroemd leven kan vooral uit legende bestaan; kijk wat de bronnen daadwerkelijk dragen.",
+      "bron": {
+        "titel": "Hypatia (370 - 415) - Biography",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Hypatia",
+      "beeld": {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/hypatia.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: mathshistory.st-andrews.ac.uk",
+        "pagina": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/"
+      }
+    },
+    {
+      "id": "2026-12-20-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "forensisch-onderzoek",
+        "dna",
+        "genetica"
+      ],
+      "titel": "Kan stof verraden wie er in de kamer was?",
+      "tekst": "Mensen verliezen voortdurend DNA: via huidcellen, ademhaling en hoesten. Het zweeft in de lucht, zakt in stof of belandt op oppervlakken. Onderzoekers testen of je daarmee kunt aantonen wie ergens was. Chiara Fantinato (Oslo University Hospital) identificeerde een indringer in negen van elf luchtmonsters.\n\nToch is de methode \"very niche\". Luchtdeeltjes zakken binnen 30 tot 60 minuten neer, en bij meer dan vier of vijf bijdragers is een mengsel moeilijk te ontleden. Walther Parson waarschuwt dat DNA aantreffen iets anders is dan betrokkenheid bewijzen.",
+      "kern": "Een DNA-spoor vertelt dat iemand ergens was, niet wat die persoon deed.",
+      "bron": {
+        "titel": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
+        "url": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2748647243.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759"
+      }
+    },
+    {
+      "id": "2026-12-20-11",
+      "pijler": "denken",
+      "tags": [
+        "statistiek",
+        "bias",
+        "discriminatie"
+      ],
+      "titel": "Simpson: de trend die omslaat zodra je groepen samenvoegt",
+      "tekst": "In het najaar van 1973 werd 44 procent van 8.442 mannelijke aanvragers toegelaten tot de graduate school van UC Berkeley, tegen 35 procent van 4.321 vrouwen. Dat leek discriminatie. Maar toen de gegevens per afdeling werden bekeken, bleek er een kleine maar statistisch significante bias in het voordeel van vrouwen. Vrouwen solliciteerden namelijk vaker bij competitievere afdelingen.\n\nDit heet Simpsons paradox: een trend in meerdere groepen verdwijnt of keert om als je de groepen samenvoegt. Bickel, Hammel en O'Connell beschreven het Berkeley-geval in 1975 in Science.",
+      "kern": "Een totaalcijfer kan het tegendeel van elke deelgroep tonen; zoek de verborgen variabele.",
+      "bron": {
+        "titel": "Simpson's paradox",
+        "url": "https://en.wikipedia.org/wiki/Simpson%27s_paradox",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "UC Berkeley Sather Tower",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Simpson%27s_paradox_continuous.svg/1280px-Simpson%27s_paradox_continuous.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Schutz · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Simpson%27s_paradox_continuous.svg"
+      }
+    },
+    {
+      "id": "2026-12-20-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oude-technologie",
+        "materialen",
+        "wapens"
+      ],
+      "titel": "Damascusstaal: de smeedkunst die in 1900 stopte",
+      "tekst": "Damascusstaal is het hoogkoolstof-kroezenstaal van historische zwaarden, gesmeed volgens het wootz-proces. Het kwam oorspronkelijk uit India en Sri Lanka: van de 3e tot de 17e eeuw werden ingots uit Zuid-India naar het Midden-Oosten verscheept. Rond 1900 stopte de productie; het laatste verslag stamt uit 1903 in Sri Lanka.\n\nWaarom de techniek verdween, weet niemand zeker. Genoemd worden verstoorde handelsroutes, ontbrekende spoorelementen en verloren warmtebehandeling. Een Nature-artikel uit 2006 meldde koolstofnanobuizen in een oud sabel, maar dat is niet bevestigd.",
+      "kern": "Vakkennis die alleen in handen leeft, verdwijnt zodra de keten van handen breekt.",
+      "bron": {
+        "titel": "Damascus steel",
+        "url": "https://en.wikipedia.org/wiki/Damascus_steel",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Damascus steel",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Watered_pattern_on_sword_blade1.Iran.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+        "soort": "bron",
+        "credit": "Afbeelding: en.wikipedia.org",
+        "pagina": "https://en.wikipedia.org/wiki/Damascus_steel"
+      }
+    },
+    {
+      "id": "2026-12-20-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "geologie",
+        "aardbevingen",
+        "chili"
+      ],
+      "titel": "Meters opheffing die in decennia verdwijnt",
+      "tekst": "In 1960 tilde een aardbeving van magnitude 9,5 twee Chileense eilanden omhoog: Guamblin 5,7 meter, Guafo 3,6 meter. De beving ontstond doordat de Nazcaplaat onder de Zuid-Amerikaanse plaat schoof.\n\nIn 2007 en 2009 waren veel sporen van die opheffing verdwenen. Op Guafo is het land sinds 1960 minstens 1,2 meter gezakt, en GPS-metingen tonen nog steeds daling. Toch won de zee sneller terrein dan die metingen verklaren. Zo’n opheffing van meerdere meters kan volgens de onderzoekers binnen enkele decennia verdwijnen.",
+      "kern": "Sporen van een enorme beving kunnen in een mensenleven uitgewist zijn.",
+      "bron": {
+        "titel": "Uitgewist door de golven: hoe twee Chileense eilanden de aardbeving van 1960 ‘vergeten’",
+        "url": "https://scientias.nl/uitgewist-door-de-golven-hoe-twee-chileense-eilanden-de-aardbeving-van-1960-vergeten/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "1960 Valdivia earthquake",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Valdivia_after_earthquake%2C_1960.jpg/1280px-Valdivia_after_earthquake%2C_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Pierre St. Amand · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Valdivia_after_earthquake,_1960.jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "ecologie",
+        "bomen",
+        "schimmels"
+      ],
+      "titel": "Praten bomen echt via schimmels? Dunner bewijs dan het verhaal",
+      "tekst": "Bomen die via schimmeldraden voedsel en waarschuwingen delen: het \"wood-wide web\" is een geliefd beeld. In 1997 werd aangetoond dat koolstof via een mycorrhiza-netwerk tussen bomen kan overgaan. Maar de hoeveelheid is meestal klein en veel blijft in de wortels zelf.\n\nEr is nog geen definitief bewijs dat een gemeenschappelijk netwerk betrokken was; andere bodemmicroben, diffusie via bodemwater en direct wortelcontact kunnen hetzelfde doen. Positieve citatiebias helpt de mooiere versie verspreiden.",
+      "kern": "Het wood-wide web is minder bewezen dan het klinkt, maar herinnert ons wel aan de verwaarloosde bodem.",
+      "bron": {
+        "titel": "Do trees really stay in touch via a ‘wood-wide web’? Here’s what the evidence says",
+        "url": "https://theconversation.com/do-trees-really-stay-in-touch-via-a-wood-wide-web-heres-what-the-evidence-says-199806",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Mycorrhiza",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Amanita_muscaria_fruit_bodies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "onbekend · CC BY 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_fruit_bodies.jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "dieren",
+        "klimaat",
+        "ecologie"
+      ],
+      "titel": "Hitte brengt beren dichter bij mensen",
+      "tekst": "In British Columbia werden van 2013 tot 2021 ongeveer 74.000 conflicten tussen mensen en beren of poema’s gelogd, 70.256 daarvan met zwarte beren. Hitte bleek de belangrijkste factor: één standaarddeviatie warmer gaf 30 procent meer conflicten met zwarte beren, twee standaarddeviaties 65 procent. Regen veranderde nauwelijks iets.\n\nOok een kleinere zalmtrek speelt mee: beren zoeken dan ander voedsel. Het verminderen van wolven had volgens de studie geen effect.",
+      "kern": "Warmte verandert niet alleen het weer maar ook waar wilde dieren voedsel zoeken, en dus waar ze mensen tegenkomen.",
+      "bron": {
+        "titel": "How Warmer Weather Sparks More Bear Conflicts",
+        "url": "https://nautil.us/how-warmer-weather-sparks-more-bear-conflicts-1287413",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "American black bear",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/01_Schwarzb%C3%A4r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Diginatur · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:01_Schwarzb%C3%A4r.jpg"
+      }
+    }
+  ]
+}
