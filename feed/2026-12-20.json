@@ -47,7 +47,8 @@
       },
       "leesmin": 2,
       "verkenning": false,
-      "beeldWiki": "Abraham Wald"
+      "beeldWiki": "Abraham Wald",
+      "geenBeeld": true
     },
     {
       "id": "2026-12-20-03",
