@@ -1,0 +1,404 @@
+{
+  "datum": "2026-12-21",
+  "kaarten": [
+    {
+      "id": "2026-12-21-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "massa-extinctie",
+        "vulkanisme",
+        "klimaat"
+      ],
+      "titel": "De Great Dying: toen lava en CO2 bijna alles doodden",
+      "tekst": "Zo'n 252 miljoen jaar geleden verdween ongeveer 75 procent van de soorten op land en 90 procent in zee. Uraan-loodmetingen laten zien dat de sterfte binnen zo'n 60.000 jaar viel. De Siberian Traps, een uitbarsting van circa 700.000 kubieke mijl gesteente en lava, begon ongeveer 300.000 jaar eerder en duurde nog zo'n 500.000 jaar door.\n\nDe doodsoorzaak was waarschijnlijk niet de lava zelf, maar de vrijgekomen koolstofdioxide, die de oceanen plotseling deed verzuren.",
+      "kern": "De grootste massa-uitsterving ooit begon met vulkanen, maar werd gedood door gas.",
+      "bron": {
+        "titel": "Massive Volcanic Eruptions Triggered Earth's 'Great Dying'",
+        "url": "https://www.smithsonianmag.com/science-nature/massive-volcanic-eruptions-triggered-earths-great-dying-180956431/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Siberian Traps",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Extent_of_Siberian_traps_german.png/1280px-Extent_of_Siberian_traps_german.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "derivative work: Jo (talk) Sibirien_topo2.png: Ulamm 21:06,… · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Extent_of_Siberian_traps_german.png"
+      }
+    },
+    {
+      "id": "2026-12-21-02",
+      "pijler": "denken",
+      "tags": [
+        "survivorship-bias",
+        "cognitieve-bias",
+        "statistiek"
+      ],
+      "titel": "Pantser op de plek waar de bommenwerpers níét geraakt waren",
+      "tekst": "Het leger wilde de B-17 versterken zonder hem te zwaar te maken. De voor de hand liggende keuze: pantser op de plekken waar teruggekeerde toestellen de meeste kogelgaten hadden. Statisticus Abraham Wald zag de fout. Hij kreeg alleen de toestellen te zien die terugkwamen. De plekken die bij hen onbeschadigd waren, waren dus waarschijnlijk de plekken waar een treffer fataal was.\n\nWie alleen kijkt naar wat overleefde, trekt de verkeerde conclusie.",
+      "kern": "Vraag bij elke dataset niet alleen wat je ziet, maar ook wat er niet in zit.",
+      "bron": {
+        "titel": "This WWII Story Made Us Better Thinkers",
+        "url": "https://nautil.us/this-wwii-story-made-us-better-thinkers-353414",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Boeing B-17 Flying Fortress",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/B17_-_Chino_Airshow_2014_%28framed%29.jpg/1280px-B17_-_Chino_Airshow_2014_%28framed%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Airwolfhound · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:B17_-_Chino_Airshow_2014_(framed).jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "wetenschapsgeschiedenis",
+        "china",
+        "navigatie"
+      ],
+      "titel": "Shen Kuo zag in 1088 dat het kompas niet naar het ware noorden wijst",
+      "tekst": "Rond 1088 schreef de Chinese geleerde Shen Kuo zijn Dream Pool Essays. Daarin staat de eerste vermelding van het magnetische kompas. Hij merkte ook iets op wat later voor zeevaarders cruciaal werd: de naald wijst niet naar het ware noorden. Dat verschil, de declinatie, berekende hij correct.\n\nShen was geen specialist. Hij observeerde met zijn collega Wei Pu drie keer per nacht de maan en planeten, vijf jaar lang.",
+      "kern": "Dat een instrument werkt, is nog niet hetzelfde als dat je weet hoeveel het afwijkt.",
+      "bron": {
+        "titel": "Shen Kuo, the first Renaissance man?",
+        "url": "https://www.aaas.org/blog/scientia/shen-kuo-first-renaissance-man",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Shen Kuo",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Beijing_Ancient_Observatory_20090715-19_%28cropped%29.jpg/1280px-Beijing_Ancient_Observatory_20090715-19_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Hans A. Rosbach · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Beijing_Ancient_Observatory_20090715-19_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "zintuigen",
+        "kleurenzien",
+        "biologie"
+      ],
+      "titel": "De bidsprinkhaankreeft heeft twaalf kleurreceptoren en ziet toch slechter",
+      "tekst": "Mensen hebben drie typen kleurreceptoren, de bidsprinkhaankreeft er twaalf: acht voor zichtbaar licht, vier voor ultraviolet. Toch onderscheidt hij kleuren slechter. Waar wij golflengten op 5 nanometer afstand uit elkaar houden, heeft hij 15 tot 25 nanometer verschil nodig.\n\nDe hypothese van onderzoeker Justin Marshall: het dier vergelijkt receptoren niet onderling, zoals de meeste dieren doen, maar herkent het totale patroon, als een opzoektabel. Bewezen is dat nog niet.",
+      "kern": "Meer zintuigen betekent niet automatisch scherper zien; soms is het gewoon een andere strategie.",
+      "bron": {
+        "titel": "The Mantis Shrimp Sees Like A Satellite",
+        "url": "https://www.nationalgeographic.com/science/phenomena/2014/01/23/the-mantis-shrimp-sees-like-a-satellite/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Mantis shrimp",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/OdontodactylusScyllarus2.jpg/1280px-OdontodactylusScyllarus2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Roy L. Caldwell, Department of Integrative Biology, Univers… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:OdontodactylusScyllarus2.jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-05",
+      "pijler": "denken",
+      "tags": [
+        "leren",
+        "geheugen",
+        "gewoontes"
+      ],
+      "titel": "Waarom leren dat zwaar voelt, vaak beter werkt",
+      "tekst": "Herlezen en blokken voelt effectief, maar de psycholoog Robert Bjork waarschuwt: wat we kunnen waarnemen is prestatie, wat we moeten afleiden is leren. Geblokt oefenen geeft snel goede resultaten die ook snel verdwijnen. Spreiden, door elkaar oefenen (interleaving) en jezelf overhoren, bij elkaar 'desirable difficulties', voelen lastiger maar houden langer vast.\n\nIn een toetsenbordexperiment verwachtte de geblokte groep beter te presteren. De uitkomst was omgekeerd.",
+      "kern": "Als leren moeite kost en je prestatie even zakt, kan dat juist het teken zijn dat het werkt.",
+      "bron": {
+        "titel": "Desirable Difficulties",
+        "url": "https://www.psychologicalscience.org/observer/desirable-difficulties",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "student studying books",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Sias_Library_-_Students_Studying_2017.jpg/1280px-Sias_Library_-_Students_Studying_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Sias_Library_-_Students_Studying_2017.jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "oude-grieken",
+        "cynisme"
+      ],
+      "titel": "Diogenes: een filosoof die zijn leven als argument gebruikte",
+      "tekst": "Diogenes van Sinope (ca. 404 tot 323 v.Chr.) woonde volgens de overlevering in een ton in het Metroön in Athene. Hij zou overdag met een lamp een mens zijn gaan zoeken en een geplukte kip 'Plato's mens' hebben genoemd.\n\nDe Internet Encyclopedia of Philosophy waarschuwt wel: of hij iets schreef is betwist, en de verhalen over zijn vlucht wegens valse munten en zijn dood zijn onzeker of verfraaid. Zeker is de kern: leven volgens rede en natuur, en conventies als onredelijk zien.",
+      "kern": "Voor Diogenes was filosofie geen theorie maar een levenswijze, ook als de anekdotes overdreven zijn.",
+      "bron": {
+        "titel": "Diogenes of Sinope (c. 404—323 B.C.E.)",
+        "url": "https://iep.utm.edu/diogsino/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Diogenes",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-07",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "neolithicum",
+        "jagers-verzamelaars"
+      ],
+      "titel": "Göbekli Tepe: een laatste stuiptrekking van jagers-verzamelaars?",
+      "tekst": "De stenen cirkels van Göbekli Tepe zijn minstens 11.000 jaar oud en slechts ongeveer tien procent is opgegraven. Opgraver Klaus Schmidt zag er een heiligdom van jagers in, 'a cathedral on a hill'. Nieuwer onderzoek stelt dat de gebouwen gelijktijdig in gebruik waren en dat Laura Dietrich meer dan 8.000 maalstenen telde.\n\nLee Clare en Thomas Zimmermann lezen de plek als 'a last-ditch attempt to hold onto a vanishing way of life'. Rond 8200 v.Chr. stopte de bewoning volledig.",
+      "kern": "Monumenten kunnen het begin van een tijdperk markeren, of juist het verzet tegen het einde ervan.",
+      "bron": {
+        "titel": "Last Stand of the Hunter-Gatherers?",
+        "url": "https://archaeology.org/issues/may-june-2021/features/turkey-gobekli-tepe-hunter-gatherers/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Göbekli Tepe",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Teomancimit · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "morfogenese",
+        "wiskunde-in-de-natuur",
+        "biologie"
+      ],
+      "titel": "Hoe twee stoffen een luipaardvacht kunnen tekenen",
+      "tekst": "Alan Turings model begint met een uniforme huid en twee stoffen: een activator die zichzelf en een remmer aanzet, en een remmer die de activator blokkeert. Diffundeert de remmer sneller, dan ontstaan stabiele, regelmatige vlekken. Verander de snelheid of de vorm van de ruimte en de vlekken worden strepen, zoals bij de staart van een cheeta.\n\nDe natuur blijkt wel ingewikkelder: bij de zebravis werken zwarte en gele pigmentcellen op elkaar in, die elkaar op korte afstand wegduwen of doden.",
+      "kern": "Een simpele regel van aantrekken en afstoten kan complexe patronen maken, maar echte organismen voegen eigen trucs toe.",
+      "bron": {
+        "titel": "How do animals get their spots and stripes? A Turing mechanism holds clues to patterns",
+        "url": "https://www.popsci.com/environment/animal-patterns-spots-stripes-turing/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Zebrafish",
+      "beeld": {
+        "url": "https://www.popsci.com/wp-content/uploads/2024/06/animal-patterns-500x288-1.jpg?quality=85&w=1200",
+        "soort": "bron",
+        "credit": "Afbeelding: popsci.com",
+        "pagina": "https://www.popsci.com/environment/animal-patterns-spots-stripes-turing/"
+      }
+    },
+    {
+      "id": "2026-12-21-09",
+      "pijler": "denken",
+      "tags": [
+        "cognitieve-bias",
+        "geheugen",
+        "psychologie"
+      ],
+      "titel": "Waarom een pijnlijke behandeling beter blijft hangen als ze zacht eindigt",
+      "tekst": "Bij colonoscopieën gaven patiënten elke 60 seconden hun pijnscore. Achteraf hing hun oordeel over de ingreep niet af van de duur, maar van het ergste moment en het einde. Daniel Kahneman noemt dat duration neglect en de peak-end rule.\n\nHet geheugen telt dus geen minuten maar onthoudt een verhaal met een hoogtepunt en een slot. Wie een vergadering, afspraak of vakantie wil laten slagen, kan beter investeren in een goed einde dan in extra lengte.",
+      "kern": "Mensen onthouden de piek en het einde van een ervaring, niet de gemiddelde duur.",
+      "bron": {
+        "titel": "Colonoscopies Clarify Inner Workings of Minds",
+        "url": "https://www.scientificamerican.com/blog/mind-guest-blog/colonoscopies-clarify-inner-workings-of-minds/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Daniel Kahneman",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Daniel_Kahneman_%283283955327%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "nrkbeta · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "informatica",
+        "patronen",
+        "wiskunde"
+      ],
+      "titel": "De kortste beschrijving van een patroon is niet te berekenen",
+      "tekst": "'100' dertig keer herhaald is makkelijk te beschrijven met een kort programma. De eerste 25 priemgetallen ook. Een willekeurig ogende reeks van 81 cijfers vraagt alleen om uitprinten. Kolmogorov-complexiteit meet de lengte van het kortste programma dat een reeks voortbrengt.\n\nHet haakje, schrijft Noson Yanofsky: geen machine kan voor elke reeks dat kortste programma vinden. Het bewijs werkt met een tegenspraak, verwant aan de Berry-paradox. We kunnen dus nooit zeker weten dat een gevonden verklaring de diepste is.",
+      "kern": "Een patroon vinden is mogelijk; bewijzen dat er geen kortere verklaring bestaat, is dat niet.",
+      "bron": {
+        "titel": "Kolmogorov Complexity and Our Search for Meaning",
+        "url": "https://nautil.us/kolmogorov-complexity-and-our-search-for-meaning-237158/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-21-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "geschiedenisfilosofie",
+        "macht",
+        "islamitische-wereld"
+      ],
+      "titel": "Ibn Khaldun: waarom dynastieën na drie generaties kantelen",
+      "tekst": "Ibn Khaldun (1332 tot 1406) beschreef asabiyya als de cohesiebinding in een groep. Die is sterkst aan de rand van het rijk, onder nomaden. Heersende huizen die het centrum bereiken worden slapper en gericht op machtsbehoud. De cohesie valt uiteen in facties en individualisme, en aan de periferie kan een nieuwe dynastie opkomen.\n\nZijn bekende vuistregel: 'no dynasty generally lasts beyond three generations of about 40 years each'.",
+      "kern": "Macht verzwakt zichzelf: wie bovenaan komt, verliest de saamhorigheid waarmee hij daar kwam.",
+      "bron": {
+        "titel": "Asabiyyah",
+        "url": "https://en.wikipedia.org/wiki/Asabiyyah",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Ibn Khaldun",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg/1280px-Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Reda Kerbush · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia,_Algeria).jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-12",
+      "pijler": "denken",
+      "tags": [
+        "projectmanagement",
+        "systeemdenken",
+        "software"
+      ],
+      "titel": "Waarom extra mensen een te laat project vaak nog later maken",
+      "tekst": "'Adding manpower to a late software project makes it later', schreef Fred Brooks in 1975 in The Mythical Man-Month. Nieuwe mensen moeten eerst inwerken en houden ervaren collega's van hun werk. Bovendien groeit het aantal communicatiekanalen snel met het aantal mensen.\n\nSoftwarewerk is vaak niet deelbaar: 'nine women can't make a baby in one month'. Brooks noemde de wet zelf een outrageous oversimplification. Vroeg mensen toevoegen werkt beter dan laat.",
+      "kern": "Meer mensen versnellen alleen werk dat je kunt verdelen, en inwerken en overleg kosten zelf tijd.",
+      "bron": {
+        "titel": "Brooks's law",
+        "url": "https://en.wikipedia.org/wiki/Brooks%27s_law",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Fred Brooks",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fred_Brooks_%28cropped_square%29.jpg/1280px-Fred_Brooks_%28cropped_square%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Copyright owned by SD&M (www.sdm.de) · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Fred_Brooks_(cropped_square).jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "evolutie",
+        "vogels",
+        "wapenwedloop"
+      ],
+      "titel": "Vogels met een handtekening op hun eieren tegen de koekoek",
+      "tekst": "De koekoek legt zijn eieren in andermans nest en bootst al eeuwen de eieren van zijn gastheren na. Onderzoekers bestudeerden honderden eieren van acht gastheersoorten met de computervisietool NATUREPATTERNMATCH. Gastheren blijken drie soorten 'handtekeningen' te gebruiken: sterk herhaalde patronen binnen een legsel, patronen die per vrouwtje verschillen, en visueel complexe patronen. Sommige soorten combineren er twee, maar geen enkele alle drie.\n\nHoe scherper de handtekening, hoe beter de koekoek hem nabootst.",
+      "kern": "In een wapenwedloop dwingt elke verbetering van de verdediging de aanvaller tot een betere vervalsing.",
+      "bron": {
+        "titel": "Birds evolve 'signature' patterns to distinguish cuckoo eggs from their own",
+        "url": "https://www.cam.ac.uk/research/news/birds-evolve-signature-patterns-to-distinguish-cuckoo-eggs-from-their-own",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Common cuckoo",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cuckoo_%2851169010335%29.jpg/1280px-Cuckoo_%2851169010335%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Andy Morffew from Itchen Abbas, Hampshire, UK · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cuckoo_(51169010335).jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-14",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "noord-amerika",
+        "steden"
+      ],
+      "titel": "Cahokia: een stad zo groot als Londen, en niemand weet waarom ze leegliep",
+      "tekst": "Rond het jaar 1050 was Cahokia, ontstaan rond 700, een metropool die volgens Smithsonian Magazine Londen evenaarde, met tot zo'n 20.000 inwoners. Waarom de stad werd verlaten, is onbekend.\n\nDe populaire verklaring was ontbossing, erosie en overstromingen. Bodemmonsters van archeoloog Caitlin Rankin laten rond een heuvel geen sporen daarvan zien: de bodem bleef tot halverwege de 19e eeuw stabiel. Neal Lopinot noemt de neergang eerder 'a slow demise' dan een plotselinge ineenstorting.",
+      "kern": "Een mooi verhaal over de ondergang van een beschaving kan wegvallen zodra iemand de bodem onderzoekt.",
+      "bron": {
+        "titel": "Why Did Cahokia, One of North America's Largest Pre-Hispanic Cities, Collapse?",
+        "url": "https://www.smithsonianmag.com/smart-news/why-did-cahokia-one-largest-pre-hispanic-cities-north-america-collapse-180977528/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Cahokia",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Monks_Mound_-_Summer_2024.jpg/1280px-Monks_Mound_-_Summer_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Skubasteve834 · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Monks_Mound_-_Summer_2024.jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "cryptografie",
+        "kwantumcomputers",
+        "informatica"
+      ],
+      "titel": "Q Day: wanneer een kwantumcomputer het slot breekt",
+      "tekst": "Veel digitale beveiliging rust op twee wiskundige problemen: factoriseren en discrete logaritmen. Klassieke computers kraken die niet snel. Peter Shor liet in het midden van de jaren negentig zien dat een kwantumcomputer ze in principe wel efficiënt kan oplossen. Het moment waarop dat in de praktijk lukt, heet Q Day.\n\nOver het tijdstip zijn experts het oneens: vijf jaar, vijftig jaar, of iets ertussenin. Post-quantumcryptografie wordt al uitgerold. Het risico is volgens de auteur vooralsnog kleiner dan dat van gewone cyberaanvallen.",
+      "kern": "Je hoeft de kwantumcomputer niet te vrezen om nu al over te stappen op cryptografie die hem weerstaat.",
+      "bron": {
+        "titel": "What is 'Q Day' – and is the world's digital security ready for it?",
+        "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "quantum computer chandelier",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/776501/original/file-20261206-62-kx9qoa.jpg?ixlib=rb-4.1.1&rect=0%2C250%2C8000%2C4000&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474"
+      }
+    }
+  ]
+}
