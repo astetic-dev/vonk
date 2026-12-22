@@ -1,0 +1,404 @@
+{
+  "datum": "2026-12-22",
+  "kaarten": [
+    {
+      "id": "2026-12-22-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "informatica",
+        "kunstmatige-intelligentie",
+        "complexiteit"
+      ],
+      "titel": "Een kwart eeuw oude hypothese uit de informatica blijkt onwaar",
+      "tekst": "3SAT draait om logische regels over aan/uit-schakelaars: bij 300 schakelaars zijn er 2^300 configuraties. De exponentiële-tijdhypothese (ETH), eind jaren negentig geformuleerd door Impagliazzo, Paturi en Zane, stelde dat dit niet veel sneller kan. Op 26 oktober presenteerden OpenAI en Anthropic elk een 3SAT-algoritme in subexponentiële tijd.\n\nHet vertaalt het probleem naar de 'permanent' van een matrix en reconstrueert via polynoominterpolatie het geheel. Volgens Russell Impagliazzo stort zo 'a big apparatus built on ETH' in.",
+      "kern": "Een aanname die een kwart eeuw als vast stond, kan door één algoritme vallen, en alles wat erop rustte wankelt mee.",
+      "bron": {
+        "titel": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+        "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "computer circuit board logic",
+      "beeld": {
+        "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp",
+        "soort": "bron",
+        "credit": "Afbeelding: quantamagazine.org",
+        "pagina": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+      }
+    },
+    {
+      "id": "2026-12-22-02",
+      "pijler": "geschiedenis",
+      "tags": [
+        "verenigde-staten",
+        "geneeskunde",
+        "20e-eeuw"
+      ],
+      "titel": "Prohibition: de overheid vergiftigde de alcohol zelf",
+      "tekst": "Op Kerstavond 1926 belandden in New York tientallen mensen met vergiftigingsverschijnselen in het ziekenhuis; eind december waren er minstens 23 doden. De oorzaak was de overheid zelf. Sinds 1907 moest industriële alcohol gedenatureerd worden, en tijdens de Prohibition schakelden overheidschemici over op houtalcohol (methanol), omdat illegale producenten dat moeilijk konden verwijderen.\n\nZij verkochten de alcohol toch als drank. Methanol wordt in het lichaam afgebroken tot mierenzuur en formaldehyde. Volgens journalist Deborah Blum kostte het beleid zo'n 10.000 Amerikanen het leven.",
+      "kern": "Een maatregel die criminelen moest afschrikken, trof vooral de drinkers die niets van het gif wisten.",
+      "bron": {
+        "titel": "During Prohibition, the U.S. Government Laced Industrial Alcohol With Toxic Chemicals. Around 10,000 Americans Died From Drinking the Poisoned Booze",
+        "url": "https://www.smithsonianmag.com/history/during-prohibition-the-us-government-laced-industrial-alcohol-with-toxic-chemicals-around-10000-americans-died-from-drinking-the-poisoned-booze-180989991/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Prohibition in the United States",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Detroit_police_inspecting_equipment_found_in_a_clandestine_underground_brewery_during_the_prohibition_era_-_NARA_-_541928.jpg/1280px-Detroit_police_inspecting_equipment_found_in_a_clandestine_underground_brewery_during_the_prohibition_era_-_NARA_-_541928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Unknown author or not provided · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Detroit_police_inspecting_equipment_found_in_a_clandestine_underground_brewery_during_the_prohibition_era_-_NARA_-_541928.jpg"
+      }
+    },
+    {
+      "id": "2026-12-22-03",
+      "pijler": "denken",
+      "tags": [
+        "economie",
+        "innovatie",
+        "europa"
+      ],
+      "titel": "Europa geeft per inwoner 44 procent van de VS uit aan onderzoek",
+      "tekst": "Per inwoner geeft de EU slechts 44 procent van wat de VS uitgeven aan onderzoek en ontwikkeling, volgens OESO-cijfers die Alexandra Vennekens (Rathenau Instituut) noemt. Het Lissabon-doel was minstens 3 procent van het bbp; in 2023 haalde de EU gemiddeld 2,1 procent, de VS 3,4 procent.\n\nNederland zit op 2,2 procent. Jasper Deuten wijt dat aan de dienstensector, die weinig R&D-intensief is; ASML is goed voor bijna 20 procent van de R&D-uitgaven van het bedrijfsleven. De nuance van Vennekens: meer geld uitgeven aan R&D is geen doel op zich.",
+      "kern": "Meer geld voor innovatie werkt pas met een goed plan; het gaat om concurreren op kennis.",
+      "bron": {
+        "titel": "‘Europa heeft innovatie nodig’",
+        "url": "https://www.nemokennislink.nl/publicaties/europa-heeft-innovatie-nodig/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "laboratory research Europe",
+      "beeld": {
+        "url": "https://images.nemokennislink.nl/uploads/iStock-985890358.jpg?auto=format&crop=focalpoint&domain=images.nemokennislink.nl&fit=crop&fp-x=0.5&fp-y=0.5&h=496&ixlib=php-3.3.1&q=82&w=800",
+        "soort": "bron",
+        "credit": "Afbeelding: nemokennislink.nl",
+        "pagina": "https://www.nemokennislink.nl/publicaties/europa-heeft-innovatie-nodig/"
+      }
+    },
+    {
+      "id": "2026-12-22-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "dierengedrag",
+        "amfibieen"
+      ],
+      "titel": "Glaskikkervaders verdelen hun zorg naar wie het hardst nodig heeft",
+      "tekst": "Een mannetje van de glaskikker Hyalinobatrachium valerioi bewaakt eieren door zijn lichaam erover te leggen. Dat verhoogt het uitkomstpercentage: de eieren zijn dan beschermd tegen predatoren en uitdroging. Maar wat als hij meerdere legsels heeft?\n\nEva Ringler (Universiteit Bern) volgde 37 mannetjes met infraroodcamera's in Costa Rica, met tot vijf legsels per mannetje. Zijn totale tijd blijft ongeveer gelijk, en hij verdeelt die ongelijk: meer voor jongere embryo's, minder voor oudere. Volgens Ringler stemmen de mannetjes hun zorg af op wat de embryo's nodig hebben.",
+      "kern": "Als zorg schaars is, gaat ze naar wie het meest kwetsbaar is.",
+      "bron": {
+        "titel": "When Glass Frog Dads Play Favorites",
+        "url": "https://nautil.us/when-glass-frog-dads-play-favorites-1287806",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Glass frog",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cochranella_susatamai03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Mauricio Rivera Correa · CC BY-SA 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cochranella_susatamai03.jpg"
+      }
+    },
+    {
+      "id": "2026-12-22-05",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "migratie",
+        "politiek"
+      ],
+      "titel": "Wie bepaalt wie erbij hoort? Niet alleen de staat",
+      "tekst": "Het VN-Vluchtelingenverdrag van 1951 maakt de staat de bron van rechten: wie de bescherming van zijn eigen staat verliest, hangt af van de bereidheid van een andere. Volgens essayist Ambihai Akilan horen gastvrijheid en uitsluiting bij elkaar. Canada keurde 960.000 Oekraïense aanvragen goed, maar had in 2024 54 procent weigeringen van bezoekersvisa (38 procent in 2023) en 23.160 deportaties in 2025.\n\nHij wil 'belonging' anders denken: vanuit relaties met land en gemeenschap en wederzijdse verantwoordelijkheid, zoals Robin Wall Kimmerer en Leanne Betasamosake Simpson dat doen.",
+      "kern": "Erbij horen kan ook voortkomen uit relaties en verantwoordelijkheden, niet alleen uit een stempel van de staat.",
+      "bron": {
+        "titel": "Permission to belong",
+        "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "refugee boat sea",
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: aeon.co",
+        "pagina": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative"
+      }
+    },
+    {
+      "id": "2026-12-22-06",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "biologie",
+        "barnsteen"
+      ],
+      "titel": "Een behaarde slak uit 99 miljoen jaar oud barnsteen",
+      "tekst": "In 99 miljoen jaar oud Birmees barnsteen vond een Hongaars team een slak met haren op de kam van zijn schelp, die ongeveer zeven millimeter breed is. Het is een nieuwe soort in een nieuw geslacht, Archaespirostoma; de soortnaam flinti verwijst naar Keith Flint van The Prodigy.\n\nDe haren zijn samengeklonterd tot driehoekige structuren. Van de negen soorten tropische landslakken in Birmees barnsteen zijn er zeven behaard. Een analyse suggereert dat de voorouder van de verwante geslachten behaard was en dat Spirostoma later kaal werd.",
+      "kern": "Behaarde slakken waren in het Krijt waarschijnlijk geen uitzondering, maar de regel.",
+      "bron": {
+        "titel": "99-Million-Year-Old Hairy Snail Found Trapped in Amber",
+        "url": "https://nautil.us/99-million-year-old-hairy-snail-found-trapped-in-amber-1287809",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "Burmese amber inclusion",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/hairy_snail_header_image.png",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/99-million-year-old-hairy-snail-found-trapped-in-amber-1287809"
+      }
+    },
+    {
+      "id": "2026-12-22-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "natuurbehoud",
+        "haaien"
+      ],
+      "titel": "Een haai die een eeuw onvindbaar was, dook op in YouTube-video’s",
+      "tekst": "In 1902 werd in het zuiden van Arabië één exemplaar van Carcharhinus leiodon gevonden. Pas in 2008 dook de soort weer op, in Koeweit, 2.500 kilometer verderop; daarna was er ruim tien jaar niets.\n\nAlec Moore (Bangor University) zocht op YouTube en vond een video van een hengelaar op een strand in Oman. Beeld voor beeld herkende hij kenmerken, zoals een zwarte band over de top van de staart. Andere video's toonden groepen tot 20 dieren bij ondiepe stranden in Oman en koraalrif in Koeweit. Die gegevens moeten helpen bij gerichte visserijmaatregelen.",
+      "kern": "Gewone video’s van vissers en duikers kunnen voor onderzoekers een bron van zeldzame waarnemingen zijn.",
+      "bron": {
+        "titel": "One of the world’s rarest sharks rediscovered on YouTube after a 100‑year mystery",
+        "url": "https://theconversation.com/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery-299166",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Carcharhinus leiodon",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Carcharhinus_leiodon_nmfs_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "J.A.F. Garrick · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Carcharhinus_leiodon_nmfs_2.png"
+      }
+    },
+    {
+      "id": "2026-12-22-08",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "eenzaamheid",
+        "gewoontes"
+      ],
+      "titel": "Waarom jongeren met veel contact zich toch eenzaam voelen",
+      "tekst": "Bijna de helft van de Nederlandse volwassenen voelt zich eenzaam (46,2 procent, bron VZinfo); bij jongeren is bijna één op de vier sterk eenzaam. Ze hebben vaak veel contact, maar volgens sociaal psycholoog Tila Pronk gaat het erom of mensen er zijn op de momenten dat je ze nodig hebt.\n\nCorine Dijk (Universiteit van Amsterdam): eenzaamheid spoort aan tot contact, zoals honger tot eten, maar bij sommigen werkt het verlammend en versterkt het zichzelf. Sociaal contact is een vaardigheid die je moet leren, en de coronajaren en de smartphone maakten oefenen lastiger.",
+      "kern": "Eenzaamheid gaat over de kwaliteit van contact, en contact leggen is een vaardigheid die je kunt oefenen.",
+      "bron": {
+        "titel": "Waarom zoveel jongeren zich eenzaam voelen",
+        "url": "https://www.nemokennislink.nl/publicaties/waarom-zoveel-jongeren-zich-eenzaam-voelen/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "young person alone window",
+      "beeld": {
+        "url": "https://images.nemokennislink.nl/uploads/Eenzaamheid-jongeren.jpg?auto=format&crop=focalpoint&domain=images.nemokennislink.nl&fit=crop&fp-x=0.5&fp-y=0.5&h=533&ixlib=php-3.3.1&q=82&w=800",
+        "soort": "bron",
+        "credit": "Afbeelding: nemokennislink.nl",
+        "pagina": "https://www.nemokennislink.nl/publicaties/waarom-zoveel-jongeren-zich-eenzaam-voelen/"
+      }
+    },
+    {
+      "id": "2026-12-22-09",
+      "pijler": "wetenschap",
+      "tags": [
+        "evolutie",
+        "biologie",
+        "wetenschapsfilosofie"
+      ],
+      "titel": "Gaia en natuurlijke selectie: een criticus draait bij",
+      "tekst": "In 1981 bekritiseerde evolutiebioloog W. Ford Doolittle James Lovelocks Gaia-idee (1979) in een stuk met de titel 'Is Nature Really Motherly?'. Dat de Aarde zelf evolueert door selectie gold lang als 'impossible in theory'. Op 85-jarige leeftijd werkt hij het juist uit in Darwinizing Gaia (MIT Press, 2024).\n\nZijn idee heet 'It's the Song, Not the Singers': selectie werkt ook op blijvende processen, zoals metabole cycli, via 'differential persistence and recurrence'. Regulerende terugkoppelingen blijven langer bestaan dan destabiliserende, wat Gaia volgens hem een waarschijnlijke uitkomst maakt.",
+      "kern": "Selectie hoeft niet alleen op organismen te werken, maar kan ook op processen die blijven bestaan.",
+      "bron": {
+        "titel": "A Radical Twist on Gaia, Fifty Years Later",
+        "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Gaia hypothesis",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/1280px-The_Blue_Marble%2C_AS17-148-22727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Harrison Schmitt / Apollo 17 · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+      }
+    },
+    {
+      "id": "2026-12-22-10",
+      "pijler": "geschiedenis",
+      "tags": [
+        "evolutie",
+        "geschiedenis-van-ideeen",
+        "neanderthalers"
+      ],
+      "titel": "Neanderthalers als spiegel: wie wij nodig hadden dat ze waren",
+      "tekst": "Neanderthalers bestonden in verhalen voordat ze als fossiel bekend waren, met wortels in de middeleeuwse Wild Man. Na de vondst van een schedeldak in 1856 veranderde hun imago mee met de tijd: koloniale, raciale en eugenetische ideeën, later rehabilitatie in wetenschap en fictie.\n\nGenoomonderzoek liet zien dat ze verwant maar geen directe voorouders zijn: mensen buiten Afrika dragen ongeveer 2 procent Neanderthaler-DNA. De oude stereotypen verdwenen niet. Peter Sahlins: 'each time we draw Neanderthals closer, we find new reasons to push them away.'",
+      "kern": "Beelden van het verleden zeggen vaak meer over de tijd waarin ze ontstaan dan over het verleden zelf.",
+      "bron": {
+        "titel": "The hominin in the mirror",
+        "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Neanderthal",
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: aeon.co",
+        "pagina": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us"
+      }
+    },
+    {
+      "id": "2026-12-22-11",
+      "pijler": "wetenschap",
+      "tags": [
+        "materialen",
+        "kunstmatige-intelligentie",
+        "engineering"
+      ],
+      "titel": "Zelfrijdende labs zoeken materialen die mensen niet bedenken",
+      "tekst": "Een zelfrijdend lab is een gesloten cyclus: AI bedenkt hypothesen, robots voeren de experimenten uit en meten, en de resultaten gaan terug naar de modellen die de volgende ronde plannen. Atinary en dsm-firmenich begonnen bij 2,9 miljard mogelijke combinaties; na 22 cycli was voor een reactie 97 procent minder rhodium nodig en halveerde de reactietijd.\n\nRadical AI vond met de US Air Force uit 1.200 muntgrote monsters meer dan 300 nieuwe materialen, waarvan zes oxidatie bij 2.500 graden Celsius doorstonden. Het knelpunt is goede data, ook negatieve resultaten, die zelden worden gepubliceerd.",
+      "kern": "Versnelling door automatisering hangt af van de kwaliteit van de data, ook van wat niet werkte.",
+      "bron": {
+        "titel": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
+        "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "laboratory robot arm",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/autonomous-labs-500x288-1.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766"
+      }
+    },
+    {
+      "id": "2026-12-22-12",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "cognitieve-bias",
+        "statistiek"
+      ],
+      "titel": "Correlatie is geen oorzaak: psychologen toetsen een populaire bewering",
+      "tekst": "Jordan Peterson zei in een interview uit 2023 over casual sex en donkere persoonlijkheidstrekken: 'If they don't start out that way, they're going to end that way.' Calli Tzani en Maria Ioannou (University of Huddersfield) vinden dat hij deels gelijk heeft over het bewijs, maar grotendeels ongelijk over de betekenis.\n\nEen review uit 2025 van 37 studies vond dat meer psychopathische trekken samengaan met openheid voor seks zonder verbintenis. Dat is een verband, geen oorzaak: er is geen bewijs dat casual sex psychopathie veroorzaakt, en de trekken liggen op een glijdende schaal.",
+      "kern": "Dat twee dingen samen voorkomen, zegt nog niet dat het ene het andere veroorzaakt.",
+      "bron": {
+        "titel": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
+        "url": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-22-13",
+      "pijler": "geschiedenis",
+      "tags": [
+        "romeinse-rijk",
+        "archeologie",
+        "oorlog"
+      ],
+      "titel": "390 schedels onder een Romeins amfitheater: een bloedbad uit 209 v.Chr.?",
+      "tekst": "Onder het Romeinse amfitheater van Cartagena (het vroegere Qart Hadasht) ligt een kuil van ruwweg 5 bij 4 meter met minstens 390 menselijke schedels, 243 andere botten en 22 paardenschedels. Een gedateerde paardenschedel, aardewerk en een Carthaagse munt wijzen op het late derde of vroege tweede eeuw v.Chr.\n\nDat past bij de verovering door Scipio Africanus in 209 v.Chr.: Polybius schreef dat hij zijn soldaten beval alles te doden, zonder genade te tonen. Zeker is het niet; executies of represailles zijn niet uitgesloten. Het Max Planck Instituut gaat 20 monsters analyseren.",
+      "kern": "Archeologie vindt eerst een kuil; pas bronnen en metingen maken er een gebeurtenis van.",
+      "bron": {
+        "titel": "Archaeologists Found Hundreds of Skulls Buried Beneath a Roman Amphitheater in Spain. The Bones May Belong to Victims of a 209 B.C.E. Massacre",
+        "url": "https://www.smithsonianmag.com/smart-news/archaeologists-found-hundreds-of-skulls-buried-beneath-a-roman-amphitheater-in-spain-the-bones-may-belong-to-victims-of-a-209-bce-massacre-180990035/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Cartagena Roman amphitheatre",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Anfiteatro_cartagena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Nanosanchez · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Anfiteatro_cartagena.jpg"
+      }
+    },
+    {
+      "id": "2026-12-22-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "dierengedrag",
+        "veldonderzoek"
+      ],
+      "titel": "Hyena’s zijn niet eng maar sociaal slim, laat lang volgen zien",
+      "tekst": "Joh Henschel volgde in Kruger National Park 11 hyena's met radiohalsbanden, 27 maanden lang. Zijn methode heet focal animal sampling: telkens één dier volgen en alles noteren. Zijn conclusie: gevlekte hyena's zijn intelligent en hebben complexe sociale banden. Mythen komen volgens hem voort uit misinformatie, bijvoorbeeld dat hun geluiden 'maniacal laughter' zijn.\n\nAnder veldwerk, zoals dat van Kay Holekamp in Kenia (35 jaar) en Gus Mills in de Kalahari (12 jaar), bouwt hetzelfde beeld. De wereldpopulatie wordt geschat op 27.000 tot 47.000 en neemt langzaam af.",
+      "kern": "Reputaties van dieren ontstaan vaak uit verhalen, en pas jarenlang kijken corrigeert ze.",
+      "bron": {
+        "titel": "Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book",
+        "url": "https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Spotted hyena",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Spotted_hyena_%28Crocuta_crocuta%29.jpg/1280px-Spotted_hyena_%28Crocuta_crocuta%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Spotted_hyena_(Crocuta_crocuta).jpg"
+      }
+    },
+    {
+      "id": "2026-12-22-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "recht",
+        "afrika"
+      ],
+      "titel": "Ubu-Ntu: de Afrikaanse denktraditie achter het werk van Navi Pillay",
+      "tekst": "Navi Pillay, Nobelprijswinnaar voor de Vrede (ceremonie in Oslo op 10 december 2026), werd volgens jurist Sindiso Mnisi gevormd door Ubu-Ntu, een Afrikaans humanisme. Het Zulu-gezegde 'umuntu ngumuntu ngabantu' betekent: 'a person is a person by, through, and because of other people'.\n\nKoloniale machten deden inheemse rechtssystemen af als 'lex nullius', waardoor land als 'terra nullius' gold. In Mbuzini delen families nog altijd woonruimte en land, ook als het staatsrecht alleen individueel eigendom erkent. Mnisi pleit ervoor het internationale recht niet alleen vanuit de staat te bekijken.",
+      "kern": "In Ubu-Ntu bestaat een mens door anderen, en dat verschuift ook wat recht kan zijn.",
+      "bron": {
+        "titel": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+        "url": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Navi Pillay",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Navi_Pillay_June_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "US Mission Geneva · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Navi_Pillay_June_2014.jpg"
+      }
+    }
+  ]
+}
