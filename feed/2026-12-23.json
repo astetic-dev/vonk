@@ -1,0 +1,397 @@
+{
+  "datum": "2026-12-23",
+  "kaarten": [
+    {
+      "id": "2026-12-23-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "statistiek",
+        "wiskunde",
+        "fraude"
+      ],
+      "titel": "Waarom veel getallen met een 1 beginnen",
+      "tekst": "In veel echte datasets begint ongeveer 30,1 procent van de getallen met een 1 en maar 4,6 procent met een 9, terwijl gelijke kansen elk 11,1 procent zouden geven. Simon Newcomb zag het in 1881 aan de slijtage van logaritmetabellen: de eerste pagina's waren veel viezer. Frank Benford toetste het in 1938 op 20.229 waarnemingen uit 20 domeinen.\n\nDe wet werkt het best bij data die meerdere ordes van grootte beslaan, zoals bedragen die steeds met willekeurige factoren vermenigvuldigen. Dat maakt haar bruikbaar tegen fraude, maar niet bij data in een smal bereik zoals lichaamslengte.",
+      "kern": "Wie getallen verzint, kiest vaak cijfers gelijkmatiger dan de natuur dat doet.",
+      "bron": {
+        "titel": "Benford's law",
+        "url": "https://en.wikipedia.org/wiki/Benford%27s_law",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "logarithm table book",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-23-02",
+      "pijler": "denken",
+      "tags": [
+        "filosofie",
+        "ethiek",
+        "rede-en-emotie"
+      ],
+      "titel": "Hume: de rede is de slaaf van de passies",
+      "tekst": "Volgens Hume zet de rede alleen nooit een handeling in gang: ze levert informatie over middelen, maar het motief komt uit een hartstocht. Daarom komen morele onderscheidingen niet uit redenering, maar uit gevoelens van goed- en afkeuring van een onpartijdige toeschouwer.\n\nHij merkte ook op dat morele betogen vaak zonder uitleg van 'is' naar 'ought' springen, een stap die hij 'altogether inconceivable' noemt. Rechtvaardigheid en trouw aan beloften noemt hij 'kunstmatige' deugden: ze ontstaan uit sociale afspraak.",
+      "kern": "Redeneren geeft de weg, maar wat we willen komt uit gevoel.",
+      "bron": {
+        "titel": "Hume's Moral Philosophy",
+        "url": "https://plato.stanford.edu/entries/hume-moral/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "David Hume",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/David_Hume_Ramsay.jpg/1280px-David_Hume_Ramsay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Allan Ramsay · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "vikingen",
+        "ontdekkingsreizen",
+        "archeologie"
+      ],
+      "titel": "Waren de Vikingen op Cuba? Het wrak is nog niet gevonden",
+      "tekst": "Een scheepswrak in Cuba zou kunnen laten zien dat Noormannen de Caraïben bereikten, mogelijk zo'n 500 jaar vóór Columbus. Het wrak werd begin jaren vijftig opgegraven, maar documenten gingen verloren in de Cubaanse revolutie van 1958. Over blijven een houtmonster en een spijker uit 2002, met twee ruime radiokoolstofdateringen: 790-890 of 980-1035.\n\nArcheoloog Daniel Torres leidt sinds 2023 de zoektocht; het schip is niet teruggevonden en het graven stopte in 2026. Morten Ravn noemt een Viking-bezoek niet uit te sluiten, maar ziet er geen historisch of archeologisch bewijs voor.",
+      "kern": "Een spectaculaire claim met een spijker en een houtmonster is nog geen bewijs.",
+      "bron": {
+        "titel": "Did the Vikings Make It All the Way to Cuba? A Possible Shipwreck Could Reveal a Lost Chapter of History",
+        "url": "https://www.smithsonianmag.com/smart-news/did-the-vikings-make-it-all-the-way-to-cuba-a-possible-shipwreck-could-reveal-a-lost-chapter-of-history-180990089/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Viking Age",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Bildsten_fr%C3%A5n_Smiss%2C_Gotland.jpg/1280px-Bildsten_fr%C3%A5n_Smiss%2C_Gotland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "historical museum · CC BY 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bildsten_fr%C3%A5n_Smiss,_Gotland.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "ruimtevaart",
+        "heliosfeer",
+        "zonnewind"
+      ],
+      "titel": "IMAP tekent de rand van het zonnestelsel scherper",
+      "tekst": "NASA's Interstellar Mapping and Acceleration Probe (IMAP) levert scherpere beelden van de heliosfeer, de bel rond de zon. Een filament verschuift mee met de elfjarige cyclus van de zonnewind en vormt krullende wervels. De staart blijkt uit vier lobben te bestaan, doordat interstellaire wind en magneetvelden deeltjes in groepen sorteren. Het lint is veel smaller dan gedacht, en de gordel die de heliosfeer zou omringen is geen enkele structuur maar een verzameling kleinere. Volgens projectwetenschapper Matina Gkioulidou staat elk daarvan voor een ander fysisch proces.",
+      "kern": "De rand van het zonnestelsel is geen gladde grens maar een samenspel van losse processen.",
+      "bron": {
+        "titel": "NASA Has Discovered Some Strange New Structures at the Edges of Our Solar System",
+        "url": "https://nautil.us/nasa-has-discovered-some-strange-new-structures-at-the-edges-of-our-solar-system-1287816",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Heliosphere",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/heliosphere_header.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/nasa-has-discovered-some-strange-new-structures-at-the-edges-of-our-solar-system-1287816"
+      }
+    },
+    {
+      "id": "2026-12-23-05",
+      "pijler": "denken",
+      "tags": [
+        "hersenen",
+        "modellen",
+        "bewustzijn"
+      ],
+      "titel": "Het brein als weermodel: simulaties van een turbulente geest",
+      "tekst": "Onderzoekers bouwen computermodellen van het hele brein: elke regio krijgt eigen dynamiek en alles is gekoppeld via gemeten verbindingen. Daarna draait het model vooruit, zoals een klimaatmodel. Morten Kringelbach en Gustavo Deco betogen dat rekenen in het brein draait om interferentie tussen gekoppelde oscillatoren, wat zuiniger zou zijn dan Turing-rekenen; het brein draait op 'roughly four bananas a day'. Modellen voorspelden vóór de behandeling welke patiënten op psilocybine of escitalopram zouden reageren. De auteurs waarschuwen ook voor ethische risico's.",
+      "kern": "Een model van het brein verklaart niet het bewustzijn, maar kan wel voorspellen wat een behandeling doet.",
+      "bron": {
+        "titel": "Mapping our dynamic minds",
+        "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Human brain",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Brain_autopsy_lateral_view.jpg/1280px-Brain_autopsy_lateral_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Jensflorian · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "wetenschapsgeschiedenis",
+        "filosofie",
+        "wetenschapsfilosofie"
+      ],
+      "titel": "Kuhn: wetenschap vordert door crisis, niet alleen door opstapeling",
+      "tekst": "Volgens Thomas Kuhn lost normale wetenschap puzzels op binnen een paradigma en toetst ze de leidende theorieën niet; afwijkende uitkomsten worden terzijde geschoven. Stapelen die anomalieën zich op, dan volgt een crisis en soms een revolutie waarin een rivaliserend paradigma het oude vervangt. Regels dwingen die keuze niet af.\n\nWetenschap vordert dan door steeds fijnere puzzels op te lossen, niet door de waarheid te benaderen: evolutie zonder doel. Dudley Shapere (1964) en Stephen Toulmin (1970) bekritiseerden Kuhns relativistische implicaties.",
+      "kern": "Wat als vooruitgang geldt, hangt mede af van het paradigma waarbinnen je werkt.",
+      "bron": {
+        "titel": "Thomas Kuhn",
+        "url": "https://plato.stanford.edu/entries/thomas-kuhn/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Thomas Kuhn",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-23-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "scheepvaart",
+        "engineering",
+        "regelgeving"
+      ],
+      "titel": "De Plimsoll-lijn: een streep die schepen veiliger maakte",
+      "tekst": "Al in de middeleeuwen markeerde Venetië de romp met een kruis en Genua met drie horizontale lijnen. Verliezen door overbelading en het vergaan van de SS London in 1866 zetten het Britse parlement aan tot actie. In 1873 nam Samuel Plimsoll de zaak op met zijn boek Our Seamen. De Merchant Shipping Act van 1876 maakte de lastlijn verplicht voor schepen boven 80 brutoregisterton; in 1894 lag de hoogte vast, in 1906 gold het ook voor buitenlandse schepen in Britse havens. Een internationale afspraak kwam in 1930, de huidige conventie in 1966.",
+      "kern": "Een simpele streep op de romp maakte van een privékeuze een wettelijke grens.",
+      "bron": {
+        "titel": "Load line (watercraft)",
+        "url": "https://en.wikipedia.org/wiki/Plimsoll_line",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Plimsoll line",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/733_how-deep.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Brinki · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:733_how-deep.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-08",
+      "pijler": "denken",
+      "tags": [
+        "leren",
+        "geheugen",
+        "psychologie"
+      ],
+      "titel": "De vergeetcurve van Ebbinghaus",
+      "tekst": "Tussen 1880 en 1885 leerde Hermann Ebbinghaus betekenisloze lettergrepen als 'WID' en 'ZOF' en toetste op zichzelf hoeveel hij na verloop van tijd nog wist. Wie leerstof niet bewust herhaalt, vergeet binnen dagen tot weken ongeveer de helft van het geleerde. Elke herhaling vlakt de curve af en verlengt het interval tot de volgende.\n\nIn 2015 herhaalden Murre en Dros het experiment met één proefpersoon en vonden resultaten die lijken op die van Ebbinghaus.",
+      "kern": "Herhaal op steeds langere afstanden: dan zakt wat je weet steeds langzamer weg.",
+      "bron": {
+        "titel": "Forgetting curve",
+        "url": "https://en.wikipedia.org/wiki/Forgetting_curve",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Hermann Ebbinghaus",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ebbinghaus2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Ebbinghaus2.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "romeinse-rijk",
+        "archeologie",
+        "beeldhouwkunst"
+      ],
+      "titel": "Een levensgroot beeld van een onbekende vrouw uit Perge",
+      "tekst": "In Perge, in het zuidwesten van Turkije, vonden archeologen een levensgroot marmeren beeld van ongeveer 1,73 meter, bijna drie meter diep begraven. Het dateert uit de tweede eeuw en beeldt mogelijk de vrouw of dochter van een vooraanstaande aristocraat uit. De stad, ooit bekend als beeldhouwhoofdstad van het Romeinse Rijk, was bewoond van uiterlijk 5500 v.Chr. tot de tiende eeuw. Het stadion mat 820 voet.",
+      "kern": "Onder één Romeinse stad kunnen duizenden jaren bewoning liggen, met namen die we nog niet kennen.",
+      "bron": {
+        "titel": "This Ancient City Was Once the Sculpture Capital of the Roman Empire. Archaeologists Excavating Its Ruins Just Discovered a Life-Size Statue of a Mysterious Woman",
+        "url": "https://www.smithsonianmag.com/smart-news/this-ancient-city-was-once-the-sculpture-capital-of-the-roman-empire-archaeologists-excavating-its-ruins-just-discovered-a-life-size-statue-of-a-mysterious-woman-180989989/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Perge",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Perge_city_overview.jpg/1280px-Perge_city_overview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Saffron Blaze · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Perge_city_overview.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "wiskunde",
+        "natuurkunde",
+        "wetenschapsgeschiedenis",
+        "symmetrie"
+      ],
+      "titel": "Emmy Noether: de wiskundige die symmetrie aan behoud koppelde",
+      "tekst": "Noethers stelling bewijst een verband tussen symmetrieën in de natuurkunde en behoudswetten, en Einstein prees het werk. Toch kon ze in Göttingen, waar Hilbert en Klein haar in 1915 uitnodigden, pas in 1919 habiliteren. Hilbert liet haar colleges onder zijn eigen naam aankondigen.\n\nIn april 1933 ontsloegen de nazi's haar omdat ze Joods was, zonder pensioen. Ze voer in oktober 1933 naar de Verenigde Staten, werd gastprofessor in Bryn Mawr en stierf er in 1935.",
+      "kern": "Achter elke behoudswet zit een symmetrie, en achter die stelling een vrouw die jarenlang formeel werd tegengehouden.",
+      "bron": {
+        "titel": "Emmy Noether (1882 - 1935) - Biography - MacTutor History of Mathematics",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Emmy Noether",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Emmy_Noether_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author Publisher: Mathematical Association of Ameri… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Emmy_Noether_(3x4_cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-11",
+      "pijler": "denken",
+      "tags": [
+        "desinformatie",
+        "vaccinatie",
+        "geneeskunde",
+        "psychologie"
+      ],
+      "titel": "Misinformatie over mazelen is eeuwenoud",
+      "tekst": "Rond het jaar 910 onderscheidde de Perzische arts Rhazes mazelen van pokken, maar verkeerde verklaringen bleven eeuwen bestaan. Het virus werd in 1954 geïsoleerd door Enders en Peebles; de VS verklaarden mazelen in 2000 uitgeroeid. Daarna kwam het Lancet-artikel van Andrew Wakefield uit 1998, later ingetrokken. Dit jaar telt de VS meer dan 9.000 bevestigde gevallen en minstens 20 doden. Arts Boghuma Titanji (Emory): feiten presenteren is niet altijd genoeg om iemands mening te veranderen.",
+      "kern": "Alleen feiten leveren geen vertrouwen op; misinformatie heeft een lange adem.",
+      "bron": {
+        "titel": "Measles Misinformation Through the Ages",
+        "url": "https://nautil.us/measles-misinformation-through-the-ages-1287787",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Measles",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/RougeoleDP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "CDC/NIP/Barbara Rice · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:RougeoleDP.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "evolutie",
+        "paleontologie"
+      ],
+      "titel": "Een olifant slachten, 2,6 miljoen jaar geleden",
+      "tekst": "Bij Ali Toyta 2 in de Afar-regio van Ethiopië slachtten vroege mensachtigen met stenen werktuigen een reuzenolifant, bijna drie keer zo zwaar als de grootste olifant van nu. Het is een zeldzame momentopname: de vondstlaag is in hooguit ongeveer een maand afgezet, zo'n drie meter diep begraven, met minstens 17 sets steentjes die weer aaneen te passen zijn. Het onderzoek in Nature kwam van 29 organisaties uit negen landen.",
+      "kern": "Een enkele goed bewaarde slachtplaats laat gedrag zien dat anders alleen te raden valt.",
+      "bron": {
+        "titel": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
+        "url": "https://theconversation.com/ancient-human-relatives-butchered-a-giant-elephant-2-6-million-years-ago-archaeological-site-provides-unprecedented-snapshot-of-hominin-behavior-297489",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "elephant skeleton fossil",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-23-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "wiskunde",
+        "getaltheorie",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Ramanujan: een brief met onbewezen stellingen",
+      "tekst": "In januari 1913 schreef Srinivasa Ramanujan aan G.H. Hardy en voegde een lijst onbewezen stellingen bij. Hardy en Littlewood bestudeerden die; Hardy antwoordde op 8 februari dat hij 'exceedingly interested' was en sorteerde de resultaten in drie klassen. In 1914 haalde hij Ramanujan naar Trinity College in Cambridge, en in 1918 werd Ramanujan Fellow van de Royal Society. Zijn werk aan partities p(n) leverde een asymptotische formule die Rademacher later bewees. Hij werd ernstig ziek en stierf in 1920.",
+      "kern": "Talent blijft onzichtbaar tot iemand de moeite neemt om een vreemde brief serieus te lezen.",
+      "bron": {
+        "titel": "Srinivasa Ramanujan (1887 - 1920) - Biography - MacTutor History of Mathematics",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Srinivasa Ramanujan",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg/1280px-Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Unknown author · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-Add._MS_a94_version2_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-14",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "kwaad",
+        "totalitarisme"
+      ],
+      "titel": "Arendt: de banaliteit van het kwaad is geen theorie over het kwaad",
+      "tekst": "De frase staat in de ondertitel van Eichmann in Jerusalem (1963), Hannah Arendts verslag van het proces van 1961 voor The New Yorker. Volgens het Stanford-lemma beschrijft ze Eichmanns karakter en gedachteloosheid, geen algemene theorie van het kwaad. In een brief uit 1964 aan Gershom Scholem schreef ze dat het kwaad 'nooit radicaal' is, alleen extreem. Eichmann was volgens haar volledig verantwoordelijk en ze steunde het doodvonnis. Het boek veroorzaakte felle controverse.",
+      "kern": "Een bekende frase wordt vaak anders gebruikt dan de denker haar bedoelde.",
+      "bron": {
+        "titel": "Hannah Arendt",
+        "url": "https://plato.stanford.edu/entries/arendt/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Hannah Arendt",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Hannah_Arendt_auf_dem_1._Kulturkritikerkongress%2C_Barbara_Niggl_Radloff%2C_FM-2019-1-5-9-16_%28cropped%29.jpg/1280px-Hannah_Arendt_auf_dem_1._Kulturkritikerkongress%2C_Barbara_Niggl_Radloff%2C_FM-2019-1-5-9-16_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Barbara Niggl Radloff · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oude-egypte",
+        "archeologie",
+        "conservatie"
+      ],
+      "titel": "De waaier van Toetanchamon, 3.300 jaar oud",
+      "tekst": "Een ruim 3.300 jaar oude waaier van struisvogelveren, gemaakt voor Toetanchamon zelf, is na een jaar restauratie voor het eerst te zien in het Grand Egyptian Museum in Giza. De waaier telt dertig veren, vijftien wit en vijftien bruin; acht waaiers lagen in zijn graf. Howard Carter schreef in 1933 dat de knik van 90 graden in het handvat de beweging van de pols versterkte. Zijn conclusie: 'the young king must have been very like ourselves'.",
+      "kern": "Een alledaags voorwerp maakt een farao menselijker dan zijn gouden masker.",
+      "bron": {
+        "titel": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
+        "url": "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Tutankhamun",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg/1280px-CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Roland Unger · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg"
+      }
+    }
+  ]
+}
