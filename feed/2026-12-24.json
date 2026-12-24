@@ -1,0 +1,380 @@
+{
+  "datum": "2026-12-24",
+  "kaarten": [
+    {
+      "id": "2026-12-24-01",
+      "pijler": "geschiedenis",
+      "tags": [
+        "handel",
+        "mesopotamie",
+        "netwerken"
+      ],
+      "titel": "Hoe de eerste handelsnetwerken ontstonden zonder centraal gezag",
+      "tekst": "Rond 3800 v.Chr. liep het contact tussen nederzettingen in Mesopotamië vooral langs Tigris en Eufraat. Na 3600 v.Chr. werden landroutes belangrijker en ontstonden regionale clusters. Pas rond 3300 tot 3000 v.Chr. verbonden enkele lange verbindingen, zoals de Eufraatroute naar Noord-Syrië, die clusters tot één geheel.\n\nVolgens Giacomo Benati, die ruim 1.700 nederzettingsbewoningen analyseerde, kwam die integratie niet door centraal gezag: 'Large-scale integration did not emerge by replacing local interaction with centralized control.' Prijzen, contracten of marktregels kan de studie niet aantonen.",
+      "kern": "Grote samenhang kan ontstaan uit een paar slimme verbindingen tussen lokale netwerken, zonder dat iemand het ontwerpt.",
+      "bron": {
+        "titel": "How ancient Mesopotamians built the world's first trade networks",
+        "url": "https://phys.org/news/2026-12-ancient-mesopotamians-built-world-networks.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Uruk",
+      "beeld": {
+        "url": "https://scx2.b-cdn.net/gfx/news/2026/how-ancient-mesopotami.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: phys.org",
+        "pagina": "https://phys.org/news/2026-12-ancient-mesopotamians-built-world-networks.html"
+      }
+    },
+    {
+      "id": "2026-12-24-02",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "kleur",
+        "genetica"
+      ],
+      "titel": "Pauwenglans komt van perfect gestapelde melanine",
+      "tekst": "Licht weerkaatst in een iriserende veer op microscopische structuren, vergelijkbaar met een spiegelkabinet. Die structuren zijn melanosomen, korreltjes melanine. Zijn ze langgerekt en netjes in lagen gestapeld, dan schittert de veer. Liggen ze warrig of zijn ze bolvormig, dan blijft de veer doffer bruin of zwart.\n\nHet verschil zit in de verhouding tussen twee soorten melanine. Mutaties in drie genen, Cameo, Bronze en Charcoal, maakten de iridescentie in het onderzoek van Carina Bittner (Erlangen-Nürnberg) volledig teniet.",
+      "kern": "Kleur in een veer is vooral een kwestie van orde op microschaal, niet van pigment alleen.",
+      "bron": {
+        "titel": "The Colorful Science Behind a Peacock’s Shimmer",
+        "url": "https://nautil.us/the-colorful-science-behind-a-peacocks-shimmer-1287829",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Indian peafowl",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Peacock_on_tree_%2852077240794%29.jpg/1280px-Peacock_on_tree_%2852077240794%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Kandukuru Nagarjun from Bangalore, India · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg"
+      }
+    },
+    {
+      "id": "2026-12-24-03",
+      "pijler": "denken",
+      "tags": [
+        "cognitieve-bias",
+        "psychologie",
+        "besluitvorming"
+      ],
+      "titel": "Waarom we onjuiste informatie niet kunnen negeren, behalve als die ons uitkomt",
+      "tekst": "In een experiment met 104 proefpersonen kozen deelnemers tussen abstracte symbolen om punten te winnen. Een kruisje bij de feedback betekende: negeer deze informatie, het was een technische storing. Dat lukte slechts gedeeltelijk, en het best als de onjuiste feedback tegen de eigen overtuiging inging.\n\nOnderzoeker Hamid Razi noemt dit bevestigingsvooroordeel. Een meerderheid zei achteraf de onjuiste informatie te hebben genegeerd, terwijl hun keuzes iets anders lieten zien.",
+      "kern": "Weten dat informatie onjuist is, betekent niet dat ze je keuzes niet meer stuurt.",
+      "bron": {
+        "titel": "Waarom we zo moeilijk van ons ongelijk te overtuigen zijn",
+        "url": "https://scientias.nl/waarom-we-zo-moeilijk-van-ons-ongelijk-te-overtuigen-zijn/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-24-04",
+      "pijler": "geschiedenis",
+      "tags": [
+        "rampen",
+        "filosofie",
+        "verlichting"
+      ],
+      "titel": "Lissabon, 1755: de aardbeving die Voltaire aan het twijfelen bracht",
+      "tekst": "Op 1 november 1755, Allerheiligen, rond 09:40, trof een aardbeving Lissabon, gevolgd door een tsunami en branden. Naar schatting 30.000 tot 40.000 mensen kwamen om in de stad, en 85 procent van de gebouwen werd verwoest.\n\nVoltaire gebruikte de ramp in Candide en in een gedicht tegen het idee van 'the best of all possible worlds'. Kant publiceerde in 1756 drie teksten en verklaarde aardbevingen als natuurlijk, niet bovennatuurlijk; zijn theorie klopte niet, maar het was een vroege systematische poging. Premier Pombal liet vragenlijsten naar alle parochies sturen: een voorloper van seismologie.",
+      "kern": "Een ramp kan een filosofie breken én de start zijn van een wetenschap.",
+      "bron": {
+        "titel": "1755 Lisbon earthquake",
+        "url": "https://en.wikipedia.org/wiki/Lisbon_earthquake_of_1755",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "1755 Lisbon earthquake",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/1755_Lisbon_Earthquake_Location.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "USGS · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:1755_Lisbon_Earthquake_Location.png"
+      }
+    },
+    {
+      "id": "2026-12-24-05",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "vogels",
+        "geheugen"
+      ],
+      "titel": "Een brein-klok voor het onthouden én zingen van een lied",
+      "tekst": "Jonge zebravinken leren zingen door naar een tutor te luisteren. Onderzoekers van MIT koelden tijdens dat luisteren het hersengebied HVC met een paar graden. Het gevolg: de vogels zongen het lied later sneller na. Hoe sterker de koeling, hoe groter de versnelling.\n\nVolgens Michale Fee slaat de HVC de timing van het lied van de tutor op. De onderzoekers vermoeden dat verbindingen tussen HVC-neuronen tijdens het luisteren worden versterkt en zo de tijd tussen geluiden vastleggen. Fee vergelijkt het met een bandrecorder: een langzamere opname klinkt bij afspelen sneller.",
+      "kern": "Dezelfde neurale klok die een lied onthoudt, bepaalt ook hoe snel het wordt gezongen.",
+      "bron": {
+        "titel": "Zebra finches use the same brain clock to remember songs and sing them",
+        "url": "https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Zebra finch",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Zebra_finch_group.png/1280px-Zebra_finch_group.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "see source · CC BY 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Zebra_finch_group.png"
+      }
+    },
+    {
+      "id": "2026-12-24-06",
+      "pijler": "denken",
+      "tags": [
+        "ontwerp",
+        "psychologie",
+        "veiligheid"
+      ],
+      "titel": "Waarom het lettertype in je auto je reactietijd kan beïnvloeden",
+      "tekst": "Dunne lijnen, dicht op elkaar gepakte letters en tekens die op elkaar lijken, maken tekst slechter leesbaar. De ISO-normen regelen hoogte en spatiëring van tekens in auto's, maar niet het lettertype zelf.\n\nOnderzoekers van de University of Central Florida testten drie lettertypen met 30 jonge volwassenen in een rijsimulator. Eurostile gaf 60 procent meer fouten en 18 procent langere reactietijd dan Neue Frutiger. Een druk display vertraagde de reactietijd met 20 procent. De steekproef was klein en deels gefinancierd door Monotype, eigenaar van twee van de lettertypen.",
+      "kern": "Een detail in ontwerp, zoals een lettertype, kan op de weg het verschil maken in milliseconden.",
+      "bron": {
+        "titel": "In-Car Font Choice Can Affect Response Time",
+        "url": "https://nautil.us/in-car-font-choice-can-affect-response-time-1287774",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-24-07",
+      "pijler": "geschiedenis",
+      "tags": [
+        "amerikaanse-revolutie",
+        "oorlog",
+        "leiderschap"
+      ],
+      "titel": "Trenton, 1776: toen Washington dacht dat het spel bijna uit was",
+      "tekst": "Het leger van Washington was gekrompen van meer dan 20.000 man in september tot minder dan 7.000. Op 18 december 1776 schreef hij zijn broer: 'I think the game is pretty near up.'\n\nToch stak hij op kerstnacht de Delaware over. Alleen de 2.400 man onder zijn bevel bereikten de overkant. Op 26 december versloegen ze in twee uur ongeveer 1.400 Hessische soldaten onder kolonel Rall; bijna 900 werden gevangengenomen. Historicus David Hackett Fischer schat dat slechts twee Amerikanen sneuvelden.",
+      "kern": "Een kleine, goed gekozen overwinning kan een bijna verloren zaak weer geloofwaardig maken.",
+      "bron": {
+        "titel": "What Happened After George Washington Led His Men Across the Delaware River on Christmas Night in 1776?",
+        "url": "https://www.smithsonianmag.com/history/what-happened-after-george-washington-led-his-men-across-the-delaware-river-on-christmas-night-in-1776-180989974/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Battle of Trenton",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Battle_of_Trenton_by_Charles_McBarron.jpg/1280px-Battle_of_Trenton_by_Charles_McBarron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Published by U.S. Government Printing Office; painting by H… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Battle_of_Trenton_by_Charles_McBarron.jpg"
+      }
+    },
+    {
+      "id": "2026-12-24-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "evolutie",
+        "genetica",
+        "gist"
+      ],
+      "titel": "Evolutie lost niet het grootste probleem als eerste op",
+      "tekst": "Onderzoekers stelden bakkersgist tegelijk bloot aan zout, hitte, suikertekort en het schimmelmedicijn fluconazol. Zout remde de groei het sterkst, maar toch ontstond meestal eerst resistentie tegen fluconazol. De genetische oplossing daarvoor is simpel: de gist werkt het medicijn de cel uit. Bij 27 van 32 populaties veranderde een van drie genen.\n\nZouttolerantie hangt van veel genen af die samenwerken, dus een kleine DNA-verandering helpt minder. Rike Stelkens: 'Evolutie lost niet per se het grootste probleem als eerste op.'",
+      "kern": "Evolutie kiest de makkelijkste genetische route, niet het meest urgente probleem.",
+      "bron": {
+        "titel": "Evolutie kiest de weg van de minste weerstand: gist pakt het makkelijkste probleem eerst aan",
+        "url": "https://scientias.nl/evolutie-kiest-de-weg-van-de-minste-weerstand-gist-pakt-het-makkelijkste-probleem-eerst-aan/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Saccharomyces cerevisiae",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Saccharomyces_cerevisiae_SEM.jpg/1280px-Saccharomyces_cerevisiae_SEM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Mogana Das Murtey and Patchamuthu Ramasamy · CC BY 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Saccharomyces_cerevisiae_SEM.jpg"
+      }
+    },
+    {
+      "id": "2026-12-24-09",
+      "pijler": "denken",
+      "tags": [
+        "sociale-psychologie",
+        "gedrag",
+        "cognitieve-bias"
+      ],
+      "titel": "Het omstandereffect: hoe meer mensen, hoe minder hulp",
+      "tekst": "In een experiment uit 1968 van Latané en Darley blies men rook een kamer in. Wie alleen was, merkte die binnen ongeveer 5 seconden op. Groepen deden er tot 20 seconden over, en in vijf van de acht groepen meldde niemand de rook.\n\nHet bystander effect: in aanwezigheid van anderen is iemand minder geneigd te helpen. Het beroemde verhaal van de moord op Kitty Genovese in 1964, waar 38 getuigen niets zouden hebben gedaan, bleek later overdreven; in 2016 noemde The New York Times de eigen berichtgeving 'flawed'.",
+      "kern": "Helpen hangt niet alleen van jou af maar ook van wie er verder bij staat.",
+      "bron": {
+        "titel": "Bystander effect",
+        "url": "https://en.wikipedia.org/wiki/Bystander_effect",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Bystander effect"
+    },
+    {
+      "id": "2026-12-24-10",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "gezondheid",
+        "nederland"
+      ],
+      "titel": "Modieuze schoenen en artrose in Nederland tussen 1650 en 1830",
+      "tekst": "Puntige leren schoenen waren populair bij de rijken, terwijl de arbeidersklasse meestal houten klompen droeg. Allegra Rafaschieri (Leiden) onderzocht 100 skeletten van Nederlanders die tussen ongeveer 1650 en 1830 leefden. Van 52 rijke vrouwen uit de Nieuwe Kerk in Delft hadden 11 artrose, tegen 1 van 48 mensen van lagere status in Arnhem.\n\nHet 'most surprising result' was de hogere frequentie bij rijke vrouwen. Mode kan hebben bijgedragen, maar ook langer leven en een rijker, vettiger dieet.",
+      "kern": "Een luxe kan zich bij het skelet laten zien als slijtage: status laat sporen na in botten.",
+      "bron": {
+        "titel": "Fashionable Shoes May Have Contributed to Arthritis in the Netherlands",
+        "url": "https://archaeology.org/news/2026/12/23/fashionable-shoes-may-have-contributed-to-arthritis-in-the-netherlands/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "leather pointed shoes 18th century",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Incomplete_Post_Medieval%2C_17th-18th_century%2C_Leather_shoe_with_single_piece_upper_and_inner_sole_remaining%2C_fragments_of_heel_lining._%28FindID_756827%29.jpg/1280px-Incomplete_Post_Medieval%2C_17th-18th_century%2C_Leather_shoe_with_single_piece_upper_and_inner_sole_remaining%2C_fragments_of_heel_lining._%28FindID_756827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "The Portable Antiquities Scheme, Edwin Wood, 2015-12-10 09:… · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Incomplete_Post_Medieval,_17th-18th_century,_Leather_shoe_with_single_piece_upper_and_inner_sole_remaining,_fragments_of_heel_lining._(FindID_756827).jpg"
+      }
+    },
+    {
+      "id": "2026-12-24-11",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "kwantummechanica",
+        "licht"
+      ],
+      "titel": "Een atoom 'zien' zonder het te belichten",
+      "tekst": "MIT-natuurkundigen maten de kwantumtoestand van één Rydberg-atoom terwijl het atoom buiten de lichtbundel lag. Fotonen gaan door een wolk sterk interagerende atomen en worden polaritonen: deeltjes die deels licht en deels materie zijn. Die beïnvloeden het afzonderlijke atoom. Bij terugkeer naar fotonen dragen ze een signatuur van zijn toestand.\n\nVolgens Shai Tsesses werkt de methode zonder het atoom te vernietigen en 'over 100 times faster' dan gangbare detectie. Dat kan helpen om qubits sneller uit te lezen.",
+      "kern": "Een deeltje meten kan via de invloed die het op licht uitoefent, zonder het direct aan te lichten.",
+      "bron": {
+        "titel": "Physicists use light to 'see' an atom, without actually illuminating it",
+        "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-24-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "genetica",
+        "ijstijd"
+      ],
+      "titel": "Een vrouw in Frankrijk met Siberisch DNA, 23.000 jaar geleden",
+      "tekst": "Een vrouw uit Cuzoul de Vers in zuidwest-Frankrijk, ongeveer 23.000 jaar oud, droeg niet alleen lokaal Franco-Iberisch DNA, maar ook veel Balko-Italiaanse en Siberische voorouders. Dat wijst op contact tussen refugia waarvan eerder werd gedacht dat ze geïsoleerd waren.\n\nHet Siberische DNA lijkt op dat van een 24.000 jaar oud individu uit Mal'ta bij het Baikalmeer, zo'n 6.900 kilometer verderop. De auteurs denken dat groepen elkaar waarschijnlijk in Oost-Europa ontmoetten. Pas ongeveer 10.000 jaar later duikt Siberisch voorouderlijk DNA weer op in Europa.",
+      "kern": "In de laatste ijstijd reisden genen verder dan we dachten, ook tussen schijnbaar gescheiden groepen.",
+      "bron": {
+        "titel": "A Woman Buried in France 23,000 Years Ago Carried Siberian DNA",
+        "url": "https://nautil.us/a-woman-buried-in-france-23000-years-ago-carried-siberian-dna-1287749",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "Cuzoul de Vers cave archaeology",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/file-20261210-62-wk07ci-copy.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/a-woman-buried-in-france-23000-years-ago-carried-siberian-dna-1287749"
+      }
+    },
+    {
+      "id": "2026-12-24-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "technologie",
+        "neuroplasticiteit"
+      ],
+      "titel": "Het brein past een robotduim in een week aan",
+      "tekst": "Meer dan 100 deelnemers trainden een week met de 'Third Thumb', een robotduim die aan de andere kant van de handpalm zit en wordt bestuurd met druksensoren onder de grote teen. Een controlegroep leerde in dezelfde week piano spelen. Hersenscans vóór en na de training lieten zien dat het brein de duim meer als een echte vinger behandelde, zoals het artikel het formuleert.\n\nDe duim heeft geen tastsensoren. Het brein gebruikt signalen die via het contact tussen duim en hand overkomen, zeggen onderzoekers van Cambridge.",
+      "kern": "Het brein integreert verrassend snel een extra lichaamsdeel, zonder dat het daar tast over krijgt.",
+      "bron": {
+        "titel": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+        "url": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Robotic prosthesis",
+      "beeld": {
+        "url": "https://scx2.b-cdn.net/gfx/news/hires/2026/brain-adapts-to-roboti.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: techxplore.com",
+        "pagina": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html"
+      }
+    },
+    {
+      "id": "2026-12-24-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "insecten",
+        "gedrag"
+      ],
+      "titel": "Trekmieren verzorgen gewonde nestgenoten met een eigen ontsmettingsmiddel",
+      "tekst": "In een rooftocht van trekmieren raakt ongeveer 1 op de 9 werksters gewond. Gewonde mieren krullen hun achterlijf en openen hun kaken; nestgenoten likken en poetsen de wond. In het bivak smeren werksters een antimicrobiële afscheiding uit de metapleurale klier op de wond. Dat zagen de onderzoekers vier keer.\n\nBesmette mieren die eerst twaalf uur werden verzorgd, overleefden ongeveer even goed als mieren met een schone wond. Kleine werksters zijn goed voor 62 van 78 verzorgers. Volgens een model groeit een kolonie zonder wondzorg ongeveer 32 procent minder hard.",
+      "kern": "Wondzorg loont ook in een kolonie van meer dan een miljoen werksters.",
+      "bron": {
+        "titel": "Een pleister op de wond: trekmieren behandelen gewonden met een ontsmettend middel uit hun eigen klier",
+        "url": "https://scientias.nl/een-pleister-op-de-wond-trekmieren-behandelen-gewonden-met-een-ontsmettend-middel-uit-hun-eigen-klier/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Eciton burchellii",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Eciton_burchellii_-_amantedarmanin_-_32736461.jpeg/1280px-Eciton_burchellii_-_amantedarmanin_-_32736461.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "amantedarmanin · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Eciton_burchellii_-_amantedarmanin_-_32736461.jpeg"
+      }
+    },
+    {
+      "id": "2026-12-24-15",
+      "pijler": "denken",
+      "tags": [
+        "opvoeding",
+        "empathie",
+        "psychologie"
+      ],
+      "titel": "Wat doe je als één kind de waarheid over Sinterklaas verklapt?",
+      "tekst": "Als een kind aan anderen vertelt dat Santa niet echt is, hoeft dat volgens Gretchen Geng en Leigh Disney (Flinders University) geen drama te zijn. Ze zien er een kans in om empathie en perspectiefneming te oefenen.\n\nOuders kunnen luisteren en open vragen stellen, zoals 'What do you think?'. Een ouder kind kan zich afvragen hoe een jonger broertje zich zou voelen. Een kind hoeft zelf niet te geloven, maar hoeft de overtuiging van anderen ook niet te veranderen: zo leert het verschil tussen eerlijk zijn en attent zijn.",
+      "kern": "Eerlijk zijn en attent zijn zijn twee verschillende vaardigheden, en kinderen oefenen ze vroeg.",
+      "bron": {
+        "titel": "What happens when one rogue kid tells other children the truth about Santa",
+        "url": "https://theconversation.com/what-happens-when-one-rogue-kid-tells-other-children-the-truth-about-santa-297651",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "geenBeeld": true
+    }
+  ]
+}
