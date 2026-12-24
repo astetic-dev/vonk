@@ -224,7 +224,8 @@
       },
       "leesmin": 2,
       "verkenning": false,
-      "beeldWiki": "Bystander effect"
+      "beeldWiki": "Bystander effect",
+      "geenBeeld": true
     },
     {
       "id": "2026-12-24-10",
