@@ -1,0 +1,398 @@
+{
+  "datum": "2026-12-25",
+  "kaarten": [
+    {
+      "id": "2026-12-25-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "evolutie",
+        "vogels",
+        "dinosaurussen"
+      ],
+      "titel": "Beenveren verdwenen, kwamen terug en deden telkens iets anders",
+      "tekst": "Beenveren, tarsalen genoemd, ontstonden en verdwenen de afgelopen 170 miljoen jaar meermaals. Onderzoekers vergeleken meer dan 10.000 vogelsoorten, 95 procent van alle levende vogels, met fossielen van dinosauriërs.\n\nVolgens Yosef Kiat kan een oud kenmerk tientallen miljoenen jaren verdwijnen en dan in andere lijnen terugkeren. Telkens leek er een nieuwe functie bij te horen. Bij vogels van nu zijn de veren open van bouw en dus waarschijnlijk niet voor vliegen bedoeld, maar eerder voor bescherming, stabiliteit of tegen temperatuurextremen.",
+      "kern": "Evolutie wist kenmerken niet voorgoed uit; ze kunnen terugkeren met een nieuwe taak.",
+      "bron": {
+        "titel": "How Leg Feathers in Birds Have Come and Gone Since the Jurassic",
+        "url": "https://nautil.us/how-leg-feathers-in-birds-have-come-and-gone-since-the-jurassic-1287906",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldWiki": "Snowy owl",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SnowyOwlAmericanBlackDuck.jpg/1280px-SnowyOwlAmericanBlackDuck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Chuck Homler d/b/a Focus On Wildlife · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-02",
+      "pijler": "denken",
+      "tags": [
+        "cultuur",
+        "media",
+        "dystopie"
+      ],
+      "titel": "Waarom dystopieën blijven lokken, ook in minder slechte tijden",
+      "tekst": "Dystopische verhalen lijken overal: Severance, Black Mirror, Dune, The Hunger Games. Matt Leggatt van de University of Winchester wijst erop dat we al in slechtere tijden hebben geleefd. Wel leven we in sterk gemedieerde tijden, waarin slecht nieuws altijd binnen handbereik is.\n\nHij ziet ze als waarschuwing, niet als voorspelling: \"Orwell would be absolutely horrified to think that he got so much stuff right.\" Daarom pleit hij voor een heropleving van utopisch denken als gedachte-experiment.",
+      "kern": "Veel dystopie verraadt vooral hoe constant we slecht nieuws zien, niet hoe slecht het is.",
+      "bron": {
+        "titel": "Why we can’t get enough of dystopian stories",
+        "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+        "soort": "podcast",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldWiki": "Nineteen Eighty-Four",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/1984_first_edition_cover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Michael Kennard · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:1984_first_edition_cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oude-egypte",
+        "archeologie",
+        "ramses-ii"
+      ],
+      "titel": "Graf in Saqqara noemt een zoon van Ramses II",
+      "tekst": "In de necropolis van Saqqara is een graf ontdekt dat bij de familie van Ramses II hoort, die circa 1279 tot 1213 v.Chr. regeerde. In de hoofdkamer stond een sarcofaag van roze graniet met de naam van koningin Isetnofret I. Een tweede droeg de naam van prins Khaemwaset, hun zoon.\n\nKhaemwaset was hogepriester van Ptah in Memphis en herstelde koninklijke monumenten. Ook lagen er albasten vaten en amuletten van carneool, turkoois en faience.",
+      "kern": "Een prins die oude monumenten herstelde, heeft nu zelf een teruggevonden graf.",
+      "bron": {
+        "titel": "Sarcophagi Naming Son of Ramesses II Found in Saqqara",
+        "url": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldWiki": "Saqqara",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Saqqara_pyramid_ver_2.jpg/1280px-Saqqara_pyramid_ver_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Charles J. Sharp · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Saqqara_pyramid_ver_2.jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "geneeskunde",
+        "pijn",
+        "narcose"
+      ],
+      "titel": "Kan zweet verraden of iemand onder narcose pijn voelt?",
+      "tekst": "Wie onder narcose ligt, kan niet zeggen of iets pijn doet. Anesthesisten kijken daarom naar hartslag, maar die wordt beïnvloed door aandoeningen, medicijnen en de narcosemiddelen zelf.\n\nIn een studie met 49 patiënten onder algehele narcose pikte huidgeleiding meer fysiologische reacties op dan hartslag, zonder meer valse alarmen. Maar bij een tweede studie met 49 wakkere patiënten volgden de zweetmetingen de gerapporteerde pijn niet nauw. Huidgeleiding is dus een aanvulling, geen pijnmeter.",
+      "kern": "Zweet meet de reactie van het lichaam, niet de pijn die iemand voelt.",
+      "bron": {
+        "titel": "Can Monitoring Sweating Help Fine-Tune Anesthesia?",
+        "url": "https://nautil.us/can-monitoring-sweating-help-fine-tune-anesthesia-1287880",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": true,
+      "leesmin": 2,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-25-05",
+      "pijler": "denken",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "wetenschap",
+        "werk"
+      ],
+      "titel": "Wetenschappers voelen druk om AI te gebruiken, ook als het gevoelig ligt",
+      "tekst": "Volgens Karin Verspoor, decaan aan RMIT University in Melbourne, voelen veel wetenschappers druk om AI te gebruiken, bijvoorbeeld om de stroom artikelen samen te vatten. Een promovendus vertelde haar dat hij zonder taalmodel \"gaat achterlopen\".\n\nIn september 2026 zei bioloog Mario Rodriguez Mestre dat zijn team Claude had gebruikt voor onpubliceerd werk. Hij vreesde dat die informatie voor training was gebruikt. Anthropic ontkende dat. Verspoor wil geen volledig geautomatiseerde wetenschap en pleit voor instellingsabonnementen met meer privacybescherming.",
+      "kern": "De vraag is niet of AI gebruikt wordt, maar met welke afspraken over data en eigen denkwerk.",
+      "bron": {
+        "titel": "AI breakthroughs in maths and science are posing existential questions for scientists",
+        "url": "https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-25-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oude-grieken",
+        "archeologie",
+        "macedonie"
+      ],
+      "titel": "Een kiezelmozaïek in de feestzaal waar Aristoteles lesgaf",
+      "tekst": "In het koninklijke gymnasium van Mieza, in Noord-Griekenland, is een kiezelmozaïek gevonden in de banketzaal. De vloer beslaat meer dan 1.600 vierkante voet, ongeveer 150 vierkante meter, waarvan ongeveer de helft is blootgelegd.\n\nHet complex dateert uit het midden van de vierde eeuw v.Chr. en werd mogelijk door koning Filips II gebruikt voor feesten en ceremonies. Volgens de overlevering gaf Aristoteles hier les aan Alexander de Grote en andere jonge Macedonische edelen.",
+      "kern": "Plekken van feest en onderwijs lagen bij de Macedonische elite dicht bij elkaar.",
+      "bron": {
+        "titel": "Pebble Mosaic Floor Unearthed in Northern Greece",
+        "url": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldWiki": "Pebble mosaic",
+      "beeld": {
+        "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261222-Greece-Mieza-Mosaic-Featured.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: archaeology.org",
+        "pagina": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/"
+      }
+    },
+    {
+      "id": "2026-12-25-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "tardigraden",
+        "overleven"
+      ],
+      "titel": "Beerdiertjes drogen op tot een tonnetje en overleven",
+      "tekst": "Landbewonende beerdiertjes trekken hun poten in en vormen een uitgedroogd \"tun\"-tonnetje waarin geen stofwisseling plaatsvindt. Zo kunnen ze jaren zonder voedsel of water. Het eiwit Dsup beschermt hun DNA tegen straling: bij twee soorten bindt het aan nucleosomen en schermt het DNA af van hydroxylradicalen.\n\nTijdens de FOTON-M3-missie van 2007 werden 30 beerdiertjes en 30 eieren tien dagen aan de ruimte blootgesteld. Vacuüm alleen deerde weinig, maar volle zonne-uv doodde bijna allemaal: drie exemplaren van Milnesium tardigradum overleefden.",
+      "kern": "Overleven is vaak geen kwestie van sterker zijn, maar van tijdelijk helemaal stilvallen.",
+      "bron": {
+        "titel": "Tardigrade",
+        "url": "https://en.wikipedia.org/wiki/Tardigrade",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldWiki": "Tardigrade",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_%28white_background%29.png/1280px-SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_%28white_background%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengh… · CC BY 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png"
+      }
+    },
+    {
+      "id": "2026-12-25-08",
+      "pijler": "denken",
+      "tags": [
+        "eenzaamheid",
+        "ouderen",
+        "zingeving"
+      ],
+      "titel": "Ouderen zijn niet alleen eenzaam door verlies, maar door gemis aan nut",
+      "tekst": "Volgens het artikel voelt de helft van de mensen boven de 75 zich eenzaam, en zestig procent van de 85-plussers. Verlies van naasten speelt een rol, maar ook slecht slapen, gehoor- en zichtproblemen, schaamte om incontinentie en het kwijtraken van zorgtaken.\n\nOp den duur trekken mensen zich terug. In Ons Raadhuis in Velp, tien jaar oud, leiden deelnemers zelf activiteiten, zoals lijndansen onder leiding van een 91-jarige. Huisarts Ester Bertholet startte het na het bellen van zeventig oudere patiënten.",
+      "kern": "Eenzaamheid neemt af als iemand weer nodig is, niet alleen als iemand gezelschap heeft.",
+      "bron": {
+        "titel": "Eenzaamheid bij ouderen vraagt om zingeving",
+        "url": "https://www.nemokennislink.nl/publicaties/eenzaamheid-bij-ouderen-vraagt-om-zingeving/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldZoek": "elderly people dancing",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Elderly_Woman_Dancing_Hula_5_%2838171026671%29.jpg/1280px-Elderly_Woman_Dancing_Hula_5_%2838171026671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Amaury Laporte · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Elderly_Woman_Dancing_Hula_5_(38171026671).jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "middeleeuwen",
+        "handel",
+        "archeologie"
+      ],
+      "titel": "Een gedroogde limoen uit de dertiende eeuw verbindt continenten",
+      "tekst": "In een grot in de Judese woestijn werd in 1953 een vrucht gevonden. Onderzoekers van Bar-Ilan University hebben haar nu geïdentificeerd: een kleine, zure limoen, bekend als Perzische limoen. Elf partjes en twee zaden zijn bewaard gebleven.\n\nRadiokoolstofdatering plaatst haar in de tweede helft van de dertiende eeuw. Voor de identificatie vergeleken ze schil en oliekliertjes met gedroogde vruchten van specerijmarkten in Israël, Bahrein en de Verenigde Arabische Emiraten.",
+      "kern": "Een kleine droge vrucht kan bewijzen hoe ver middeleeuwse handelsnetwerken reikten.",
+      "bron": {
+        "titel": "750-Year-Old Persian Lime Identified in Israel",
+        "url": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldWiki": "Persian lime",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Starr-140117-3997-Citrus_latifolia-Tahitian_fruit_and_leaves-Hawea_Pl_Olinda-Maui_%2824612312943%29.jpg/1280px-Starr-140117-3997-Citrus_latifolia-Tahitian_fruit_and_leaves-Hawea_Pl_Olinda-Maui_%2824612312943%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Forest and Kim Starr · CC BY 3.0 us · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Starr-140117-3997-Citrus_latifolia-Tahitian_fruit_and_leaves-Hawea_Pl_Olinda-Maui_(24612312943).jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "dinosaurussen",
+        "biomechanica"
+      ],
+      "titel": "Willard de Triceratops tegen de T. rex: wie wint?",
+      "tekst": "Willard is een Triceratops prorsus uit de Hell Creek Formation in North Dakota, meer dan 26 voet lang, met een dijbeen van vier voet en vier inch. Zijn gewicht wordt geschat op 11,7 tot 14,3 ton.\n\nDe onderzoekers scanden de botten digitaal en sneden rib en kuitbeen door om de groei onder de microscoop te zien. De uitstaande voorpoten houden de borst laag, de knieën staan naar buiten. Dat wijst volgens Simone Maganuco op een dier dat stabiel kon blijven staan in een confrontatie. Nizar Ibrahim noemt hem een gevaarlijke tegenstander, al was Willard niet onoverwinnelijk.",
+      "kern": "Een lichaam gebouwd voor stabiliteit, niet voor snelheid, is ook een wapen.",
+      "bron": {
+        "titel": "This Massive Triceratops Could Have Held Its Own Against the Fearsome Tyrannosaurus Rex",
+        "url": "https://nautil.us/this-massive-triceratops-could-have-held-its-own-against-the-fearsome-tyrannosaurus-rex-1287883",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldWiki": "Triceratops",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Triceratops_herd_AM.jpg/1280px-Triceratops_herd_AM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "IJReid · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Triceratops_herd_AM.jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-11",
+      "pijler": "denken",
+      "tags": [
+        "wonen",
+        "samenleving",
+        "woningnood"
+      ],
+      "titel": "Huishoudens krimpen, maar de woningnood blijft: delen als antwoord",
+      "tekst": "Het gemiddelde huishouden telde in 1964 3,49 personen, nu 2,11. Nederland bouwt, maar in 2024 kwamen er netto zo'n 70 duizend woningen bij, terwijl het tekort 401 duizend huishoudens telt. Er zijn ook veel onderbewoonde huizen.\n\nWoningsocioloog Darinka Czischke van TU Delft onderzoekt daarom collectief wonen: ruimtes delen om kosten, ruimtegebruik en eenzaamheid te verlagen. Het artikel stelt dat wonen is ontworpen rond het kerngezin, terwijl de samenleving is veranderd.",
+      "kern": "Woningnood is deels een vraag naar hoe we ruimte delen, niet alleen hoeveel we bouwen.",
+      "bron": {
+        "titel": "Meer delen dan alleen een dak",
+        "url": "https://www.nemokennislink.nl/publicaties/meer-delen-dan-alleen-een-dak/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldZoek": "cohousing shared garden",
+      "beeld": {
+        "url": "https://images.nemokennislink.nl/uploads/1086996_ONKJCJ0.jpg?auto=format&crop=focalpoint&domain=images.nemokennislink.nl&fit=crop&fp-x=0.5&fp-y=0.5&h=444&ixlib=php-3.3.1&q=82&w=800",
+        "soort": "bron",
+        "credit": "Afbeelding: nemokennislink.nl",
+        "pagina": "https://www.nemokennislink.nl/publicaties/meer-delen-dan-alleen-een-dak/"
+      }
+    },
+    {
+      "id": "2026-12-25-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "middeleeuwen",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Ockham schreef de beroemde scheermesregel nooit zo op",
+      "tekst": "De slogan dat je entiteiten niet moet vermenigvuldigen buiten noodzaak, komt volgens de Stanford Encyclopedia nergens in Ockhams teksten voor. De voorzichtigheid zelf is wel van hem, als methodisch principe en niet als verbod op elke extra entiteit.\n\nIn zijn volledigste vorm mag je iets alleen aannemen als de rede, de ervaring of de Schrift het vereist. William of Ockham (circa 1287 tot 1347) was franciscaan, werd in 1324 naar Avignon geroepen op verdenking van ketterij en vluchtte in 1328.",
+      "kern": "Een beroemde stelregel is vaak ouder, voorzichtiger en minder letterlijk dan zijn slogan.",
+      "bron": {
+        "titel": "William of Ockham",
+        "url": "https://plato.stanford.edu/entries/ockham/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldWiki": "William of Ockham",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/William_of_Ockham.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "self-created (Moscarlop) · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:William_of_Ockham.png"
+      }
+    },
+    {
+      "id": "2026-12-25-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "dinosaurussen",
+        "classificatie"
+      ],
+      "titel": "Velociraptor blijkt mogelijk vier soorten, en 47 nieuwe dinosaurussen in 2026",
+      "tekst": "In 2026 werden 47 nieuwe soorten dinosaurus beschreven, iets meer dan in 2025. Onder de ontdekkingen: een Spinosaurus uit Niger in gesteente van 95 miljoen jaar, de eerste nieuwe Spinosaurus in meer dan een eeuw.\n\nJames Napoli en collega's analyseerden schedelvormen met statistiek en vonden dat fossielen die als Velociraptor golden, mogelijk \"no fewer than four separate species\" zijn. Een Brits fossiel uit een baksteengroeve in Surrey werd pas na meer dan twintig jaar in detail bestudeerd.",
+      "kern": "Statistiek op oude botten kan één bekende soort in meerdere veranderen.",
+      "bron": {
+        "titel": "Dinosaurs: the best of 2026 research",
+        "url": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldWiki": "Velociraptor",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Velociraptor_skeleton_white_background.jpg/1280px-Velociraptor_skeleton_white_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Eduard Solà Vázquez · CC BY 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Velociraptor_skeleton_white_background.jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-14",
+      "pijler": "denken",
+      "tags": [
+        "intelligentie",
+        "psychologie",
+        "testen"
+      ],
+      "titel": "Dalende IQ-scores zeggen minder dan ze lijken",
+      "tekst": "Tussen de jaren dertig en zeventig steeg de gemiddelde intelligentie in westerse landen volgens James Flynn met drie IQ-punten per decennium. Vroeg in de eenentwintigste eeuw keerde dat om.\n\nStuart Jeffries betoogt in Psyche dat dit niet bewijst dat mensen dommer worden: IQ-tests meten wat een samenleving waardeert. Een onderzoek uit 2023 vond in de VS tussen 2006 en 2018 dalingen in logica en woordenschat, maar een stijging in ruimtelijk inzicht. Edwin Boring merkte al op: \"Intelligence is what the tests test.\"",
+      "kern": "Een score meet wat een testbouwer en een cultuur belangrijk vinden, niet de mens zelf.",
+      "bron": {
+        "titel": "IQ scores are falling but, no, we’re not growing more stupid",
+        "url": "https://psyche.co/ideas/iq-scores-are-falling-but-no-were-not-growing-more-stupid",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "leesmin": 2,
+      "beeldZoek": "intelligence quotient test",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Raven_Matrix.svg/1280px-Raven_Matrix.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "User:Life of Riley · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Raven_Matrix.svg"
+      }
+    },
+    {
+      "id": "2026-12-25-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "kennis",
+        "bertrand-russell"
+      ],
+      "titel": "Kennis door vertrouwdheid: wat je pijn weet zonder woorden",
+      "tekst": "Bertrand Russell onderscheidde in 1912 kennis door beschrijving van kennis door onmiddellijke vertrouwdheid. Matt Duncan stelt dat de tweede soort alleen je huidige ervaring betreft en niet te vangen is in woorden.\n\nOnderzoek van Nisbett en Wilson laat zien dat mensen zich vaak vergissen over de oorzaken van hun voorkeuren: ze verklaarden keuzes door verschillen die er niet waren. Duncan zegt dat die fouten over oorzaken en gevolgen gaan, niet over het besef dat je nú iets ervaart.",
+      "kern": "Je kunt je vergissen waarom je pijn hebt, maar niet dát het nu pijn doet.",
+      "bron": {
+        "titel": "The special kind of knowledge that can’t be put into words",
+        "url": "https://psyche.co/ideas/the-special-kind-of-knowledge-that-cant-be-put-into-words",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": true,
+      "leesmin": 2,
+      "beeldWiki": "Bertrand Russell",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bertrand_Russell_in_1936.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Bassano Ltd · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bertrand_Russell_in_1936.jpg"
+      }
+    }
+  ]
+}
