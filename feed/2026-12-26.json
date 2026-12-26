@@ -1,0 +1,405 @@
+{
+  "datum": "2026-12-26",
+  "kaarten": [
+    {
+      "id": "2026-12-26-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "telescopen",
+        "sterrenkunde",
+        "engineering"
+      ],
+      "titel": "De grootste telescoopkoepel ter wereld draaide voor het eerst een halve slag",
+      "tekst": "In Chili draaide de koepel van de Extremely Large Telescope voor het eerst 180 graden. Hij is 262 voet hoog, 305 voet breed en weegt ruim 13 miljoen pond. De koepel rust op 36 karretjes waarover een rails rolt, volgens het artikel als een omgekeerd treintje. Hij draait los van de telescoop zelf, om trillingen te beperken. De halve slag duurde ongeveer 100 minuten; straks moet dat in zo'n 90 seconden. In 2029 is de telescoop volledig operationeel.",
+      "kern": "Een gebouw van duizenden tonnen draaien lukt door het gewicht over tientallen wielen te verdelen.",
+      "bron": {
+        "titel": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
+        "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Extremely Large Telescope",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/The_E-ELT.jpg/1280px-The_E-ELT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Swinburne Astronomy Productions/ESO · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:The_E-ELT.jpg"
+      }
+    },
+    {
+      "id": "2026-12-26-02",
+      "pijler": "denken",
+      "tags": [
+        "zelfbeheersing",
+        "gewoontes",
+        "psychologie"
+      ],
+      "titel": "Wilskracht is zwak, dus ontwijk de verleiding",
+      "tekst": "Psycholoog Laverl Williamson stelt: zelfbeheersing is zwak. Het beeld van wilskracht als spier, door Roy Baumeister in 2007 beschreven, past slecht bij een studie uit 2017: wie meer verleiding tegenkwam, haalde langetermijndoelen minder vaak, ook met meer remming. Beter werkt vroeg ingrijpen. Koekjes niet kopen of uit het zicht zetten helpt, net als afleiding of herwaardering: kinderen wachtten langer als ze de marshmallow zagen als pluizige ronde wolken.",
+      "kern": "Wie de verleiding vooraf uit de weg ruimt, hoeft later niet te vechten.",
+      "bron": {
+        "titel": "The best way to exercise self-control is not to exercise it at all",
+        "url": "https://psyche.co/ideas/the-best-way-to-exercise-self-control-is-not-to-exercise-it-at-all",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "marshmallow",
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/c454e1f3-3b95-4c72-b1b0-ab36fb856f22/gettyimages-939517104.jpg?top=322&left=132&cropWidth=4624&cropHeight=2601&width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: psyche.co",
+        "pagina": "https://psyche.co/ideas/the-best-way-to-exercise-self-control-is-not-to-exercise-it-at-all"
+      }
+    },
+    {
+      "id": "2026-12-26-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "luchtvaart",
+        "vogels",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Vogelaanvaringen: een probleem sinds de eerste vliegtuigen",
+      "tekst": "Orville Wright noteerde in 1905 in zijn dagboek dat hij een vogel raakte boven een maisveld bij Dayton. In 1912 kwam piloot Cal Rodgers om na een aanvaring met een meeuw. Bij het Smithsonian onderzoekt het Feather Identification Lab van Carla Dove ruim 14.000 monsters per jaar, en vergelijkt veren met meer dan 500.000 museumexemplaren of gebruikt DNA. Zo weten luchthavens welke soorten gevaarlijk zijn en kunnen ingenieurs motoren daarop ontwerpen.",
+      "kern": "Wie weet welke vogel het vliegtuig raakte, kan het volgende ongeluk helpen voorkomen.",
+      "bron": {
+        "titel": "The Problem of Airplanes Hitting Birds Dates Almost to the Dawn of Aviation. To Mitigate the Danger, Researchers Must Identify the Feathers",
+        "url": "https://www.smithsonianmag.com/smithsonian-institution/the-problem-of-airplanes-hitting-birds-dates-almost-to-the-dawn-of-aviation-to-mitigate-the-danger-researchers-must-identify-the-feathers-180989959/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Bird strike",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/F16_after_bird_strike.jpg/1280px-F16_after_bird_strike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "onbekend · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:F16_after_bird_strike.jpg"
+      }
+    },
+    {
+      "id": "2026-12-26-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "evolutie",
+        "zoogdieren",
+        "zicht"
+      ],
+      "titel": "Waarom een kat spleetpupillen heeft, los van jagen",
+      "tekst": "Spleetpupillen zouden bij hinderlaagjagers horen. Twee Australische onderzoekers vergeleken 721 landzoogdieren en vonden dat slechts één op de vijf dieren met een verticale pupil een hinderlaagjager is; planteneters hebben ze evengoed. Na correctie voor verwantschap en lichaamsgrootte verdween het verband met jagen. Kleine nachtdieren hebben de spleet vaker. In een model van het kattenoog ving een verticale pupil schuin licht bijna even goed op als frontaal licht, een ronde verloor ongeveer 11 procent.",
+      "kern": "Een vorm die bij jagers hoort, blijkt vooral te helpen bij zien in de schemering.",
+      "bron": {
+        "titel": "Waarom een kat spleetpupillen heeft (en waarom dat niets met jagen te maken heeft)",
+        "url": "https://scientias.nl/waarom-een-kat-spleetpupillen-heeft-en-waarom-dat-niets-met-jagen-te-maken-heeft/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Cat",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Siam_lilacpoint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Karin Langner-Bahmann, upload von Martin Bahmann · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"
+      }
+    },
+    {
+      "id": "2026-12-26-05",
+      "pijler": "denken",
+      "tags": [
+        "diagnose",
+        "psychologie",
+        "adhd"
+      ],
+      "titel": "Waarom het idee van ‘maskeren’ bij autisme en ADHD niet klopt",
+      "tekst": "Ben Lovett, hoogleraar psychologie aan Teachers College, betoogt dat het populaire idee van maskeren problematisch is: als bijna elk gedrag een verborgen symptoom kan zijn, verliest een diagnose haar betekenis. Bij vaardigheden zoals aandacht, geheugen en lezen kun je volgens hem je antwoorden niet beter maken dan je kunt. Maskeren is wel logisch bij persoonlijkheidsaspecten zoals angst, die je kunt onderrapporteren. Overdiagnose put schaarse hulp uit en kan later gevolgen hebben voor beroepen als piloot of politieagent.",
+      "kern": "Een verklaring die alles kan verklaren, verklaart uiteindelijk niets.",
+      "bron": {
+        "titel": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+        "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "brain scan MRI",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/CT_and_MRI_scan_of_the_brain_with_melioidosis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Wei-yuan Huang, Gang Wu, Feng Chen, Meng-meng Li and Jian-j… · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:CT_and_MRI_scan_of_the_brain_with_melioidosis.jpg"
+      }
+    },
+    {
+      "id": "2026-12-26-06",
+      "pijler": "wetenschap",
+      "tags": [
+        "gigantisme",
+        "biologie",
+        "evolutie"
+      ],
+      "titel": "Waarom de zandwormen uit Dune niet kunnen bestaan",
+      "tekst": "De zandwormen uit Dune, zo'n 1.500 voet lang, zouden volgens paleontoloog Kat Turk onder hun eigen gewicht bezwijken. Verdubbel je een dier, dan groeit het oppervlak kwadratisch en het volume in de derde macht; botten en spieren moeten veel meer dragen. Woestijnen zijn ook slecht voor wormen, die door hun huid ademen en vocht nodig hebben. Echte reuzen leven waar veel voedsel is: een blauwe vinvis eet tot 24 ton per dag, en water draagt zijn gewicht deels.",
+      "kern": "Reuzen hangen af van voedsel en draagkracht, niet alleen van groeikracht.",
+      "bron": {
+        "titel": "The Massive Sandworms From ‘Dune’ Aren’t Real. But Here’s How Some of Earth’s Actual Animals Became Giants",
+        "url": "https://www.smithsonianmag.com/science-nature/the-massive-sandworms-from-dune-arent-real-but-heres-how-some-of-earths-actual-animals-became-giants-180990072/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Blue whale",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/1280px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NOAA Photo Library · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+      }
+    },
+    {
+      "id": "2026-12-26-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "forensisch",
+        "glas",
+        "chemie"
+      ],
+      "titel": "Een glassplinter van 0,1 millimeter kan een verdachte verraden",
+      "tekst": "Glasdeeltjes op kleding zijn soms kleiner dan 0,1 millimeter, toch kunnen ze een verdachte aan een plaats delict koppelen. Bij het Nationaal Forensisch Instituut worden ze opgespoord met een microscoop en gepolariseerd licht, waarin glas verdwijnt en zand regenboogkleuren geeft. Daarna verdampt een laser een wolkje glas, brengt een plasma van ongeveer 7000 graden de atomen vrij en telt een massaspectrometer twintig elementen. Dat patroon is bijna uniek.",
+      "kern": "Elk stuk glas heeft een iets andere samenstelling, en dat maakt een splinter bijna een vingerafdruk.",
+      "bron": {
+        "titel": "Met een glassplinter op zoek naar de dader",
+        "url": "https://nemokennislink.nl/publicaties/met-een-glassplinter-op-zoek-naar-de-dader/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "broken glass shards",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Glass_Shards_%2854639748%29.jpeg/1280px-Glass_Shards_%2854639748%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Corentin Monmasson · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Glass_Shards_(54639748).jpeg"
+      }
+    },
+    {
+      "id": "2026-12-26-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "verlichting",
+        "afrika",
+        "filosofie"
+      ],
+      "titel": "Afrikaanse denkers die de Verlichting vooruit waren",
+      "tekst": "Zera Yacob (1599-1692) schreef in zijn Hatäta, opgetekend in 1667, dat alle mensen gelijk zijn voor God en dat man en vrouw gelijk zijn in het huwelijk. Anton Amo, geboren in het huidige Ghana, studeerde in Halle en verdedigde in 1729 een proefschrift tegen slavernij. Volgens Aeon blijkt zo dat ideeën die we aan de Europese Verlichting toeschrijven eerder ook elders opkwamen, terwijl Hume en Kant zich neerbuigend over Afrikanen uitlieten.",
+      "kern": "Het gangbare verhaal van de Verlichting is te Europees: rede en gelijkheid werden ook elders bedacht.",
+      "bron": {
+        "titel": "Yacob and Amo: Africa’s precursors to Locke, Hume and Kant",
+        "url": "https://aeon.co/essays/yacob-and-amo-africas-precursors-to-locke-hume-and-kant",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Zera Yacob",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Zara_Yacob.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown painter 17th century · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Zara_Yacob.png"
+      }
+    },
+    {
+      "id": "2026-12-26-09",
+      "pijler": "denken",
+      "tags": [
+        "leren",
+        "kennis",
+        "wijsheid"
+      ],
+      "titel": "Opleiding meet je aan wat je deelt, niet aan wat je weet",
+      "tekst": "Kent Nerburn stelt in Simple Truths dat opleiding vooral een houding is: de bereidheid de wereld met eindeloze nieuwsgierigheid en verwondering te bekijken. Kennis is veel dingen, wijsheid is één. Zijn maatstaf: de ware maat van je opleiding is niet wat je weet, maar hoe je deelt wat je weet. Shane Parrish verzamelde de markeringen uit het boek. Over geld schrijft Nerburn dat schuld, niet armoede, de grootste vijand is van rust van geest.",
+      "kern": "Wat je weet telt pas echt mee als je het kunt overdragen.",
+      "bron": {
+        "titel": "Simple Truths: Clear & Gentle Guidance on the Big Issues in Life",
+        "url": "https://fs.blog/highlights-simple-truths/",
+        "soort": "boek",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "open book reading",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-26-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "stadsnatuur",
+        "ecologie",
+        "klimaat"
+      ],
+      "titel": "Meer groen in de stad is niet altijd goed voor de natuur",
+      "tekst": "Bomen verkoelen een stad: ze geven schaduw en verdampend water kost energie. Bladeren en wortels vertragen ook regenwater. Voor dieren pakt groen soms slechter uit. Stadsmerels vinden er veel voedsel en nestplekken, maar jonge merels op de grond lopen gevaar; een groot deel wordt gegrepen door katten, al is het aantal onbekend. Ecologen noemen dat een ecologische val: het groen lokt dieren naar een plek waar ze zich moeilijk handhaven.",
+      "kern": "Groen helpt mensen en klimaat, maar of het ook de natuur helpt, hangt af van de soort.",
+      "bron": {
+        "titel": "Is meer groen in de stad altijd goed?",
+        "url": "https://nemokennislink.nl/publicaties/is-meer-groen-in-de-stad-altijd-goed/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Common blackbird",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Common_Blackbird.jpg/1280px-Common_Blackbird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Andreas Trepte · CC BY-SA 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Common_Blackbird.jpg"
+      }
+    },
+    {
+      "id": "2026-12-26-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "plato",
+        "cognitieve-bias",
+        "filosofie"
+      ],
+      "titel": "Plato kende de denkfouten al, 2.500 jaar voor Kahneman",
+      "tekst": "Volgens Nick Romeo beschreef Plato bijna 2.500 jaar geleden veel van de biases die Kahneman en Tversky later onderzochten. In de Theaetetus lijken zes dobbelstenen groot of klein, afhankelijk van of je ze met vier of twaalf vergelijkt: framing. In de Phaedo waarschuwt Socrates voor misantropie uit de te grote zekerheid van onervarenheid, een kleine-steekproeffout. Plato zag zulke fouten ook als ethisch. De remedie: intellectuele nederigheid en onzekerheid verdragen.",
+      "kern": "Denkfouten zijn oud, en het verdragen van onzekerheid is een deugd.",
+      "bron": {
+        "titel": "Platonically irrational",
+        "url": "https://aeon.co/essays/what-plato-knew-about-behavioural-economics-a-lot",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Plato",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Plato_Silanion_Musei_Capitolini_MC1377.png/1280px-Plato_Silanion_Musei_Capitolini_MC1377.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Marie-Lan Nguyen · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png"
+      }
+    },
+    {
+      "id": "2026-12-26-12",
+      "pijler": "denken",
+      "tags": [
+        "gewoontes",
+        "emoties",
+        "psychologie"
+      ],
+      "titel": "Een pauze van vijf seconden verandert een gesprek",
+      "tekst": "Veel gedrag verloopt op gewoonte: we reageren voordat we het merken. Therapeut Maya Peretzman beschrijft hoe een korte pauze dat doorbreekt. Een 13-jarige jongen, doorverwezen om pesten, leerde pauzeren in plaats van een klasgenoot te bespotten, merkte diens spanning op en liep door. Een tiener oefende vijf seconden stilte in spannende gesprekken met haar ouders en werd nieuwsgieriger naar wat zij bedoelden. De pauze verandert volgens Peretzman wat we kunnen opmerken, niet alleen wat we doen.",
+      "kern": "Tussen impuls en handeling past een pauze, en die geeft ruimte voor een andere keuze.",
+      "bron": {
+        "titel": "There is a transformative power in learning how to pause",
+        "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "hourglass sand",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Hourglass_with_sand.jpg/1280px-Hourglass_with_sand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "John Morgan · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hourglass_with_sand.jpg"
+      }
+    },
+    {
+      "id": "2026-12-26-13",
+      "pijler": "geschiedenis",
+      "tags": [
+        "agatha-christie",
+        "raadsels",
+        "twintigste-eeuw"
+      ],
+      "titel": "Agatha Christie, elf dagen vermist in december 1926",
+      "tekst": "Op 3 december 1926 reed Agatha Christie weg uit Sunningdale; de volgende ochtend stond haar auto bij Newlands Corner. Elf dagen later dook ze op in een hotel in Harrogate, ingeschreven als Teresa Neele. Christie zei in 1928 dat ze haar geheugen had verloren na een auto-ongeluk, onder zware emotionele druk. Historica Lucy Worsley gelooft haar; anderen, zoals Jared Cade, denken aan een bewuste wraakactie tegen haar man Archie.",
+      "kern": "Een raadsel zonder bewijs laat twee lezingen naast elkaar bestaan: toeval of opzet.",
+      "bron": {
+        "titel": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?",
+        "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Agatha Christie",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg/1280px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Joop van Bilsen for Anefo · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg"
+      }
+    },
+    {
+      "id": "2026-12-26-14",
+      "pijler": "geschiedenis",
+      "tags": [
+        "empedocles",
+        "ethiek",
+        "oude-grieken"
+      ],
+      "titel": "Empedocles: niets wat leeft is ons vreemd",
+      "tekst": "Empedocles, denker uit Acragas op Sicilië in de vijfde eeuw voor Christus, vond dat alles wat leeft tot één morele gemeenschap hoort, van mens tot laurierstruik. Alles bestaat uit dezelfde vier wortels: aarde, lucht, vuur en water. Liefde verbindt, Twist scheidt en leidt tot vooroordeel, oorlog en het doden van dieren. Een plant schaden zonder goede reden is onrecht, niet omdat de plant lijdt, maar omdat ze leeft, schrijft Tristan Moyle in Aeon.",
+      "kern": "Morele zorg hoeft niet te stoppen bij wie kan lijden; leven zelf kan al reden genoeg zijn.",
+      "bron": {
+        "titel": "Should we act morally towards trees? Empedocles says yes",
+        "url": "https://aeon.co/essays/should-we-act-morally-towards-trees-empedocles-says-yes",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Empedocles",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Empedokles.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Empedokles.jpeg"
+      }
+    },
+    {
+      "id": "2026-12-26-15",
+      "pijler": "denken",
+      "tags": [
+        "technologie",
+        "autonomie",
+        "filosofie"
+      ],
+      "titel": "Waarom we ons zo graag aan Big Tech overgeven",
+      "tekst": "Big Tech is volgens de bronnen geen macht die over ons kwam: we lieten haar zelf ontstaan. Cultuursocioloog Siri Beerends stelt dat mensen technologie gebruiken om te ontsnappen aan hun mens-zijn en aan de last van vrijheid, met Sartre op de achtergrond. Tamar Sharon wijst erop dat efficiëntie botst met empathie: technologie haalt context weg. Digitale autonomie is daarom niet genoeg; eerst moeten we weten wat we belangrijk vinden.",
+      "kern": "Zonder te weten wat we waardevol vinden, lost regelgeving alleen onze afhankelijkheid van technologie niet op.",
+      "bron": {
+        "titel": "Waarom we ons zo graag overgeven aan Big Tech",
+        "url": "https://nemokennislink.nl/publicaties/waarom-we-ons-zo-graag-overgeven-aan-big-tech/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "smartwatch runner",
+      "beeld": {
+        "url": "https://images.nemokennislink.nl/uploads/iStock-1220665054.jpg?auto=format&crop=focalpoint&domain=images.nemokennislink.nl&fit=crop&fp-x=0.5&fp-y=0.5&h=533&ixlib=php-3.3.1&q=82&w=800",
+        "soort": "bron",
+        "credit": "Afbeelding: nemokennislink.nl",
+        "pagina": "https://nemokennislink.nl/publicaties/waarom-we-ons-zo-graag-overgeven-aan-big-tech/"
+      }
+    }
+  ]
+}
