@@ -1,0 +1,400 @@
+{
+  "datum": "2026-12-27",
+  "kaarten": [
+    {
+      "id": "2026-12-27-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "oorsprong-van-leven",
+        "elektriciteit"
+      ],
+      "titel": "Een laagje koolstof bepaalt welke kant de vonk op gaat",
+      "tekst": "Wrijf twee stukjes van hetzelfde materiaal tegen elkaar en één wordt negatief, de ander positief. Waarom, was een oud raadsel. Bij ISTA zweefde Galien Grosjean korrels met geluidsgolven, zodat niets de lading kon verstoren, en mat tot op de lading van 500 elektronen.\n\nDe sleutel bleek een ultradun laagje koolstofhoudende moleculen uit de omgeving. Haalde het team dat weg met hitte of plasma, dan keerde de volgorde om. Mogelijk verklaart dit ook de vonken die het leven op aarde op gang hielpen.",
+      "kern": "Een enkele laag vervuiling uit de lucht kan beslissen wie lading wint bij contact.",
+      "bron": {
+        "titel": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "static electricity spark",
+      "beeld": {
+        "url": "https://www.sciencedaily.com/images/1920/surreal-origin-of-life-on-earth.webp",
+        "soort": "bron",
+        "credit": "Afbeelding: sciencedaily.com",
+        "pagina": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm"
+      }
+    },
+    {
+      "id": "2026-12-27-02",
+      "pijler": "denken",
+      "tags": [
+        "zelfbeeld",
+        "psychologie",
+        "algoritmen"
+      ],
+      "titel": "Betalen om tegengesproken te worden",
+      "tekst": "Gewoonlijk zoeken mensen bevestiging. Toch bleken deelnemers aan een reeks van zes vooraf geregistreerde studies bereid geld op te geven voor een kans op feedback die hun zelfbeeld tegensprak. Dat gebeurde vooral als de bron geen mens was maar een algoritme.\n\nOnderzoekers van Ben-Gurion University of the Negev lieten deelnemers kiezen tussen algoritmische evaluaties en maten het keuzeconflict aan de hand van geld en muisbewegingen. Of de feedback ook werd aanvaard, onderzochten ze niet.",
+      "kern": "Mensen zoeken soms juist de tegenspraak die hun zelfbeeld bedreigt, vooral van een algoritme.",
+      "bron": {
+        "titel": "People give up money for a chance at feedback that challenges their self-image, study finds",
+        "url": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "mirror reflection portrait",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Portrait%2C_mirror%2C_reflection%2C_woman_Fortepan_22085.jpg/1280px-Portrait%2C_mirror%2C_reflection%2C_woman_Fortepan_22085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "FOTO:Fortepan — ID 22085: Adományozó/Donor: Storymap.hu. · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Portrait,_mirror,_reflection,_woman_Fortepan_22085.jpg"
+      }
+    },
+    {
+      "id": "2026-12-27-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "wiskunde",
+        "india",
+        "oude-teksten"
+      ],
+      "titel": "Het Bakhshali-manuscript: een stip als nul in berkenbast",
+      "tekst": "In 1881 vond een boer in het dorp Bakhshali, bij Mardan in het huidige Pakistan, 70 bladen berkenbast vol rekenregels en uitgewerkte voorbeelden: breuken, vierkantswortels, reeksen en kwadratische vergelijkingen, in het Sanskriet en in Sharada-schrift. Voor nul gebruikt het een stip als plaatshouder in een positiestelsel.\n\nDe ouderdom bleef omstreden. Een koolstofdatering uit 2017 gaf bladen uit 224–383 na Chr. tot 885–993 na Chr., waarop historici kritiek hadden. Een herziene meting van oktober 2024 plaatste ze in 799–1102. Het manuscript ligt nu in de Bodleian Library in Oxford.",
+      "kern": "Een datering is een meting met onzekerheid, en soms schuift één nieuwe meting een hele wetenschappelijke claim op.",
+      "bron": {
+        "titel": "Bakhshali manuscript",
+        "url": "https://en.wikipedia.org/wiki/Bakhshali_manuscript",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Bakhshali manuscript",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bakhshali_manuscript.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "National Geographic · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bakhshali_manuscript.jpg"
+      }
+    },
+    {
+      "id": "2026-12-27-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "bijen",
+        "voeding",
+        "biotechnologie"
+      ],
+      "titel": "Gist die bijen het ontbrekende stuifmeel-voedsel geeft",
+      "tekst": "Een bijenvolk zonder stuifmeel verhongert, ook als er suiker genoeg is. Onderzoekers van Oxford vonden wat er mist: zes sterolen, vetachtige stoffen die larven nodig hebben. Ze bouwden de gist Yarrowia lipolytica met CRISPR-Cas9 om, zodat die precies die zes in de juiste verhouding maakt.\n\nIn afgesloten kassen, drie maanden lang, voedden volken met dit supplement tot 15 keer zoveel larven op tot het popstadium. In proeven bij commerciële imkers bleef 85 procent van de volken in leven, tegen ongeveer 71 procent bij gewoon voer.",
+      "kern": "Bijen sterven niet aan gebrek aan calorieën, maar aan zes specifieke stoffen die alleen stuifmeel levert.",
+      "bron": {
+        "titel": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Western honey bee",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Apis_mellifera_Western_honey_bee.jpg/1280px-Apis_mellifera_Western_honey_bee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Andreas Trepte · CC BY-SA 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg"
+      }
+    },
+    {
+      "id": "2026-12-27-05",
+      "pijler": "denken",
+      "tags": [
+        "heuristieken",
+        "besluitvorming",
+        "geneeskunde"
+      ],
+      "titel": "Artsen die na een complicatie overcorrigeren",
+      "tekst": "Een arts beleeft een complicatie bij een vaginale bevalling. Bij de volgende patiënt kiest ze vaker voor een keizersnede, ook als dat niet nodig is. Manasvini Singh vond dit in data van twee ziekenhuizen: meer dan 86.000 bevallingen over 21 jaar.\n\nDe oorzaak is een eenvoudige vuistregel, win-stay/lose-shift: na een slechte uitkomst wissel je van strategie. Dat levert per ziekenhuis ongeveer 23 mogelijk onnodige keizersneden per jaar op. Of zo'n heuristiek een bias is, blijft omstreden.",
+      "kern": "Een slechte uitkomst leert je minder dan je denkt, want je past de les ook toe waar die niet geldt.",
+      "bron": {
+        "titel": "People use mental shortcuts to make difficult decisions – even highly trained doctors delivering babies",
+        "url": "https://theconversation.com/people-use-mental-shortcuts-to-make-difficult-decisions-even-highly-trained-doctors-delivering-babies-168711",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "hospital delivery room",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/426007/original/file-20211012-23-181b1i7.jpg?ixlib=rb-4.1.1&rect=37%2C0%2C4200%2C2100&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/people-use-mental-shortcuts-to-make-difficult-decisions-even-highly-trained-doctors-delivering-babies-168711"
+      }
+    },
+    {
+      "id": "2026-12-27-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "oude-technologie",
+        "islamitische-gouden-eeuw",
+        "engineering"
+      ],
+      "titel": "Honderd vernuftige apparaten uit de negende eeuw",
+      "tekst": "Het Kitab al-Hiyal, het Boek van vernuftige apparaten, beschrijft 100 uitvindingen waarvan er 25 praktisch bruikbaar waren. Het is het enige bewaarde werk van de Banu Musa, drie broers uit de negende eeuw; bijna 20 boeken van hen zijn op drie na verloren.\n\nDe apparaten gebruikten automatische kleppen, mechanische geheugens en vertragingsmechanismen, meestal aangedreven door waterdruk. Er zijn zelfbijstellende lampen, een soort gasmasker en een fluitspeler die mogelijk de eerste programmeerbare machine was. Veel ideeën kwamen van Philo en Heron.",
+      "kern": "Regeltechniek met kleppen en waterdruk bestond al lang voor elektronica.",
+      "bron": {
+        "titel": "Banu Musa",
+        "url": "https://en.wikipedia.org/wiki/Banu_Musa",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Banū Mūsā",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Banu_musa_mechanical.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "onbekend · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Banu_musa_mechanical.jpg"
+      }
+    },
+    {
+      "id": "2026-12-27-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "botanie",
+        "fossielen",
+        "technologie"
+      ],
+      "titel": "Een 100 miljoen jaar oude bloem, alleen als holte in steen",
+      "tekst": "Steven Manchester zocht in een steen naar één fossiele bloem en vond per ongeluk een tweede. De steen was meer dan 130 jaar eerder verzameld. Met micro-CT-scans, röntgenlagen die samen een 3D-beeld geven, zag hij een holte met de vorm van een bloem van hooguit 1,5 millimeter hoog.\n\nHet organische materiaal was vergaan; alleen de afdruk bleef over. Door het beeld om te keren reconstrueerde het team Tomlinsoniella pedicellata, met drie kelkbladeren, drie kroonbladeren en zes meeldraden. Het is het oudste bewijs van de klassieke eenzaadlobbige bloemvorm.",
+      "kern": "Een fossiel hoeft geen materie te bevatten; een perfecte holte volstaat om een bloem terug te halen.",
+      "bron": {
+        "titel": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "fossil flower Cretaceous",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Elatides_sp._%28fossil_conifer%29_%28Judith_River_Group%2C_Upper_Cretaceous%3B_Montana_or_Canada%29_%2825210755717%29.jpg/1280px-Elatides_sp._%28fossil_conifer%29_%28Judith_River_Group%2C_Upper_Cretaceous%3B_Montana_or_Canada%29_%2825210755717%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "James St. John · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Elatides_sp._(fossil_conifer)_(Judith_River_Group,_Upper_Cretaceous;_Montana_or_Canada)_(25210755717).jpg"
+      }
+    },
+    {
+      "id": "2026-12-27-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "mongoolse-rijk",
+        "communicatie",
+        "oude-technologie"
+      ],
+      "titel": "Hoe de Mongolen berichten 300 kilometer per dag lieten reizen",
+      "tekst": "Om een enorm rijk bijeen te houden bouwden de Mongolen de yam: een keten van relaisstations, meestal 32 tot 64 kilometer uit elkaar. Bij elk station stonden reservepaarden, voedsel en onderdak klaar.\n\nBoodschappers wisselden van paard en legden zo 200 tot 300 kilometer per dag af. Volgens de Geheime Geschiedenis van de Mongolen richtte Ögedei Khan het systeem op, al bestond er onder Genghis Khan al een eenvoudiger post. Het overleefde de Gouden Horde: in Rusland bleef de yam eeuwen bestaan.",
+      "kern": "Snelheid in een groot rijk komt niet van een sneller paard maar van een goed georganiseerde wissel.",
+      "bron": {
+        "titel": "Yam (route)",
+        "url": "https://en.wikipedia.org/wiki/Yam_(route)",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Yam (route)",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-27-09",
+      "pijler": "denken",
+      "tags": [
+        "filosofie",
+        "kennisleer",
+        "overtuigingen"
+      ],
+      "titel": "Kun je kiezen wat je gelooft?",
+      "tekst": "Probeer maar eens te geloven dat de zon morgen niet opkomt, omdat iemand je daarvoor betaalt. Het lukt niet. Filosoof Mark Boespflug legt uit waarom: een overtuiging streeft er van nature naar waar te zijn, dus een wens verandert haar niet.\n\nToch hebben we indirect invloed. We kiezen welke bronnen we raadplegen en hoe lang we twijfelen, vooral als het bewijs dubbelzinnig is. Die keuzes worden zelf weer gevormd door wat we al geloofden. Volgens hem hebben beide kampen in het oude debat, van Descartes tot nu, deels gelijk.",
+      "kern": "Je kiest je overtuigingen niet direct, maar wel de bronnen die ze vormen.",
+      "bron": {
+        "titel": "Can you choose to believe something, just like that?",
+        "url": "https://theconversation.com/can-you-choose-to-believe-something-just-like-that-233054",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "René Descartes",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "After Frans Hals · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
+      }
+    },
+    {
+      "id": "2026-12-27-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "bijen",
+        "samenwerking",
+        "veerkracht"
+      ],
+      "titel": "Bijen houden elkaar koel, ook als sommige zwak zijn",
+      "tekst": "Een bijenvolk houdt de kolonie rond 35 graden door met de vleugels te waaieren. Onderzoekers van Marquette University gaven bijen antibiotica, waarna ze minder waaierden, en zetten ze in groepjes van tien met onbehandelde bijen. De gemengde groepen waaierden ongeveer even sterk als volledig onbehandelde groepen.\n\nDe behandelde bijen waaierden zelfs meer als er onbehandelde bijen bij waren. Volgens Chelsea Cook geeft een sociale groep veerkracht als ze onder druk staat: de gezonde bijen trekken de zwakkere mee.",
+      "kern": "Een groep kan een zwakke schakel opvangen doordat gezonde leden het gedrag van de rest meetrekken.",
+      "bron": {
+        "titel": "Honeybees maintain cooling behavior even when some workers are impaired",
+        "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "bees fanning hive entrance",
+      "beeld": {
+        "url": "https://scx2.b-cdn.net/gfx/news/hires/2026/honeybees-maintain-coo.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: phys.org",
+        "pagina": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html"
+      }
+    },
+    {
+      "id": "2026-12-27-11",
+      "pijler": "denken",
+      "tags": [
+        "ethiek",
+        "klimaat",
+        "besluitvorming"
+      ],
+      "titel": "De zelfkwelder en het klimaat",
+      "tekst": "Elke week krijg je 10.000 pond om een apparaat één stap hoger te zetten. Elke stap is onmerkbaar, dus accepteer je. Uiteindelijk zit je vol pijn en spijt. Dit is de self-torturer-puzzel van Warren Quinn (1990).\n\nFilosoof Luke Elson ziet dezelfde structuur bij klimaatkeuzes: één vlucht of één rit doet niets, samen schaden ze. Filosofen raden aan het hele verloop te overzien en een stopmoment te kiezen. Dat punt is arbitrair, zoals 2 graden opwarming, maar wel noodzakelijk.",
+      "kern": "Kleine stappen die elk afzonderlijk redelijk lijken, kunnen samen onredelijk zijn; kies je grens vooraf.",
+      "bron": {
+        "titel": "Why long-term climate choices are hard to make – a philosopher explains",
+        "url": "https://theconversation.com/why-long-term-climate-choices-are-hard-to-make-a-philosopher-explains-277040",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "thermometer heat",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/722281/original/file-20260305-69-33qtsm.jpg?ixlib=rb-4.1.1&rect=182%2C0%2C3295%2C1647&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/why-long-term-climate-choices-are-hard-to-make-a-philosopher-explains-277040"
+      }
+    },
+    {
+      "id": "2026-12-27-12",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "ontwikkeling",
+        "licht"
+      ],
+      "titel": "Is de baarmoeder wel helemaal donker?",
+      "tekst": "Bij fel middaglicht op een blote buik bereikt 0,138 lux de baarmoeder, ongeveer een heldere nacht tussen kwartmaan en volle maan. Dat blijkt uit een simulatie van de Universiteit van Waikato: een 3D-model van de buik met huid, vet, spier en vruchtwater, waarin per golflengte ongeveer een miljard lichtpakketjes werden gevolgd.\n\nRood licht van 650 tot 700 nanometer dringt het diepst door. Met een dun shirt blijft er veel minder over. De auteurs benadrukken dat dit niets zegt over wat een foetus daadwerkelijk ziet.",
+      "kern": "Het donker voor de geboorte is waarschijnlijk niet absoluut, maar lichtvoorspellingen zijn nog geen waarneming.",
+      "bron": {
+        "titel": "Computer simulations challenge the idea that the womb is completely dark",
+        "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "red light through hand",
+      "beeld": {
+        "url": "https://scx2.b-cdn.net/gfx/news/hires/2026/computer-simulations-c.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: phys.org",
+        "pagina": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html"
+      }
+    },
+    {
+      "id": "2026-12-27-13",
+      "pijler": "geschiedenis",
+      "tags": [
+        "wetenschapsfilosofie",
+        "gedachte-experiment",
+        "natuurkunde"
+      ],
+      "titel": "Galileo's gedachte-experiment dat Aristoteles weerlegde",
+      "tekst": "Aristoteles stelde dat zware voorwerpen sneller vallen dan lichte. Galileo hoefde niets te laten vallen. Koppel een kanonskogel aan een musketkogel. Het geheel moet sneller vallen dan de kanonskogel alleen, want het is zwaarder. Maar de lichte kogel remt de zware af, dus het geheel valt ook langzamer.\n\nDe tegenspraak weerlegt de theorie, en de enige uitkomst die overblijft is dat alles even snel valt. Het Stanford-lemma noemt dit een voorbeeld van wat denken alleen over de werkelijkheid kan onthullen.",
+      "kern": "Een goed gedachte-experiment toont een tegenspraak in een theorie zonder één meting.",
+      "bron": {
+        "titel": "Thought Experiments",
+        "url": "https://plato.stanford.edu/entries/thought-experiment/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Galileo Galilei",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-27-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "fossielen",
+        "uitgestorven-dieren"
+      ],
+      "titel": "Eén schedel die twee soorten antilopen samenvoegt",
+      "tekst": "In de zomer van 1996 vond een dorpeling in Dazhai, Noord-China, een fossiele schedel. Hij kreeg 60 yuan, de prijs van een zak bloem. Dertig jaar later is die schedel beschreven in Quaternary International.\n\nDe onderzoekers mat en CT-scanden hem en vergeleken hem met eerdere vondsten. Hij lijkt het meest op Spirocerus kiakhtensis, in 1910 beschreven in Rusland. Verschillen in grootte met S. peii kunnen komen door sekseverschillen, dus mogelijk zijn twee soorten één.",
+      "kern": "Een nieuwe vondst kan oude soortindelingen doen kantelen, omdat verschillen binnen één soort worden aangezien voor verschillen tussen soorten.",
+      "bron": {
+        "titel": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+        "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "antelope skull horns",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Antilocapra_americana_%28pronghorn_antelope_skull%29_%2831414280294%29.jpg/1280px-Antilocapra_americana_%28pronghorn_antelope_skull%29_%2831414280294%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "James St. John · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Antilocapra_americana_(pronghorn_antelope_skull)_(31414280294).jpg"
+      }
+    },
+    {
+      "id": "2026-12-27-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "fossielen",
+        "uitgestorven-dieren"
+      ],
+      "titel": "Een schorpioen zo groot als een salontafel, vóór de bomen",
+      "tekst": "Praearcturus gigas werd ongeveer een meter lang, met scharen van meer dan 16 centimeter. Hij leefde zo'n 415 miljoen jaar geleden, tientallen miljoenen jaren voor de eerste bossen. Het fossiel werd al in 1871 beschreven en lag meer dan 150 jaar in een museumcollectie.\n\nWaarom hij zo groot werd, is niet bewezen. Onderzoekers noemen weinig concurrentie van andere grote roofdieren en ecologische kansen als mogelijke factoren. Mogelijk leefde hij deels in het water: structuren op het achterlijf lijken op die van moderne kreeftachtigen, schrijven ze in Palaeontology.",
+      "kern": "Reuzen duiken op waar weinig concurrenten zijn, ook al blijft de precieze reden onzeker.",
+      "bron": {
+        "titel": "A scorpion the size of a coffee table roamed Earth before trees existed",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Scorpion",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Scorpion_Photograph_By_Shantanu_Kuveskar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Shantanu Kuveskar · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Scorpion_Photograph_By_Shantanu_Kuveskar.jpg"
+      }
+    }
+  ]
+}
