@@ -1,0 +1,389 @@
+{
+  "datum": "2026-12-28",
+  "kaarten": [
+    {
+      "id": "2026-12-28-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "astronomie",
+        "fotografie",
+        "seizoenen"
+      ],
+      "titel": "Een blikje dat een jaar lang naar de zon keek",
+      "tekst": "Eén foto, 354 dagen belicht. De camera is een metalen blik zonder lens of stroom, vastgezet in Sint-Petersburg, met alleen fotopapier dat door zonlicht verandert. Van 2 februari 2025 tot 22 januari 2026 tekende de zon er haar boog op, en die boog schuift mee met de seizoenen. De oorzaak is de kanteling van de aardas, 23,4 graden: in de zomer is er tot 19 uur zonlicht, in de winter zes.",
+      "kern": "Een stilstaand blik kan het ritme van de aardas een heel jaar lang vastleggen.",
+      "bron": {
+        "titel": "Watch the Drift of the Sun’s Arc Over a Full Year",
+        "url": "https://nautil.us/watch-the-drift-of-the-suns-arc-over-a-full-year-1287917",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "solargraph sun arcs",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/sun_arc_header.jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/watch-the-drift-of-the-suns-arc-over-a-full-year-1287917"
+      }
+    },
+    {
+      "id": "2026-12-28-02",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "cognitieve-bias",
+        "communicatie"
+      ],
+      "titel": "Waarom tikkers hun eigen liedje overschatten",
+      "tekst": "In 1990 liet Stanford-promovendus Elizabeth Newton ‘tikkers’ bekende liedjes op een tafel tikken, terwijl ‘luisteraars’ de melodie moesten raden. De tikkers overschatten steeds hoeveel liedjes herkend zouden worden: in hun eigen hoofd klonk de melodie immers gewoon mee.\n\nDat is de vloek van kennis, een term van Camerer, Loewenstein en Weber uit 1989. Wie iets weet, kan zich moeilijk voorstellen hoe het is om het niet te weten. Een studie uit 2023 vond dat waarschuwen of geldprikkels het niet verminderden.",
+      "kern": "Wie iets weet, kan zich slecht voorstellen dat een ander het niet weet, en een waarschuwing alleen helpt niet.",
+      "bron": {
+        "titel": "Curse of knowledge",
+        "url": "https://en.wikipedia.org/wiki/Curse_of_knowledge",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false
+    },
+    {
+      "id": "2026-12-28-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "taal",
+        "klimaat",
+        "archeologie"
+      ],
+      "titel": "Verdwenen bevers en de verspreiding van de Oeraalse talen",
+      "tekst": "Rond 4.200 jaar geleden werd het in het Altaigebergte kouder en droger. Er kwam minder water in de Irtysj, bevers verlieten de zijbeken en hun dammen werden niet meer hersteld, waardoor de vijvers droogvielen. Dieren die daarvan afhingen namen af, en mensen trokken langs de rivieren westwaarts.\n\nDe onderzoekers denken dat dit, samen met veeteelt en handel, de vroege verspreiding van het proto-Oeraals hielp. Ze erkennen dat zoiets nooit zeker te bewijzen is.",
+      "kern": "Een klimaatschok kan via bevers, vee en handel een hele taalfamilie in beweging zetten.",
+      "bron": {
+        "titel": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+        "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Eurasian beaver",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Beaver_pho34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Per Harald Olsen · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Beaver_pho34.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "materialen",
+        "microscopie"
+      ],
+      "titel": "Het binnenste van een sneeuwkristal",
+      "tekst": "Een sneeuwkristal lijkt een plat, sierlijk plaatje, maar het patroon zit niet alleen aan de buitenkant. Onderzoekers bouwden de Tri-Microscope, die kristallen tot ongeveer min 100 graden koelt zodat ze heel blijven in het vacuüm van een elektronenmicroscoop.\n\nToen het ijs langzaam verdampte, kwamen verborgen details bloot: kleine holtes met dezelfde zesvoudige symmetrie, en een kristal dat één zeshoekige plaat leek maar uit twee overlappende platen bestond. Hoe die structuren groeien, is nog onduidelijk.",
+      "kern": "Het patroon van een sneeuwkristal is driedimensionaal en zit ook binnenin.",
+      "bron": {
+        "titel": "Hoe ontstaat de bijzondere vorm van een sneeuwkristal? Deze nieuwe microscoop biedt meer inzicht",
+        "url": "https://scientias.nl/hoe-ontstaat-de-bijzondere-vorm-van-een-sneeuwkristal-deze-nieuwe-microscoop-biedt-inzicht/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Snowflake",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/1280px-Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Janek Lass · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-05",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "geheugen",
+        "welzijn"
+      ],
+      "titel": "Terugblikken maakt een leven rijker",
+      "tekst": "Nostalgie laat mensen een rijker leven voelen. Canadese onderzoekers van de University of British Columbia vroegen 1647 studenten in twee experimenten een gebeurtenis te beschrijven en vulden daarna vragenlijsten in. Nostalgische herinneringen gingen vaker over bijzondere gebeurtenissen dan gewone herinneringen.\n\nDe onderzoekers denken dat juist die bijzondere momenten het gevoel van ‘psychologische rijkdom’ geven. Of het effect lang aanhoudt, is nog niet duidelijk.",
+      "kern": "Terugdenken aan bijzondere momenten laat zien hoe rijk een leven al was.",
+      "bron": {
+        "titel": "Waarom het goed is om aan het einde van het jaar terug te blikken",
+        "url": "https://scientias.nl/waarom-het-goed-is-om-aan-het-einde-van-het-jaar-terug-te-blikken/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-28-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "romeinse-rijk",
+        "voeding"
+      ],
+      "titel": "Wat een Pompejaanse beerput over het avondeten vertelt",
+      "tekst": "In het Casa della Regina Carolina in Pompeji vonden onderzoekers een latrine en twee beerputten waarvan het slib dankzij de uitbarsting van 79 n.Chr. vol organisch materiaal zit. Ze verzamelden ongeveer 60 gallon sediment. Daarin zaten onder meer vijgenpitjes, visgraten, gemineraliseerd voedselafval, een munt, een bronzen zegel en zeven glazen parfumflesjes.\n\nOnderzoeksleider Annalisa Marzano (Universiteit van Bologna) wil zo achterhalen wat de bewoners aten. De putten waren mogelijk bijna klaar om geleegd te worden.",
+      "kern": "Afval is vaak het eerlijkste dagboek van een huishouden.",
+      "bron": {
+        "titel": "Residential Cesspit Excavated in Pompeii",
+        "url": "https://archaeology.org/news/2026/12/18/residential-cesspit-excavated-in-pompeii/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Pompeii",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg/1280px-Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Carsten Steger · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Pompeii_and_Mount_Vesuvius_(view_from_the_southeast).jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "dierengedrag",
+        "evolutie"
+      ],
+      "titel": "Kea’s en dolfijnen: wanneer is een speelgeluid blijdschap?",
+      "tekst": "Kea’s laten een warble-roep horen als ze spelen, maar ook als de zon schijnt: ongeacht het seizoen warbelden ze vier keer zo vaak bij zonnig weer. Bij tuimelaars komt een aangepaste variant van hun speelgeluid ook voor in andere positieve situaties. Chimpansees lachen daarentegen alleen tijdens spel.\n\nHet speelgeluid dekt dus niet bij elke soort alleen spel. Bij sommige soorten lijkt het een bredere vorm van plezier uit te drukken.",
+      "kern": "Of een speelgeluid ook algemeen plezier uitdrukt, verschilt per diersoort.",
+      "bron": {
+        "titel": "Kea parrots and dolphins may use play calls to express joy beyond play",
+        "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+        "soort": "paper",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Kea",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nestor_notabilis_-Fiordland%2C_New_Zealand-8b.jpg/1280px-Nestor_notabilis_-Fiordland%2C_New_Zealand-8b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Mark Whatmough · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Nestor_notabilis_-Fiordland,_New_Zealand-8b.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-08",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "psychoanalyse",
+        "welzijn"
+      ],
+      "titel": "Alleen zijn lukt pas als je gedragen wordt",
+      "tekst": "Na de geboorte van haar zoon kon psychotherapeut Elizabeth Burns Dyer niet meer rusten in het alleen-zijn: ze bleef hem controleren terwijl hij sliep. Haar vader was overleden, haar moeder ging achteruit en de steun om haar heen brokkelde af.\n\nHaar verklaring leent ze van Donald Winnicott: ‘The basis of the capacity to be alone is the experience of being alone in the presence of someone.’ Solitude voelt pas als rust wanneer je ergens op kunt leunen. Toen zorg weer verdeeld werd, kwam die rust terug.",
+      "kern": "Rust in je eentje is geleend van de mensen die je omringen.",
+      "bron": {
+        "titel": "The capacity to be alone depends on the sense of being held",
+        "url": "https://psyche.co/ideas/the-capacity-to-be-alone-depends-on-the-sense-of-being-held",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/d003cc9c-6d2e-4f0a-b22f-ec51228134f5/sz-final-gettyimages-1161440677.jpg?top=175&left=0&cropWidth=3360&cropHeight=1890&width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: psyche.co",
+        "pagina": "https://psyche.co/ideas/the-capacity-to-be-alone-depends-on-the-sense-of-being-held"
+      }
+    },
+    {
+      "id": "2026-12-28-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "religie",
+        "chemie"
+      ],
+      "titel": "Zevenduizend jaar oude rook in de Arabische woestijn",
+      "tekst": "In Jebel Dhaya in het noorden van Saoedi-Arabië staat een mustatil: een groot stenen monument van twee platforms met lange muren. In een nis lagen verbrande planten, met meerdere asafzettingen en roet op de steen. De resten blijken van pistache- en coniferenhars, ongeveer 7.000 jaar oud. Het oudste eerder bekende wierookbewijs komt uit Maadi in Egypte, rond 3900 v.Chr.\n\nVolgens de onderzoekers werd lokale geurige vegetatie dus al lang vóór de Arabische wierookhandel gebrand.",
+      "kern": "Wierook begon waarschijnlijk met lokale planten bij rondtrekkende herders, ruim voor de handel.",
+      "bron": {
+        "titel": "Oldest Incense Detected in Neolithic Arabian Monument",
+        "url": "https://archaeology.org/news/2026/12/16/oldest-incense-detected-at-neolithic-arabian-monument/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "mustatil Saudi Arabia",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Journal.pone.Mustatil.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Kennedy et al. · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Journal.pone.Mustatil.png"
+      }
+    },
+    {
+      "id": "2026-12-28-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "materialen",
+        "voeding"
+      ],
+      "titel": "Van plasticafval naar vitamines en eiwit",
+      "tekst": "Onderzoekers van MIT lieten genetisch aangepaste bacteriën plasticafval omzetten in vitamines en eiwitten. Eerst breken zuren het plastic af tot kleinere verbindingen. Die dienen daarna als voedsel voor de bodembacterie Acinetobacter baylyi, die genen kreeg voor onder meer vitamine B2, bètacaroteen en de koeieneiwitten caseïne en myoglobine.\n\nVan de biomassa maakten ze eiwitrepen, maar als demonstratie: de bacterie is niet goedgekeurd voor voeding en het afbreken van plastic is kostbaar.",
+      "kern": "Plastic kan via bacteriën grondstof worden, maar voor voeding is het nog ver weg.",
+      "bron": {
+        "titel": "Van plastic afval naar een eiwitreep: wetenschappers krijgen het voor elkaar",
+        "url": "https://scientias.nl/van-plastic-afval-naar-een-eiwitreep-wetenschappers-krijgen-het-voor-elkaar/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Plastic pollution",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Lepidochelys_olivacea_Landaa.JPG/1280px-Lepidochelys_olivacea_Landaa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Sébastien Stradal for MDC Seamarc Maldives · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Lepidochelys_olivacea_Landaa.JPG"
+      }
+    },
+    {
+      "id": "2026-12-28-11",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "cognitieve-bias",
+        "leren",
+        "besluitvorming"
+      ],
+      "titel": "Als de vertrouwde oplossing het zicht belemmert",
+      "tekst": "In 1942 liet Abraham Luchins mensen kruiken vullen om een bepaalde hoeveelheid water af te meten. Eerst kregen ze vijf oefenopgaven die allemaal met dezelfde formule (B − A − 2C) op te lossen waren. Daarna kwam een opgave met kruiken van 15, 39 en 3 eenheden en doel 18, waar A + C genoeg was.\n\nDe meeste proefpersonen gebruikten toch de lange formule, bijna alle controlepersonen de korte. Dat heet het Einstellung-effect. Een waarschuwing ‘Don’t be blind’ liet meer dan de helft van de groep alsnog de simpelste oplossing vinden.",
+      "kern": "Een methode die vaak werkte, kan een betere oplossing onzichtbaar maken.",
+      "bron": {
+        "titel": "Einstellung effect",
+        "url": "https://en.wikipedia.org/wiki/Einstellung_effect",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false
+    },
+    {
+      "id": "2026-12-28-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "wiskunde",
+        "statistiek",
+        "wetenschapsgeschiedenis",
+        "oorlog"
+      ],
+      "titel": "Abraham Wald: de statisticus die moest vluchten",
+      "tekst": "Abraham Wald werd in 1902 geboren in Kolozsvár. Zijn familie liet hem niet op de sabbat naar school gaan, dus kreeg hij thuisonderwijs. Hij studeerde in Wenen bij Karl Menger en promoveerde in 1931. In 1938 vertrok hij naar de Verenigde Staten; bijna alle familieleden die achterbleven kwamen om in Auschwitz.\n\nBij Columbia ontwikkelde hij tijdens de oorlog een methode om de kwetsbaarheid van vliegtuigen te schatten, en hij grondlegde de sequentiële analyse. In 1950 kwam hij om bij een vliegtuigongeluk in India.",
+      "kern": "Wald vluchtte in 1938 uit Oostenrijk en bouwde in de Verenigde Staten verder aan statistische besluitvorming.",
+      "bron": {
+        "titel": "Abraham Wald (1902 - 1950) - Biography - MacTutor History of Mathematics",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wald/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Abraham Wald",
+      "beeld": {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wald/wald.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: mathshistory.st-andrews.ac.uk",
+        "pagina": "https://mathshistory.st-andrews.ac.uk/Biographies/Wald/"
+      }
+    },
+    {
+      "id": "2026-12-28-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "biologie",
+        "onderzoek"
+      ],
+      "titel": "Een AI-hypothese over de reuk van haaien",
+      "tekst": "Op 17 december publiceerde Anthropic 270 ‘Claude Conjectures’: hypothesen van AI-agenten die openbare genendatabases doorzochten. Eén ervan: een over het hoofd geziene genfamilie rond GPR139 zou de reukreceptoren kunnen coderen die haaien en roggen lijken te missen.\n\nHet lab van Amy Herbert (University of Chicago) test of die receptoren in het reukepitheel actief zijn. Het is vroeg: de samenwerking liep nog geen maand, en Herbert noemt het ‘very AI-light for us’.",
+      "kern": "Een AI kan een hypothese aandragen, maar pas een lab laat zien of ze klopt.",
+      "bron": {
+        "titel": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+        "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Shark",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Corl0207_%2828225976491%29.jpg/1280px-Corl0207_%2828225976491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NOAA Photo Library · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Corl0207_(28225976491).jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-14",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "opvoeding",
+        "communicatie"
+      ],
+      "titel": "Waarom strenge opvoeding steeds terugkomt",
+      "tekst": "Streng opvoeden blijft terugkeren, schrijft psycholoog Hope Bastine, omdat het angstige ouders een simpel antwoord geeft op een ingewikkeld probleem. Diana Baumrind beschreef in de jaren zestig de autoritaire ouder als veeleisend maar ongevoelig voor de psychologische behoeften van het kind.\n\nHet zit ook in kleine dingen: tranen wegverklaren als vermoeidheid, liefde afhankelijk maken van gedrag. Een meta-analyse uit 2016 koppelde psychologische controle aan meer internaliserende klachten. Baumrinds alternatief: hoge verwachtingen, gecombineerd met veel responsiviteit.",
+      "kern": "Controle stelt ouders gerust, maar hoge verwachtingen met warmte werken beter dan controle.",
+      "bron": {
+        "titel": "What draws well-meaning parents to authoritarian parenting?",
+        "url": "https://psyche.co/ideas/what-draws-well-meaning-parents-to-authoritarian-parenting",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/6e7f0bd2-ca05-4ba8-a696-11bf447b5a99/sz-sven-brandsma-vmsky0pwnkg-unsplash.jpg?top=4&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: psyche.co",
+        "pagina": "https://psyche.co/ideas/what-draws-well-meaning-parents-to-authoritarian-parenting"
+      }
+    },
+    {
+      "id": "2026-12-28-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "oorlog",
+        "genetica"
+      ],
+      "titel": "Een zevenduizend jaar oude schedel met een afgesneden hoofdhuid",
+      "tekst": "Een schedel van ongeveer 7.000 jaar oud werd in 1934 bij baggerwerk opgehaald uit het onderwaterterrein Drigge in de Oostzee. Nieuw onderzoek vond onverheelde breuken die passen bij stomp geweld, en meerdere parallelle snijsporen van het voorhoofd naar achteren, waarschijnlijk gemaakt met stenen werktuigen.\n\nVolgens Francesc Marginedas (IPHES-CERCA) wijst alles op een gerichte ingreep om de hoofdhuid te verwijderen. De onderzoekers zien de schedel als mogelijk trofee van geweld tussen jager-verzamelaarsgroepen.",
+      "kern": "Geweld tussen jager-verzamelaars liet zichtbare sporen na, tot in het bewaren van een schedel.",
+      "bron": {
+        "titel": "Mesolithic Skull May Have Been Used as a Trophy",
+        "url": "https://archaeology.org/news/2026/12/21/mesolithic-skull-may-have-been-used-as-a-trophy/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeld": {
+        "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261221-Mesolithic-Skull-Cut-Mark-Featured.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: archaeology.org",
+        "pagina": "https://archaeology.org/news/2026/12/21/mesolithic-skull-may-have-been-used-as-a-trophy/"
+      }
+    }
+  ]
+}
