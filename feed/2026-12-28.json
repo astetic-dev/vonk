@@ -46,7 +46,8 @@
         "gelezen": true
       },
       "leesmin": 2,
-      "verkenning": false
+      "verkenning": false,
+      "geenBeeld": true
     },
     {
       "id": "2026-12-28-03",
@@ -276,7 +277,8 @@
         "gelezen": true
       },
       "leesmin": 2,
-      "verkenning": false
+      "verkenning": false,
+      "geenBeeld": true
     },
     {
       "id": "2026-12-28-12",
