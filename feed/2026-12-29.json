@@ -1,0 +1,380 @@
+{
+  "datum": "2026-12-29",
+  "kaarten": [
+    {
+      "id": "2026-12-29-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "evolutie",
+        "archaea",
+        "eiwitten"
+      ],
+      "titel": "Onze eencellige voorouder was al verrassend complex",
+      "tekst": "Vergelijk je het DNA van een mens met dat van een archaeon, dan is het spoor uitgewist: beide lijnen veranderen al ruim twee miljard jaar. Eiwitstructuren veranderen langzamer. Onderzoekers lieten AlphaFold de vorm voorspellen van ruim 35 duizend eiwitten van Asgard-archaea.\n\nUitkomst: zo'n 1300 eiwitten waarvan men dacht dat alleen cellen met een kern ze hadden, zitten ook bij deze archaea. Ze stammen dus waarschijnlijk uit de gedeelde voorouder van 2,5 miljard jaar geleden.",
+      "kern": "Wie structuren vergelijkt in plaats van DNA, kijkt verder terug in de evolutie.",
+      "bron": {
+        "titel": "Microbiële voorouder van complex leven blijkt geavanceerder dan gedacht",
+        "url": "https://www.wur.nl/nl/nieuws/microbiele-voorouder-van-complex-leven-blijkt-geavanceerder-dan-gedacht",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Asgard (archaea)",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Promethearchaeum_syntrophicum.jpg/1280px-Promethearchaeum_syntrophicum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Hiroyuki Imachi, Masaru K. Nobu,Nozomi Nakahara,Yuki Morono… · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Promethearchaeum_syntrophicum.jpg"
+      }
+    },
+    {
+      "id": "2026-12-29-02",
+      "pijler": "denken",
+      "tags": [
+        "gewoontes",
+        "psychologie",
+        "gedrag"
+      ],
+      "titel": "Gewoontes vormen zich niet in 21 dagen",
+      "tekst": "De regel dat een gewoonte na 21 dagen vastzit, gaat volgens Psyche terug op een boek over plastische chirurgie uit 1960. Een gewoonte is een aangeleerde reactie die automatisch door een signaal wordt opgeroepen. Het doelgerichte systeem in de prefrontale cortex kost energie en is traag, het gewoontesysteem in de basale ganglia werkt zuinig.\n\nHet advies: koppel een vast signaal aan een vast gedrag (\"Als X gebeurt, doe ik meteen Y\") en herhaal dat in dezelfde omstandigheden. Drie herhalingen in identieke omstandigheden leggen een sterkere hersenverbinding dan vijf in wisselende situaties.",
+      "kern": "Gewoontes groeien door herhaling bij een vast signaal, niet door wilskracht of een telling van dagen.",
+      "bron": {
+        "titel": "How to become the person you want to be",
+        "url": "https://psyche.co/guides/how-to-become-the-person-you-want-to-be",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-29-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "oude-technologie",
+        "armenie"
+      ],
+      "titel": "Een bakkerij voor een hele stad in Urartu",
+      "tekst": "In de Urartese stad Argishtikhinili, gesticht in de achtste eeuw v.Chr. door koning Argishti I, vonden archeologen drie cilindrische broodovens in een kamer van ongeveer 21 bij 18 voet. Een vierde oven ligt mogelijk in het nog niet opgegraven deel.\n\nBij de ovens lagen verkoolde tarwe- en gerstkorrels, maalstenen en grote opslagvaten. Hasmik Simonyan wijst erop dat de ovens lijken op de tondir, waarin lavash nog steeds wordt gebakken. Gierst en linzen suggereren ook pap en andere graangerechten. Zo'n schaal past bij brood voor veel inwoners of een garnizoen.",
+      "kern": "Een oven op grote schaal laat zien dat een stad al wist hoe je voedsel organiseert.",
+      "bron": {
+        "titel": "Large Bakery Excavated in Armenia",
+        "url": "https://archaeology.org/news/2026/12/28/large-bakery-excavated-in-armenia/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "tandoor clay oven",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Naan_Flatbread_inside_Tandoor_03.jpg/1280px-Naan_Flatbread_inside_Tandoor_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Ravi Dwivedi · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Naan_Flatbread_inside_Tandoor_03.jpg"
+      }
+    },
+    {
+      "id": "2026-12-29-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "sterrenkunde",
+        "sterrenhopen",
+        "simulatie"
+      ],
+      "titel": "De Dubbele Sterrenhoop in Perseus is geen echt tweetal",
+      "tekst": "NGC 869 en NGC 884 staan als twee heldere vlekken naast elkaar in Perseus, op ongeveer 2,29 kiloparsec. Beide zijn 12 miljoen jaar oud. Het lag voor de hand dat ze elkaar vasthouden.\n\nEen nieuw onderzoek rekende dat na met Gaia-metingen, spectra en N-body-simulaties, waarbij elke ster als deeltje met een massa telt. De hopen wegen 6.409 en 4.547 zonsmassa's, en toch drijven ze uit elkaar. Volgens het artikel is de afstand binnen 100 miljoen jaar groter dan 1 kiloparsec. Ze zijn samen ontstaan, maar niet aan elkaar gebonden.",
+      "kern": "Naast elkaar staan en samen zijn ontstaan is nog niet hetzelfde als aan elkaar gebonden zijn.",
+      "bron": {
+        "titel": "The Double Cluster in Perseus isn't a true binary after all",
+        "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Double Cluster",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Double_Cluster.jpg/1280px-Double_Cluster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Genuson · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Double_Cluster.jpg"
+      }
+    },
+    {
+      "id": "2026-12-29-05",
+      "pijler": "denken",
+      "tags": [
+        "bias",
+        "denken",
+        "risico"
+      ],
+      "titel": "Wat is een verstandig risico? Niet de kans, maar de breekbaarheid telt",
+      "tekst": "Alex Honnold klom in 2017 zonder touw de 1.000 meter hoge El Capitan. Als risico alleen een kans op een slechte afloop is, dan is die klim ofwel waanzinnig gevaarlijk ofwel niet riskant. Beide klinkt onjuist.\n\nDuncan Pritchard scheidt daarom het niveau van een risico van de diepte ervan. Het niveau hangt af van de breekbaarheid: hoe makkelijk kan het misgaan, en hoe erg is een kleine fout? Training verlaagt vooral de kans, niet die breekbaarheid. Zo kun je toch een groot risico verantwoord noemen, bij trouwen, emigreren of van baan wisselen.",
+      "kern": "Voorbereiding verkleint de kans op falen, maar niet hoe kwetsbaar een onderneming blijft.",
+      "bron": {
+        "titel": "To flourish, you need the right theory of risk",
+        "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "El Capitan (Yosemite)",
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: aeon.co",
+        "pagina": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"
+      }
+    },
+    {
+      "id": "2026-12-29-06",
+      "pijler": "wetenschap",
+      "tags": [
+        "paleontologie",
+        "evolutie",
+        "biomechanica"
+      ],
+      "titel": "Het amfibie met de boemerangkop was geen jager maar prooi",
+      "tekst": "Diplocaulus, een Perm-amfibie uit Texas en Oklahoma, droeg een boemerangvormige kop met horens van samen maximaal 14 inch breed. Onderzoekers bouwden 3D-modellen en testten hoe water erlangs stroomt. De kop bleek ongeschikt voor stabiel, snel en langdurig zwemmen, wel handig voor korte ontsnappingssprongen.\n\nEen fossiele afdruk van weke delen uit Wyoming toont membranen tussen horens en lichaam, die de kop vleugelvormig maakten en bij de bodem stabiliteit gaven. Hoofdauteur Josep Fortuny: \"far from being a major predator, Diplocaulus was under considerable pressure as prey\".",
+      "kern": "Een opvallende vorm hoeft niet bij een jager te horen; vaak dient hij om te ontsnappen.",
+      "bron": {
+        "titel": "Diplocaulus, the Boomerang-Headed Amphibian, Wasn't An Ancient Predator After All",
+        "url": "https://nautil.us/diplocaulus-the-boomerang-headed-amphibian-wasnt-an-ancient-predator-after-all-1287934",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Diplocaulus",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Diplocaulus_-_skeleton_and_model.jpg/1280px-Diplocaulus_-_skeleton_and_model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Camelops · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Diplocaulus_-_skeleton_and_model.jpg"
+      }
+    },
+    {
+      "id": "2026-12-29-07",
+      "pijler": "geschiedenis",
+      "tags": [
+        "filosofie",
+        "paradox",
+        "oude-grieken"
+      ],
+      "titel": "Eén korrel meer maakt nooit een hoop, en toch bestaan er hopen",
+      "tekst": "Eén graankorrel is geen hoop. Voeg er één bij, dan is het nog steeds geen hoop. Zo kun je doorgaan tot een miljoen korrels, en nog steeds zegt de redenering: geen hoop. Elke stap lijkt onberispelijk, het eindresultaat is onzin.\n\nDe Megarische filosoof Eubulides (4e eeuw v.Chr.) krijgt de eer voor deze sorites-paradox. Ze draait om vage woorden als kaal, oud en hoop, die geen scherpe grens hebben. Filosofen kiezen sindsdien: de grens bestaat maar is onkenbaar (Williamson, 1994), of vage zinnen zijn deels waar en deels onwaar.",
+      "kern": "Vage woorden zijn nuttig, maar ze laten zich niet in scherpe grenzen vangen.",
+      "bron": {
+        "titel": "Sorites Paradox",
+        "url": "https://plato.stanford.edu/entries/sorites-paradox/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-29-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "cel",
+        "microscopie"
+      ],
+      "titel": "Een laadperron in de cel: het hemifusoom",
+      "tekst": "Zoogdiercellen blijken een organel te bevatten dat tot voor kort niemand zag: het hemifusoom. Het zit aan de rand van de cel en werkt volgens onderzoeker Seham Ebrahim als \"een soort laadperron, waar de vesikels verbinding maken en vracht overdragen\".\n\nWaarom pas nu? Hemifusomen zijn klein en razendsnel in beweging. Cryo-elektronentomografie bevriest cellen in hun natuurlijke toestand, en liet ze zien.",
+      "kern": "Nieuwe meettechniek laat zien wat er al die tijd in de cel zat.",
+      "bron": {
+        "titel": "Wetenschappers ontdekken iets heel nieuws..in onze eigen cellen!",
+        "url": "https://scientias.nl/wetenschappers-ontdekken-iets-heel-nieuws-in-onze-eigen-cellen/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "cell membrane vesicle electron microscope",
+      "beeld": {
+        "url": "https://scientias.nl/wp-content/uploads/2025/07/hemifusoom.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: scientias.nl",
+        "pagina": "https://scientias.nl/wetenschappers-ontdekken-iets-heel-nieuws-in-onze-eigen-cellen/"
+      }
+    },
+    {
+      "id": "2026-12-29-09",
+      "pijler": "denken",
+      "tags": [
+        "goede-voornemens",
+        "psychologie",
+        "gewoontes"
+      ],
+      "titel": "Goede voornemens: de meeste houden langer stand dan gedacht",
+      "tekst": "Eind januari houdt 81 procent zich geheel of gedeeltelijk aan het voornemen. In april ongeveer twee derde, en aan het eind van het jaar nog zo'n 60 procent, volgens zelfrapportage in PLOS One.\n\nWie iets wil gaan doen (meer bewegen) slaagt vaker dan wie iets wil laten (minder snoepen). Per Carlbring raadt aan het positief te formuleren: \"Ik eet meerdere keren per dag fruit\". Zijn test met 629 Zweedse volwassenen liet wel zien dat SMART-doelen, steun en kleine stappen niet beter werkten dan helemaal geen advies.",
+      "kern": "Formuleer een voornemen als iets wat je gaat doen, niet als iets wat je laat.",
+      "bron": {
+        "titel": "More People Keep Their New Year's Resolutions Than You Might Think",
+        "url": "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "new year fireworks",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bratislava_New_Year_Fireworks.jpg/1280px-Bratislava_New_Year_Fireworks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Ondrejk · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bratislava_New_Year_Fireworks.jpg"
+      }
+    },
+    {
+      "id": "2026-12-29-10",
+      "pijler": "geschiedenis",
+      "tags": [
+        "mijnbouw",
+        "wetenschapsgeschiedenis",
+        "biologie"
+      ],
+      "titel": "Waarom kanaries de mijn in gingen",
+      "tekst": "Koolmonoxide is kleurloos en geurloos en bindt aan hemoglobine, zodat zuurstof geen plek meer heeft. John Scott Haldane onderzocht gassen en bedacht dat kanaries als eerste de gevolgen zouden voelen. Hun ademhaling stuurt lucht eenrichtingsverkeer door het lichaam: ook tijdens het uitademen krijgen ze verse lucht, daardoor reageren ze gevoeliger dan muizen.\n\nIn 1911 verplichtte het Verenigd Koninkrijk elke mijnploeg om minstens twee kanaries mee naar beneden te nemen. Later namen batterijgedreven gassensoren hun taak over.",
+      "kern": "Een dier met gevoelige ademhaling kan dienen als meetinstrument, tot een sensor het overneemt.",
+      "bron": {
+        "titel": "Why Did We Put Canaries in Coal Mines?",
+        "url": "https://nautil.us/why-did-we-put-canaries-in-coal-mines-1287959",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Domestic canary",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/GelbA.JPG/1280px-GelbA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NEWSchr · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:GelbA.JPG"
+      }
+    },
+    {
+      "id": "2026-12-29-11",
+      "pijler": "denken",
+      "tags": [
+        "bijgeloof",
+        "cognitieve-bias",
+        "psychologie"
+      ],
+      "titel": "Waarom ook wetenschapsfans vasthouden aan bijgeloof",
+      "tekst": "Nat haar zou verkoudheid geven. Dat idee komt uit de Griekse en Chinese geneeskunde, en veel mensen geloven het nog steeds, ook met een opleiding. Micah Goldwater legt uit dat onze kennis uit losse puzzelstukjes bestaat, uit school én uit familieverhalen, en dat de drang om iets te verklaren geen juiste verklaring garandeert.\n\nNaast elkaar bestaan kan allebei: uit onderzoek in landelijk Zuid-Afrika blijkt dat mensen na voorlichting over aids niet stoppen met het geloof in hekserij. Onschuldig bijgeloof is volgens hem geen probleem. Het wordt riskant wanneer het beslissingen stuurt.",
+      "kern": "Bijgeloof wordt pas een probleem wanneer het beslissingen stuurt.",
+      "bron": {
+        "titel": "I'm educated and a fan of science. So why do I follow superstitions?",
+        "url": "https://theconversation.com/im-educated-and-a-fan-of-science-so-why-do-i-follow-superstitions-276398",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-29-12",
+      "pijler": "wetenschap",
+      "tags": [
+        "microbiologie",
+        "eiwitten",
+        "methaan"
+      ],
+      "titel": "Een ijzeropslag in een kooi van twaalf: het mini-bacterioferritine",
+      "tekst": "In een Nijmeegse bioreactor groeien micro-organismen die zonder zuurstof methaan afbreken. Daarin vond een team van de Radboud Universiteit een nieuw ijzer opslaand eiwit, een \"mini-bacterioferritine\".\n\nGewone bacterioferritinen bestaan uit 24 kopieën van hetzelfde eiwit. Dit eiwit bestaat uit slechts 12 kopieën en vormt een kleinere, compacte kooi. De exacte functie is nog onbekend, en het eiwit lijkt in veel meer micro-organismen voor te komen.",
+      "kern": "Een bioreactor kan een eiwit opleveren dat niemand verwachtte.",
+      "bron": {
+        "titel": "Nieuw eiwit gevonden in methaanetende micro-organismen: een onverwachte ontdekking uit een Nijmeegse bioreactor",
+        "url": "https://www.ru.nl/onderzoek/onderzoeksnieuws/nieuw-eiwit-gevonden-in-methaanetende-micro-organismen-een-onverwachte-ontdekking-uit-een-nijmeegse-bioreactor",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-29-13",
+      "pijler": "denken",
+      "tags": [
+        "rationaliteit",
+        "besluitvorming",
+        "gedragseconomie"
+      ],
+      "titel": "Wanneer is gedrag irrationeel? Dat hangt van je kader af",
+      "tekst": "Een saladebar vooraan in de kantine werkt als nudge omdat ze aansluit bij mentale sluiproutes. Gedragseconomen in de lijn van Daniel Kahneman noemen die routes systematische fouten. Gerd Gigerenzer noemt ze \"adaptive responses to uncertainty\", dus slimme strategieën.\n\nAlejandro Hortal-Sánchez stelt dat rationaliteit geen enkel ding is: wie een nudge ontwerpt, kiest ook een kader. Wil je gedrag bijsturen, mensen opvoeden of de omgeving herontwerpen? Hij pleit ervoor dat beleid expliciet maakt welk idee van rationaliteit het hanteert.",
+      "kern": "Of een keuze irrationeel is, hangt af van de definitie van rationaliteit die je kiest.",
+      "bron": {
+        "titel": "Irrational decision or helpful evolutionary adaptation? A philosopher on the rationality wars behind 'nudge' policy",
+        "url": "https://theconversation.com/irrational-decision-or-helpful-evolutionary-adaptation-a-philosopher-on-the-rationality-wars-behind-nudge-policy-274246",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "salad bar cafeteria",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/725651/original/file-20260323-57-ayo3nh.jpg?ixlib=rb-4.1.1&rect=0%2C683%2C5700%2C2850&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/irrational-decision-or-helpful-evolutionary-adaptation-a-philosopher-on-the-rationality-wars-behind-nudge-policy-274246"
+      }
+    },
+    {
+      "id": "2026-12-29-14",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "japan",
+        "handel"
+      ],
+      "titel": "Een Chinese spiegel met draak in een Japans graf",
+      "tekst": "Op de begraafplaats Amakashi no Oka, bij de oude hoofdstad Asuka in de prefectuur Nara, kwam een bronzen spiegel met een draak tevoorschijn. De draak omringt de middenknop aan de achterkant, met wolken eromheen en acht bloemblaadjes langs de rand. Het is volgens het artikel de eerste keer dat zo'n spiegel in Japan is gevonden.\n\nHij werd waarschijnlijk in de achtste eeuw in China gemaakt, het graf stamt uit de late negende of vroege tiende eeuw. De eigenaar was waarschijnlijk een hoge ambtenaar. Onderzoekers denken aan Japanse schepen of reizigers uit het koninkrijk Silla.",
+      "kern": "Een grafgift kan een route tussen landen zichtbaar maken.",
+      "bron": {
+        "titel": "Tang Dynasty Mirror Unearthed in Japan",
+        "url": "https://archaeology.org/news/2026/12/28/tang-dynasty-mirror-unearthed-in-japan/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-29-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "informatica",
+        "wetenschapsgeschiedenis",
+        "ada-lovelace"
+      ],
+      "titel": "Ada Lovelace: de machine bedenkt niets zelf",
+      "tekst": "In 1843 vertaalde Ada Lovelace een artikel over Babbages Analytical Engine en voegde zeven noten toe, A tot en met G. Die zijn ongeveer drie keer zo lang als de vertaling. Note G beschrijft stap voor stap hoe de machine Bernoulli-getallen zou berekenen en geldt vaak als het eerste gepubliceerde computerprogramma, al werd de machine nooit voltooid.\n\nEr staat ook een grens in: \"The Analytical Engine has no pretensions whatever to originate anything.\" Ze kan doen wat wij haar opdragen. Alan Turing noemde dit later Lady Lovelace's Objection.",
+      "kern": "Een machine volgt instructies; het idee van originaliteit blijft de vraag.",
+      "bron": {
+        "titel": "Ada Lovelace",
+        "url": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Ada Lovelace",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Antoine Claudet · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png"
+      }
+    }
+  ]
+}
