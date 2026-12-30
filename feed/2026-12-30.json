@@ -1,0 +1,394 @@
+{
+  "datum": "2026-12-30",
+  "kaarten": [
+    {
+      "id": "2026-12-30-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "geologie",
+        "sterrenkunde",
+        "platentektoniek"
+      ],
+      "titel": "Twee radiotelescopen bewezen dat de aarde nu verschuift",
+      "tekst": "Dat tektonische platen over miljoenen jaren verschuiven, was bekend. Het directe bewijs dat ze nu bewegen, kwam met very long baseline interferometry: radiotelescopen duizenden kilometers uit elkaar richten zich tegelijk op quasars en werken als één reuzentelescoop. Uit kleine verschillen in de afstand die de radiogolven afleggen volgt hoe de telescopen zich verplaatsen. Tussen Onsala in Zweden en Haystack in de Verenigde Staten groeide de afstand 1,7 centimeter per jaar. Het resultaat verscheen in 1986 in het Journal of Geophysical Research.",
+      "kern": "Door verre quasars als vast ijkpunt te gebruiken, is een verschuiving van centimeters per jaar over een oceaan heen meetbaar.",
+      "bron": {
+        "titel": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
+        "url": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Very-long-baseline interferometry",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Southern_Milky_Way_Above_ALMA.jpg/1280px-The_Southern_Milky_Way_Above_ALMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "ESO/B. Tafreshi/TWAN (twanight.org) · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:The_Southern_Milky_Way_Above_ALMA.jpg"
+      }
+    },
+    {
+      "id": "2026-12-30-02",
+      "pijler": "geschiedenis",
+      "tags": [
+        "folklore",
+        "19e-eeuw",
+        "vrouwengeschiedenis"
+      ],
+      "titel": "De vrouwen die sprookjes verzamelden die mannen over het hoofd zagen",
+      "tekst": "In de jaren 1860 tekende Laura Gonzenbach op Sicilië sprookjes op die ze in 1870 uitgaf als Sicilianische Märchen. Jane Wilde deed hetzelfde in Ierland, in 1887, en Augusta Gregory volgde met Visions and Beliefs in the West of Ireland in 1920. Volgens Elena Sottilotta legden deze vrouwen verhalen vast die mannelijke verzamelaars grotendeels negeerden. Ze laten zien hoe ongelijkheid en beperkingen voor vrouwen in de verhalen zaten, maar ook hoe ruimte ontstond om die normen te bevragen.",
+      "kern": "Wie verzamelt, bepaalt welke verhalen overleven, en dus ook welke kanten van een cultuur zichtbaar blijven.",
+      "bron": {
+        "titel": "The women who found lost fairy tales on Europe’s islands – and revealed the dark truths behind them",
+        "url": "https://theconversation.com/the-women-who-found-lost-fairy-tales-on-europes-islands-and-revealed-the-dark-truths-behind-them-295204",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Laura Gonzenbach",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/773270/original/file-20261120-62-lodzq5.jpg?ixlib=rb-4.1.1&rect=0%2C58%2C1928%2C964&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/the-women-who-found-lost-fairy-tales-on-europes-islands-and-revealed-the-dark-truths-behind-them-295204"
+      }
+    },
+    {
+      "id": "2026-12-30-03",
+      "pijler": "denken",
+      "tags": [
+        "gewoontes",
+        "psychologie",
+        "technologie"
+      ],
+      "titel": "Fitnesstrackers leren je scores najagen in plaats van naar jezelf te luisteren",
+      "tekst": "De norm van 10.000 stappen begon volgens Mathias Klang als marketingslogan voor een Japanse stappenteller uit 1965. Een review uit 2024 schat dat slechts ongeveer 11 procent van de consumentenwearables ooit op nauwkeurigheid is getest. Belgische onderzoekers vonden in 2025 dat zes polsbanden wel meer dan 90 procent van de slaap registreerden, maar wakker liggen maar in 29 tot 52 procent van de gevallen herkenden. Het gevaar: mensen vertrouwen de score meer dan hun eigen gevoel.",
+      "kern": "Gebruik een tracker als hulpmiddel, niet als baas: vraag niet alleen of je je getal haalde, maar wie de beslissing neemt.",
+      "bron": {
+        "titel": "Fitness Trackers Substitute Scores for Health Goals—Stressing You Out and Undermining Your Judgment",
+        "url": "https://nautil.us/fitness-trackers-substitute-scores-for-health-goals-stressing-you-out-and-undermining-your-judgment-1287954",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "fitness tracker wrist",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2611033483.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/fitness-trackers-substitute-scores-for-health-goals-stressing-you-out-and-undermining-your-judgment-1287954"
+      }
+    },
+    {
+      "id": "2026-12-30-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "genetica",
+        "biologie",
+        "nematoden"
+      ],
+      "titel": "Een worm gooit tijdens zijn ontwikkeling meer dan 60 procent van zijn DNA weg",
+      "tekst": "De worm Auanema rhodense is ongeveer 1,3 millimeter lang en verliest in het embryo meer dan 60 procent van zijn DNA. Cellen knippen grote stukken weg uit alle zeven chromosomen, op 28 precieze breekpunten, tot het embryo ongeveer 30 cellen telt. Het afgedankte DNA bestaat vooral uit repeats en zelden gebruikte genen. Twee cellen behouden het hele genoom, zodat het aan nakomelingen kan worden doorgegeven. De studie in PNAS werd geleid door het Wellcome Sanger Institute.",
+      "kern": "Een lichaam kan met veel minder DNA draaien dan zijn voortplantingscellen bewaren.",
+      "bron": {
+        "titel": "A Tiny Gender-Bending Worm Proves Even Stranger Than Expected",
+        "url": "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "nematode worm microscope",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/%D0%9D%D0%B5%D0%BC%D0%B0%D1%82%D0%BE%D0%B4%D0%B8_%D1%83_%D1%81%D0%BB%D0%B8%D0%BD%D0%B8%D1%85_%D0%B7%D0%B0%D0%BB%D0%BE%D0%B7%D0%B0%D1%85_%D0%B6%D0%B0%D0%B1%D0%B8.%D0%9F%D1%80%D0%B8%D1%85%D0%BE%D0%B2%D0%B0%D0%BD%D1%96_%D0%BC%D1%96%D0%BA%D1%80%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D1%96%D1%87%D0%BD%D1%96_%D0%BF%D0%B0%D1%80%D0%B0%D0%B7%D0%B8%D1%82%D0%B8.Nematodes_in_the_Salivary_Glands_of_a_Frog.Hidden_Microscopic_Parasites.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Chrystyna Martyniuk,Yana Kovalova, Dmytro Marchuk · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D0%BC%D0%B0%D1%82%D0%BE%D0%B4%D0%B8_%D1%83_%D1%81%D0%BB%D0%B8%D0%BD%D0%B8%D1%85_%D0%B7%D0%B0%D0%BB%D0%BE%D0%B7%D0%B0%D1%85_%D0%B6%D0%B0%D0%B1%D0%B8.%D0%9F%D1%80%D0%B8%D1%85%D0%BE%D0%B2%D0%B0%D0%BD%D1%96_%D0%BC%D1%96%D0%BA%D1%80%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D1%96%D1%87%D0%BD%D1%96_%D0%BF%D0%B0%D1%80%D0%B0%D0%B7%D0%B8%D1%82%D0%B8.Nematodes_in_the_Salivary_Glands_of_a_Frog.Hidden_Microscopic_Parasites.jpg"
+      }
+    },
+    {
+      "id": "2026-12-30-05",
+      "pijler": "geschiedenis",
+      "tags": [
+        "scheepvaart",
+        "archeologie",
+        "amerikaanse-geschiedenis"
+      ],
+      "titel": "Op zoek naar een straaljager vonden ze een wrak uit 1880",
+      "tekst": "Onderzoekers zochten op de bodem van Lake Superior naar een F-101 Voodoo die in 1962 neerstortte. De straaljager vonden ze niet. Wel vonden ze in 2025 de Tom Boy, een 50 voet lange houten schoener die in 1880 zonk. Het wrak ligt ongeveer 12 mijl ten zuiden van Marquette op 60 vadem diepte en is grotendeels intact. Aan boord waren meer dan 2.000 vaatjes kruit.",
+      "kern": "Wie naar iets anders zoekt met moderne sonar, vindt soms een gesloten hoofdstuk van de geschiedenis.",
+      "bron": {
+        "titel": "Researchers Went Looking for a Lost Air Force Jet at the Bottom of Lake Superior. They Found a 145-Year-Old Shipwreck Instead",
+        "url": "https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "schooner shipwreck sonar",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-30-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "sterrenkunde",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Een paar uur bewolking en de Venusovergang van 1874",
+      "tekst": "Zo meet je de afstand tot de zon: bekijk van verschillende plekken op aarde hoe Venus als zwart stipje voor de zon langs schuift. Zoals je duim verspringt als je om en om je ogen sluit, verschuift Venus iets per waarnemer, en daaruit volgt de afstand. In 1874 reisde een expeditie van zes leden naar Réunion met een fotoheliograaf, nu in Teylers Museum. Op het cruciale moment was het bewolkt. De volgende Venusovergang is pas in 2117.",
+      "kern": "Een meting die eens in de zoveel decennia kan, wordt door één wolkendek weggeveegd.",
+      "bron": {
+        "titel": "Hoe meet je de afstand tot de zon? In 1874 gooide een paar uur bewolking roet in het eten",
+        "url": "https://scientias.nl/hoe-meet-je-de-afstand-tot-de-zon-in-1874-gooide-een-paar-uur-bewolking-roet-in-het-eten/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Transit of Venus",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/NASA%27s_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_%28Full_Disc%29.jpg/1280px-NASA%27s_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_%28Full_Disc%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA/SDO, HMI · CC BY 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:NASA%27s_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_(Full_Disc).jpg"
+      }
+    },
+    {
+      "id": "2026-12-30-07",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "filosofie",
+        "embodied-cognition"
+      ],
+      "titel": "Skaters zien een stad anders",
+      "tekst": "Wie skate, ziet een trap, rand of reling niet als obstakel maar als kans. De term skater’s eye bedacht Don Redondo in 1987 in Thrasher Magazine. Filosofen Andrei Buckareff en Brian Glenney koppelen het aan Gibsons affordances uit 1977: kansen voor handelen die de omgeving biedt. Dat zien is aangeleerd, via risicovolle lichamelijke oefening en sociaal leren. Het ondersteunt volgens hen een vorm van embodied cognition: denken is verbonden met lichaam en omgeving.",
+      "kern": "Wat je ziet hangt af van wat je lichaam kan en geleerd heeft te doen.",
+      "bron": {
+        "titel": "What does it take to see the world with a skater's eye?",
+        "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "skateboarder street",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/N_Peters_Street_Skateboarder%2C_New_Orleans_9_March_2020.jpg/1280px-N_Peters_Street_Skateboarder%2C_New_Orleans_9_March_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Infrogmation of New Orleans · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:N_Peters_Street_Skateboarder,_New_Orleans_9_March_2020.jpg"
+      }
+    },
+    {
+      "id": "2026-12-30-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "materialen",
+        "engineering",
+        "elektronica"
+      ],
+      "titel": "Gouden elektroden die drie keer zo lang kunnen worden",
+      "tekst": "Onderzoekers van KAIST rekten een gouden elektrode van 1 naar 3 centimeter op, met nauwelijks verandering in weerstand. De truc: een zachte organohydrogel als ondergrond. Bij het opdampen van goud ontstaan door het verschil in elasticiteit vanzelf microscopische rimpels; bij uitrekken vlakken die uit en nemen de vervorming op. Het werkte ook met zilver en koper, en in een dierproef bij ratten met een overactieve blaas.",
+      "kern": "Een metaal dat niet kan rekken, rekt toch als het eerst rimpelt.",
+      "bron": {
+        "titel": "Gold electrodes stretch to triple their original length with barely any change in resistance",
+        "url": "https://techxplore.com/news/2026-12-gold-electrodes-triple-length-resistance.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "gold thin film electrode",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-30-09",
+      "pijler": "denken",
+      "tags": [
+        "tijd",
+        "filosofie",
+        "gewoontes"
+      ],
+      "titel": "Longstorming: denken in tijdschalen die langer zijn dan jijzelf",
+      "tekst": "Antropoloog Vincent Ialenti noemt ons tijdperk een age of haste die leidt tot burn-out en nihilisme. Zijn tegengif in het boek Longstorming: creatief brainstormen over lange tijdshorizonten, onderbouwd met veldwerk bij Finse kernafvalexperts en de Long Now Foundation. Je rekt je geest naar diep verleden of diepe toekomst, zoals een elastiekje, en keert terug naar een dikker heden. Hij zet het af tegen sterk longtermisme, dat hij utilitair en technosolutionistisch noemt.",
+      "kern": "Wie even uitzoomt naar eeuwen en millennia, ziet het heden dikker en minder gehaast.",
+      "bron": {
+        "titel": "An Anthropologist on a New Way to Slow Down and Change How We Live",
+        "url": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "redwood forest",
+      "beeld": {
+        "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2782194987.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: nautil.us",
+        "pagina": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973"
+      }
+    },
+    {
+      "id": "2026-12-30-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "dierengedrag",
+        "schimmels"
+      ],
+      "titel": "Een dode zombiemier blijft maandenlang hangen",
+      "tekst": "De schimmel Ophiocordyceps unilateralis stuurt een besmette werkmier een plant op, laat haar zich vastbijten en doodt haar. Uit het dode dier groeit een steeltje dat sporen verspreidt. Onderzoekers in het regenwoud van Maleisisch Borneo ontdekten dat zo’n mier na tien maanden soms nog steeds vastzit. Meer dan 60 procent van de besmette dieren die ze vonden was een mier. De schimmel laat de mier mogelijk al voor haar dood in een blad bijten: de doodsgreep.",
+      "kern": "De schimmel houdt zijn slachtoffer vast, ook als het dier al maanden dood is.",
+      "bron": {
+        "titel": "De doodsgreep van de zombiemier: na tien maanden zit het dier soms nog steeds vast",
+        "url": "https://scientias.nl/de-doodsgreep-van-de-zombiemier-na-tien-maanden-zit-het-dier-soms-nog-steeds-vast/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Ophiocordyceps unilateralis",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Ophiocordyceps_unilateralis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "David P. Hughes, Maj-Britt Pontoppidan · CC BY 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Ophiocordyceps_unilateralis.png"
+      }
+    },
+    {
+      "id": "2026-12-30-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "oude-grieken",
+        "religie"
+      ],
+      "titel": "Een tempel met twee deuren in de voorgevel in het oude Tenea",
+      "tekst": "In het oude Tenea, na Korinthe de belangrijkste stad van de Griekse Korinthia, is een tempel opgegraven met een dubbele ingang in de hoofdgevel. Hij ligt op de heuvel Kastraki-Dafnias en dateert uit de archaïsche periode, tussen 700 en 480 v.Chr. Het Griekse ministerie van Cultuur meldde de vondst. Aan welke godheid de tempel gewijd was, weten deskundigen nog niet.",
+      "kern": "Zelfs een gebouw met een vertrouwde functie kan onverwacht ontworpen zijn, en dan blijft de vraag voor wie het was.",
+      "bron": {
+        "titel": "Unusual Double-Doored Temple Unearthed in Greece",
+        "url": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldZoek": "ancient Greek temple ruins",
+      "beeld": {
+        "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261229-Greece-Tenea-Archaic-Temple.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: archaeology.org",
+        "pagina": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/"
+      }
+    },
+    {
+      "id": "2026-12-30-12",
+      "pijler": "wetenschap",
+      "tags": [
+        "natuurkunde",
+        "wetenschapsgeschiedenis",
+        "kernenergie"
+      ],
+      "titel": "Kernsplijting: de uitleg kwam van Meitner en Frisch",
+      "tekst": "Op 29 december 1938 kregen Otto Hahn en Fritz Strassmann in Berlijn uranium te splijten, maar zij begrepen niet wat er gebeurde. Lise Meitner en Otto Frisch gaven de verklaring: een neutron rekt de uraniumkern uit tot hij in tweeën knijpt, als een vloeistofdruppel. De brokstukken wegen samen minder dan de oorspronkelijke kern; via E=mc² komt dat verschil vrij als ongeveer 200 MeV. Hun artikel verscheen in januari 1939 in Nature. Hahn kreeg in 1944 alleen de Nobelprijs voor scheikunde.",
+      "kern": "De ontdekking en de verklaring kwamen van verschillende mensen, en alleen de ontdekker kreeg de prijs.",
+      "bron": {
+        "titel": "Kernsplijting is 88 jaar oud. Wat begon als een raadsel in Berlijn, werd zowel een schaduw als een lichtpunt",
+        "url": "https://scientias.nl/kernsplijting-88-jaar/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Lise Meitner",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Lise_Meitner_NatGeo.jpg/1280px-Lise_Meitner_NatGeo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Harris & Ewing · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Lise_Meitner_NatGeo.jpg"
+      }
+    },
+    {
+      "id": "2026-12-30-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "genetica",
+        "psychologie"
+      ],
+      "titel": "Autisme heeft geen enkele oorzaak",
+      "tekst": "Meer dan 100 genen zijn met autisme in verband gebracht, en toch is er geen enkele oorzaak. Christian Griñán-Ferré schrijft dat synapsen, stofwisseling, immuunsysteem en epigenetica samen bestudeerd moeten worden. Er zijn epigenetische verschillen gezien, maar geen universele epigenetische signatuur. Een model over stofwisseling en epigenetische enzymen is nog niet bevestigd. Correlatie is bovendien niet hetzelfde als causaliteit.",
+      "kern": "Een aandoening met honderden betrokken genen laat zich niet terugbrengen tot één oorzaak.",
+      "bron": {
+        "titel": "What we know (and don’t know) about the neurobiological origins of autism",
+        "url": "https://theconversation.com/what-we-know-and-dont-know-about-the-neurobiological-origins-of-autism-299070",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldZoek": "neuron synapse microscope",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/778161/original/file-20261202-62-eqh82x.jpg?ixlib=rb-4.1.1&rect=0%2C226%2C5200%2C2600&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/what-we-know-and-dont-know-about-the-neurobiological-origins-of-autism-299070"
+      }
+    },
+    {
+      "id": "2026-12-30-14",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "religie",
+        "romeinse-rijk"
+      ],
+      "titel": "Een maangod in steen: een zeldzame stèle uit Gre Fılla",
+      "tekst": "Op de heuvel Gre Fılla in de Turkse provincie Diyarbakir is een stèle uit de Romeinse tijd geïdentificeerd die waarschijnlijk de Mesopotamische maangod Sin toont. Onderzoeker Ahmet Emirhan Bulut baseert dat op twee halvemanen in de steen. Het beeld is beschadigd en heeft geen inscriptie, dus de identificatie blijft een suggestie. Het zou pas het tweede bekende beeld uit de Romeinse tijd zijn waarin Sin als mens is afgebeeld, en het eerste in het huidige Turkije.",
+      "kern": "Zonder inscriptie blijft een god in steen een onderbouwde gok, afgeleid van symbolen.",
+      "bron": {
+        "titel": "Rare Votive Stele Depicting Mesopotamian Moon God Identified in Turkey",
+        "url": "https://archaeology.org/news/2026/12/29/rare-votive-stele-depicting-mesopotamian-moon-god-identified-in-turkey/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "crescent moon relief stele",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-30-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "archeologie",
+        "oude-egypte",
+        "vroeg-christendom"
+      ],
+      "titel": "Lemen huizen laten het vroegchristelijke Dendera zien",
+      "tekst": "Opgravingen van Ain Shams University en de Supreme Council of Antiquities in Dendera in Egypte leverden lemen gebouwen op die het vroegchristelijke leven in de stad belichten. Dendera werd in de vierde eeuw de bisschopszetel van de regio. In meerdere kleine kamers zijn de muren en vloeren nog beschilderd in rood en wit.",
+      "kern": "Gewone woonhuizen vertellen vaak meer over een nieuw geloof dan kerken en monumenten.",
+      "bron": {
+        "titel": "Buildings Reflect Early Christian Life in Dendera",
+        "url": "https://archaeology.org/news/2026/12/29/buildings-reflect-early-christian-life-in-dendera/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 1,
+      "verkenning": false,
+      "beeldZoek": "Dendera temple Egypt",
+      "beeld": {
+        "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261229-Egypt-Dendera-Mudbrick-Buildings.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: archaeology.org",
+        "pagina": "https://archaeology.org/news/2026/12/29/buildings-reflect-early-christian-life-in-dendera/"
+      }
+    }
+  ]
+}
