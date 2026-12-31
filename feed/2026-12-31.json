@@ -1,0 +1,403 @@
+{
+  "datum": "2026-12-31",
+  "kaarten": [
+    {
+      "id": "2026-12-31-01",
+      "pijler": "denken",
+      "tags": [
+        "kansrekening",
+        "intuitie",
+        "paradox"
+      ],
+      "titel": "Monty Hall: waarom wisselen van deur twee keer zo goed is",
+      "tekst": "Je kiest deur 1 van drie. De presentator, die weet waar de auto staat, opent een andere deur met een geit en biedt je wisselen aan. Wisselen wint met kans 2/3, blijven met 1/3. De eerste keuze had 1/3 kans; de overige 2/3 concentreert zich op de ene deur die dicht blijft.\n\nMarilyn vos Savant gaf in 1990 dit antwoord in haar column. Ze kreeg ongeveer 10.000 brieven, bijna 1.000 van schrijvers met een doctoraat, waarvan de meeste zeiden dat ze ongelijk had. Paul Erdős werd pas overtuigd door een computersimulatie. In een experiment koos slechts 13 procent van 228 proefpersonen voor wisselen.",
+      "kern": "Wat de presentator weet en doet, verandert de kansen, ook als het gevoel zegt dat het 50/50 is.",
+      "bron": {
+        "titel": "Monty Hall problem",
+        "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Monty Hall problem",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Monty_open_door.svg/1280px-Monty_open_door.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Cepheus · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Monty_open_door.svg"
+      }
+    },
+    {
+      "id": "2026-12-31-02",
+      "pijler": "wetenschap",
+      "tags": [
+        "exoplaneten",
+        "sterrenkunde",
+        "atmosfeer"
+      ],
+      "titel": "Een ster die zijn eigen weggeblazen planeetgas terugpakt",
+      "tekst": "Rond de jonge, zonachtige ster DS Tuc A draait op zo'n 140 lichtjaar de Neptunus-grote planeet DS Tucanae A b. Straling van de ster verhit de atmosfeer, waarna gas wegstroomt en een komeetachtige waterstofstaart vormt. Hubble zag nu iets wat nog niemand had gezien: een deel van die staart wordt door magnetische velden terug naar de ster geleid.\n\nDe planeet verliest naar schatting vier aardmassa's per miljard jaar. Studieauteur Parke Loyd verwacht dat het geen uitzondering is: 'This might become something of a pattern.'",
+      "kern": "Een ster slaat zijn planeet niet alleen kaal, maar kan het weggeblazen gas ook weer opvangen.",
+      "bron": {
+        "titel": "Hubble Spots a Host Star Dramatically Stripping Away a Planet's Atmosphere",
+        "url": "https://nautil.us/hubble-spots-a-host-star-dramatically-stripping-away-a-planets-atmosphere-1287950",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Hubble Space Telescope",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hubble_2009_close-up_2.jpg/1280px-Hubble_2009_close-up_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg"
+      }
+    },
+    {
+      "id": "2026-12-31-03",
+      "pijler": "denken",
+      "tags": [
+        "zingeving",
+        "psychologie",
+        "gewoontes"
+      ],
+      "titel": "Je doel vind je niet, je vormt het",
+      "tekst": "Het advies 'vind je doel' wordt volgens klinisch psycholoog Ross White steeds vaker gegeven: het gebruik ervan steeg in dertig jaar met meer dan 3.000 procent. Hij betoogt dat zoeken onrust kweekt, omdat je dan denkt dat je iets mist. Een gevonden doel wordt bovendien star, en je gaat het vrezen te verliezen.\n\nBeter is het idee van vormen: de ideeën en activiteiten die je energie geven zijn de zaadjes. Zijn cliënt Frank ontdekte via een vrije dag dat natuur voor hem telt, en wilde 1 procent meer daarvan in zijn week.",
+      "kern": "Zin ontstaat door te doen wat je energie geeft, niet door te wachten op een ontdekking.",
+      "bron": {
+        "titel": "Your purpose isn't something to find, it's something you form",
+        "url": "https://psyche.co/ideas/your-purpose-isnt-something-to-find-its-something-you-form",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/fc5f00d2-eb0a-414c-b670-1c3826ae7994/cycling-skye-.jpg?top=278&left=0&cropWidth=3152&cropHeight=1773&width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: psyche.co",
+        "pagina": "https://psyche.co/ideas/your-purpose-isnt-something-to-find-its-something-you-form"
+      }
+    },
+    {
+      "id": "2026-12-31-04",
+      "pijler": "geschiedenis",
+      "tags": [
+        "spoorwegen",
+        "techniek",
+        "veiligheid"
+      ],
+      "titel": "Ashtabula, 1876: een brug die een experiment bleek",
+      "tekst": "Op 29 december 1876 stortte de Pacific Express van een brug over de Ashtabula River, ongeveer 70 voet diep. Van circa 160 passagiers kwamen er meer dan 90 om. Brandende kachels deden de rest, en de brandweer kon het vuur niet blussen.\n\nDe brug van Amasa Stone was een ijzeren versie van een Howe-truss, een ontwerp voor hout. Smithsonian noemt slecht doordachte verbindingen en 'a razor-thin margin of safety'. Een jury noemde het ontwerp 'an experiment which ought never to have been tried'. Federale regels voor de spoorwegen kwamen pas in 1887, met de Interstate Commerce Act.",
+      "kern": "Zonder regels en toetsing wordt een ontwerpfout pas zichtbaar door een ramp.",
+      "bron": {
+        "titel": "How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry",
+        "url": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Ashtabula River railroad disaster",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ashtabula_Bridge_disaster.jpg/1280px-Ashtabula_Bridge_disaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Ashtabula_Bridge_disaster.jpg"
+      }
+    },
+    {
+      "id": "2026-12-31-05",
+      "pijler": "wetenschap",
+      "tags": [
+        "regeneratie",
+        "biologie",
+        "geneeskunde"
+      ],
+      "titel": "Muizenpoten bewaren meer regeneratiegeheugen dan gedacht",
+      "tekst": "Een axolotl laat binnen enkele weken een hele poot terugkomen. Dat lukt door positional memory: cellen weten waar ze in het lichaam zitten. Onderzoekers vergeleken genactiviteit in volwassen axolotlpoten met die van muizen, en vonden dat de genen achter dat geheugen ook bij muizen actief blijven, vooral in bindweefsel.\n\nPeter Reddien noemt het 'a lot more similarities than you'd guess'. Het betekent niet dat verloren ledematen snel terugkomen. Wel kan het systeem dat weet waar alles hoort te zitten op lange termijn een aanknopingspunt voor regeneratieve geneeskunde zijn.",
+      "kern": "Het vermogen om te regenereren is bij zoogdieren niet verdwenen, maar mogelijk alleen onbenut.",
+      "bron": {
+        "titel": "Mammals May Have More Blueprints for Limb Regeneration Than Previously Thought",
+        "url": "https://nautil.us/mammals-may-have-more-blueprints-for-limb-regeneration-than-previously-thought-1288088",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Axolotl",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Axolotl_ganz.jpg/1280px-Axolotl_ganz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "LoKiLeCh · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg"
+      }
+    },
+    {
+      "id": "2026-12-31-06",
+      "pijler": "wetenschap",
+      "tags": [
+        "taal",
+        "statistiek",
+        "wetten"
+      ],
+      "titel": "Waarom 'the' bijna 7 procent van alle woorden is",
+      "tekst": "In het Brown Corpus, iets meer dan een miljoen woorden, is 'the' goed voor bijna 7 procent van alle woorden (69.971 keer). 'Of' haalt ruim 3,5 procent. De wet van Zipf zegt dat de frequentie ongeveer omgekeerd evenredig is met de rang: het meest voorkomende woord komt twee keer zo vaak voor als het tweede.\n\nZipf populariseerde dit, maar bedacht het niet: stenograaf Jean-Baptiste Estoup beschreef het al in 1916. Waarom het zo vaak klopt, voor woorden en voor steden, is volgens Wikipedia nog niet goed begrepen. Genoemde verklaringen zijn minste inspanning en het 'rijk wordt rijker'-principe.",
+      "kern": "Een simpele rangorde-regel past op taal en steden, zonder dat iemand weet waarom.",
+      "bron": {
+        "titel": "Zipf's law",
+        "url": "https://en.wikipedia.org/wiki/Zipf%27s_law",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Zipf's law",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Zipf-engl-0_English_-_Culpeper_herbal_and_War_of_the_Worlds.svg/1280px-Zipf-engl-0_English_-_Culpeper_herbal_and_War_of_the_Worlds.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Jorge Stolfi · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Zipf-engl-0_English_-_Culpeper_herbal_and_War_of_the_Worlds.svg"
+      }
+    },
+    {
+      "id": "2026-12-31-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "leren",
+        "neurowetenschap"
+      ],
+      "titel": "Hoe het volwassen brein na één ervaring leert",
+      "tekst": "Het gangbare model voor leren in synapsen, STDP, vraagt dat signalen binnen 10 tot 20 milliseconden na elkaar komen, en dat ongeveer 100 keer. Voor leren na één ervaring is dat te traag. MIT-onderzoekers vonden in de neocortex van volwassenen een alternatief: BTSP.\n\nDaarbij versterkt een plateau-potentiaal, die tientallen milliseconden tot 1,5 seconde duurt, de synapsen die op dat moment actief zijn. Met optogenetica blokkeerden ze de plateaus, en toen bleef leren uit. Ze vonden de plateaus alleen in laag 5 van de neocortex.",
+      "kern": "Eén ervaring kan genoeg zijn omdat een lang elektrisch plateau alle net actieve synapsen versterkt.",
+      "bron": {
+        "titel": "Study may explain how the adult brain can learn new information quickly",
+        "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Neocortex",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Gray754.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Henry Vandyke Carter · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Gray754.png"
+      }
+    },
+    {
+      "id": "2026-12-31-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "australie",
+        "leger",
+        "landbouw"
+      ],
+      "titel": "Het leger tegen de emoes: 986 doden voor 9.860 kogels",
+      "tekst": "In november 1932 trok het Australische leger met machinegeweren naar Campion in West-Australië, omdat emoes de oogsten van veteranen vernielden. Minister Sir George Pearce had ingestemd. De eerste dag sneuvelde 'perhaps a dozen' vogels; een hinderlaag bij een dam leverde 12 doden op voor het geweer vastliep.\n\nMajoor Meredith meldde na de tweede poging 986 bevestigde doden met 9.860 kogels, maar historicus Greg Beyer noemt dat getal sterk opgeblazen. Latere verzoeken om militaire hulp werden geweigerd. In plaats daarvan werd het premiesysteem uit 1923 gebruikt: in 1934 werden in zes maanden 57.034 premies geclaimd.",
+      "kern": "Een groot militair vertoon bleek weinig uit te richten tegen een verspreid landbouwprobleem.",
+      "bron": {
+        "titel": "Emu War",
+        "url": "https://en.wikipedia.org/wiki/Emu_War",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Emu War",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Deceased_emu_during_Emu_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown author · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Deceased_emu_during_Emu_War.jpg"
+      }
+    },
+    {
+      "id": "2026-12-31-09",
+      "pijler": "denken",
+      "tags": [
+        "kunstmatige-intelligentie",
+        "bewustzijn",
+        "filosofie"
+      ],
+      "titel": "De Chinese kamer: begrip zonder te begrijpen",
+      "tekst": "John Searle zit in 1980 in gedachten alleen in een kamer en volgt instructies om Chinese tekens te verplaatsen. Mensen buiten sturen vragen in het Chinees en krijgen goede antwoorden. Toch begrijpt hij 'nothing of Chinese'. Volgens Searle kan programmeren dus geen echt begrip opleveren.\n\nDe reacties lopen uiteen. De Systems Reply zegt dat niet de man, maar het hele systeem begrijpt; Searle antwoordt dat hij alles kan onthouden en nog steeds niets begrijpt. Block schreef dat het argument 'depends for its force on intuitions'. Sinds 2022 krijgt de discussie nieuwe lading door grote taalmodellen.",
+      "kern": "Symbolen verwerken en iets begrijpen zijn mogelijk twee verschillende dingen, en daar draait het debat om AI.",
+      "bron": {
+        "titel": "The Chinese Room Argument",
+        "url": "https://plato.stanford.edu/entries/chinese-room/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Chinese room",
+      "geenBeeld": true
+    },
+    {
+      "id": "2026-12-31-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "ruimtevaart",
+        "kernwapens",
+        "kunstmatige-intelligentie"
+      ],
+      "titel": "Apollo 8 fotografeerde ongemerkt een kernexplosie",
+      "tekst": "Tijdens de terugreis van de eerste maanvlucht legde een camera van Apollo 8 een lichtflits boven West-China vast. De bemanning landde op 27 december 1968. Pas nu is de flits gekoppeld aan een Chinese waterstofbomtest bij Lop Nur, een bom van drie megaton, ongeveer 200 keer de energie van de Hiroshima-bom.\n\nOnderzoeker Nitarshan Rajkumar vond de beelden met AI. Ankit Panda rekende de baan na en kwam tot opnamen binnen seconden van de explosie. Eerder bleef de flits verborgen door foute baandata en dichte bewolking. Op het derde beeld is de flits bijna verdwenen.",
+      "kern": "Een oud archief kan een ontdekking bevatten die pas zichtbaar wordt als iemand de goede vraag stelt.",
+      "bron": {
+        "titel": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+        "url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Apollo 8",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/1280px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA/Bill Anders · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
+      }
+    },
+    {
+      "id": "2026-12-31-11",
+      "pijler": "denken",
+      "tags": [
+        "economie",
+        "samenwerking",
+        "vakbonden"
+      ],
+      "titel": "Ongelijke lonen ondermijnen de bond die ze moet verkleinen",
+      "tekst": "Vakbonden verkleinen loonverschillen, maar nieuw MIT-onderzoek laat het omgekeerde zien: grote verschillen binnen de bond verzwakken die bond. Leden die individueel meer kunnen bedingen, zien minder in collectief onderhandelen. Julia Gilman: 'Those who can negotiate higher pay individually may see less to gain'.\n\nIn Wisconsin verbood een wet uit 2011 loononderhandelingen voor leraren; binnen drie jaar zat er een kloof van 58 procent in betaalde contributie per leraar. Organisatoren die meer ongelijkheid zagen, kozen vaker voor kleinere onderhandelingseenheden van gelijke werknemers.",
+      "kern": "Solidariteit is moeilijker vol te houden als de leden zeer verschillende belangen hebben.",
+      "bron": {
+        "titel": "Wage inequality among members hinders unions",
+        "url": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://news.mit.edu/sites/default/files/images/202612/MIT-InequalityLabor-01.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: news.mit.edu",
+        "pagina": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224"
+      }
+    },
+    {
+      "id": "2026-12-31-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "weerwolven",
+        "hekserij",
+        "folklore"
+      ],
+      "titel": "Weerwolven: van Lycaon tot de processen van 1589",
+      "tekst": "De Griekse mythe laat Zeus koning Lycaon in een wolf veranderen, en zijn naam zit nog in 'lycanthroop'. Het epos van Gilgamesj kent al een godin, Ishtar, die een minnaar in een wolf veranderde. Eeuwen later werd het ernst: tussen de vijftiende en zeventiende eeuw vervolgden Europese autoriteiten honderden mensen als weerwolf.\n\nIn 1589 werd de Duitse boer Peter Stumpp beschuldigd van moorden en kannibalisme en brutaal geëxecuteerd; een Engels pamflet noemde hem 'a most wicked sorcerer'. Regisseur Robert Eggers baseert zijn film Werwulf op die geschiedenis.",
+      "kern": "Verhalen over weerwolven weerspiegelen de angst voor verlies van controle over lichaam en zelf, met echte slachtoffers.",
+      "bron": {
+        "titel": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves",
+        "url": "https://www.smithsonianmag.com/history/robert-eggers-werwulf-is-the-filmmakers-darkest-horror-movie-yet-before-you-see-it-catch-up-on-the-cultural-history-of-werewolves-180990077/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Werewolf",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/WeirdTalesv36n2pg038_The_Werewolf_Howls.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Mont Sudbury · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:WeirdTalesv36n2pg038_The_Werewolf_Howls.png"
+      }
+    },
+    {
+      "id": "2026-12-31-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "synapsen",
+        "neurowetenschap"
+      ],
+      "titel": "De bouwtekening van remmende cellen in het brein",
+      "tekst": "Parvalbumine-interneuronen remmen andere hersencellen en hebben duizenden tot tienduizenden synapsen per neuron. MIT-onderzoekers tagden eiwitten met biotine en vonden 174 eiwitten in de exciterende synapsen van deze cellen, waarvan 45 gecodeerd door genen die met autisme zijn verbonden.\n\nMet expansiemicroscopie, die weefsel 16 tot 20 keer uitrekt, zagen ze dicht opeengepakte AMPA-receptoren. Verzwakten ze die ordening, dan remden de cellen minder goed. Bij knaagdieren gaf dat aanvalsachtig gedrag en minder gamma-oscillaties.",
+      "kern": "Hoe eiwitten in een synaps zijn geordend bepaalt hoe goed een cel andere cellen kan remmen.",
+      "bron": {
+        "titel": "Surfacing the hidden architecture of synapses",
+        "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Synapse",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Synapse_figure.png/1280px-Synapse_figure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Curtis Neveu · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Synapse_figure.png"
+      }
+    },
+    {
+      "id": "2026-12-31-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "biofysica",
+        "optica",
+        "vissen"
+      ],
+      "titel": "Hoe een dode vis een laser werd",
+      "tekst": "De neontetra glanst door iridoforen met gestapelde guaninekristallen die als spiegels werken, zoals een Bragg-spiegel. Aan zulke spiegels ontbreekt alleen een lichtbron. Onderzoekers behandelden dode vissen daarom met een geelgroene fluorescerende kleurstof en beschoten ze met pulsen blauw licht.\n\nDe kristallen waren niet precies genoeg geordend om samen te werken, maar kleine plekken gaven toch 'a tiny but coherent green-yellow beam of light'. Nathan Dawson noemt het een proof-of-concept living laser. Het is dus een bewijs van principe, met dode vissen.",
+      "kern": "De natuur bouwt ongemerkt optische onderdelen die met een kleine aanpassing als laser kunnen werken.",
+      "bron": {
+        "titel": "How Scientists Turned a Fish into a Laser",
+        "url": "https://nautil.us/how-scientists-turned-a-fish-into-a-laser-1288082",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Neon tetra",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Neonsalmler_Paracheirodon_innesi.jpg/1280px-Neonsalmler_Paracheirodon_innesi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Holger Krisp · CC BY 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Neonsalmler_Paracheirodon_innesi.jpg"
+      }
+    },
+    {
+      "id": "2026-12-31-15",
+      "pijler": "denken",
+      "tags": [
+        "wiskunde",
+        "bewijs",
+        "kunstmatige-intelligentie"
+      ],
+      "titel": "Zeven wiskundeproblemen van een miljoen dollar",
+      "tekst": "Op 24 mei 2000 presenteerde het Clay Mathematics Institute zeven problemen, elk met een prijs van 1 miljoen dollar. Het Poincaré-vermoeden uit 1904 is opgelost: Grigori Perelman publiceerde in 2003 een bewijs. De Riemann-hypothese uit 1859 gaat over waar de nullen van de zèta-functie liggen, en die zeggen iets over de verdeling van priemgetallen.\n\nP versus NP vraagt of wat snel te controleren is, ook snel te vinden is. Een snel algoritme zou bepaalde versleuteling kunnen breken. Volgens Garrett Mitchener zijn de meeste problemen vermoedens die waarschijnlijk waar zijn, maar zonder sluitend bewijs.",
+      "kern": "Een beroemd wiskundeprobleem is vaak geen raadsel over getallen alleen, maar de sleutel tot veel andere resultaten.",
+      "bron": {
+        "titel": "AI is helping solve famous 'Millennium' math problems – but what are these problems and why do they matter?",
+        "url": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Millennium Prize Problems",
+      "beeld": {
+        "url": "https://images.theconversation.com/files/774003/original/file-20261124-62-ml5nz5.jpg?ixlib=rb-4.1.1&rect=429%2C0%2C2056%2C1028&q=45&auto=format&w=1356&h=668&fit=crop",
+        "soort": "bron",
+        "credit": "Afbeelding: theconversation.com",
+        "pagina": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923"
+      }
+    }
+  ]
+}
