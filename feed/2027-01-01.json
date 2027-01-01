@@ -1,0 +1,410 @@
+{
+  "datum": "2027-01-01",
+  "kaarten": [
+    {
+      "id": "2027-01-01-01",
+      "pijler": "wetenschap",
+      "tags": [
+        "gps",
+        "engineering",
+        "tijd"
+      ],
+      "titel": "Gps is vooral een klok, geen kaart",
+      "tekst": "Een gps-satelliet zendt met 30 tot 40 watt, op meer dan 20.000 kilometer afstand. Bij een telefoon is daar nog 10^-16 watt van over, terwijl de telefoon zelf ongeveer 2 watt zendt. Een stoorzender die duizend tot tienduizend keer sterker is, legt gps stil.\n\nDe echte kwetsbaarheid zit in de tijd: elke satelliet draagt een atoomklok, en gps is de goedkoopste manier om tijd op ongeveer tien nanoseconden nauwkeurig te krijgen. Betalingsverkeer, het elektriciteitsnet en draadloze communicatie leunen daarop, zegt Barend Lubbers van de Nederlandse Defensie Academie.",
+      "kern": "Wie gps uitschakelt, verliest niet alleen de kaart maar ook de gemeenschappelijke klok.",
+      "bron": {
+        "titel": "Wat als gps niet meer werkt?",
+        "url": "https://www.nemokennislink.nl/publicaties/wat-als-gps-niet-meer-werkt/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Global Positioning System",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/GPS_Block_IIIA.jpg/1280px-GPS_Block_IIIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "U.S. Air Force · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-02",
+      "pijler": "denken",
+      "tags": [
+        "macht",
+        "besluitvorming",
+        "psychologie"
+      ],
+      "titel": "Meer macht, meer dreiging: de Damocles-illusie",
+      "tekst": "In Beijing kregen 880 inwoners de opdracht zich voor te stellen dat ze een land regeerden met een bedreigd buurland. De helft hoorde dat hun land veel machtiger was, de rest dat de krachten vrijwel gelijk waren. De kans op een aanval was in beide scenario's gelijk.\n\nToch schatten degenen met de machtigere rol de dreiging groter in en steunden ze vaker militair ingrijpen. Politicoloog Caleb Pomeroy (Toronto) noemt dit de Damocles-illusie. Zijn verklaring: wie macht voelt, vertrouwt meer op de onderbuik dan op zorgvuldig wegen van informatie.",
+      "kern": "Macht maakt niet blind, maar kan dreigingen groter doen lijken dan ze zijn.",
+      "bron": {
+        "titel": "Maakt macht ons blind voor de werkelijkheid?",
+        "url": "https://scientias.nl/maakt-macht-ons-blind-voor-de-werkelijkheid/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Sword of Damocles",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Damocles-WestallPC20080120-8842A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Richard Westall · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Damocles-WestallPC20080120-8842A.jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-03",
+      "pijler": "geschiedenis",
+      "tags": [
+        "china",
+        "dunhuang",
+        "archeologie"
+      ],
+      "titel": "Strohalmen verraden wanneer de Bibliotheekgrot werd afgesloten",
+      "tekst": "Wie verstopte meer dan 60.000 manuscripten en kunstwerken in een grot bij Dunhuang? Paul Pelliot veronderstelde in 1908 dat dat rond 1035 gebeurde, toen de Tanguten oprukten.\n\nEen team onder Qinglin Guo dateerde 18 stukjes stro uit het pleisterwerk met koolstof-14. Elk halmpje groeide in één seizoen en werd snel gebruikt, dus het datum-signaal is scherp. Een statistisch model, met de regel dat elke laag jonger is dan de laag eronder, geeft 95,4 procent kans dat de grot uiterlijk in 1022 was dichtgemetseld. Waarom niemand haar heropende, blijft onbeantwoord.",
+      "kern": "Een gewoon strootje kan een verhaal van negen eeuwen geleden op het jaar nauwkeurig vastleggen.",
+      "bron": {
+        "titel": "Bits of straw reveal when China's Library Cave was sealed",
+        "url": "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Mogao Caves",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jiucenglou_of_Mogao_Caves.jpg/1280px-Jiucenglou_of_Mogao_Caves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "慕尼黑啤酒 · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Jiucenglou_of_Mogao_Caves.jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "hersenen",
+        "navigatie",
+        "neurowetenschap"
+      ],
+      "titel": "Elf hersengebieden om een taxi door een gamestad te sturen",
+      "tekst": "Zes proefpersonen reden in een MRI-scanner met een virtuele taxi door een speciaal gebouwde stad van twee bij drie kilometer, na ongeveer tien uur oefenen. Om de twee seconden werd hun hersenactiviteit gemeten.\n\nDe onderzoekers van UC Berkeley koppelden 38 groepen spelvariabelen, zoals stuurhoek en afstand tot het doel, aan 60.000 voxels. Het navigatienetwerk bleek elf gebieden te omvatten, drie bekende en acht nieuwe. Veel informatie zit dubbel in het netwerk. Kwam er een andere auto in beeld, dan sprong ook een sociaal netwerk aan. De steekproef is klein en liggen in een scanner is niet echt rijden.",
+      "kern": "Echt navigeren draait niet op één kaartgebied, maar op een breed en redundant netwerk.",
+      "bron": {
+        "titel": "Onderzoeker bouwt complete gamestad om te zien hoe onze hersenen de weg vinden",
+        "url": "https://scientias.nl/onderzoeker-bouwt-complete-gamestad-om-te-zien-hoe-onze-hersenen-de-weg-vinden/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldZoek": "brain MRI scan",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/CT_and_MRI_scan_of_the_brain_with_melioidosis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Wei-yuan Huang, Gang Wu, Feng Chen, Meng-meng Li and Jian-j… · CC BY 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:CT_and_MRI_scan_of_the_brain_with_melioidosis.jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-05",
+      "pijler": "denken",
+      "tags": [
+        "cognitieve-bias",
+        "psychologie",
+        "ondernemen"
+      ],
+      "titel": "Wat je zelf bouwt, vind je meer waard",
+      "tekst": "Deelnemers die IKEA-meubels zelf hadden gemonteerd, wilden 63 procent meer betalen dan voor een kant-en-klaar exemplaar. Wie origami vouwde, bood ongeveer vijf keer zoveel voor zijn eigen werk als iemand die niet had gevouwen.\n\nNorton, Mochon en Ariely publiceerden dit in 2011 als het IKEA-effect. Het werkt alleen als de taak lukt: 'labor leads to love only when labor results in successful completion of tasks'. Achter het effect zit het gevoel van competentie en controle. Wie een product of plan zelf heeft gebouwd, overwaardeert het dus. Laat een ander ernaar kijken voordat je erop verder bouwt.",
+      "kern": "Eigen inspanning vertekent de waardering van je eigen werk, tenzij het mislukt.",
+      "bron": {
+        "titel": "IKEA effect",
+        "url": "https://en.wikipedia.org/wiki/IKEA_effect",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "flat pack furniture assembly",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Assembling_an_Ikea_po%C3%A4ng_chair_%289055631329%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Cheon Fong Liew · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Assembling_an_Ikea_po%C3%A4ng_chair_(9055631329).jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-06",
+      "pijler": "geschiedenis",
+      "tags": [
+        "economie",
+        "geld",
+        "ideeen"
+      ],
+      "titel": "Keynes' onvoltooide boek over de oorsprong van geld",
+      "tekst": "Tussen 1920 en 1926 werkte John Maynard Keynes aan een boek over oude valuta's, dat hij zelf een 'guilty pleasure' noemde. Hij voltooide het nooit: van de geplande zeven hoofdstukken zijn er waarschijnlijk vijf geschreven, en pas in 1982 verscheen het concept.\n\nZijn stelling: geld begon niet als handiger alternatief voor ruilhandel, wat aan Aristoteles wordt toegeschreven. Het ontstond bij staten die belasting konden heffen en een betaalmiddel wettig konden verklaren. Dat standpunt heet chartalisme. Latere onderzoekers spreken enkele van zijn historische claims tegen.",
+      "kern": "Geld is misschien minder een ruilmiddel dan een schuld aan de staat.",
+      "bron": {
+        "titel": "Century-old unfinished manuscript asks how money began",
+        "url": "https://phys.org/news/2026-12-century-unfinished-manuscript-money-began.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "John Maynard Keynes",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/John_Maynard_Keynes_%281929%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Unknown, dedicated to Bettmann Archive · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:John_Maynard_Keynes_(1929).jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "mars",
+        "astrobiologie",
+        "microbiologie"
+      ],
+      "titel": "Hoe ziet leven op Mars er waarschijnlijk uit?",
+      "tekst": "Een Marsmicrobe zou volgens astrobioloog Dirk Schulze-Makuch en bioloog Kai Finster waarschijnlijk één tot twee millimeter onder een doorschijnende zoutkorst leven, net als organismen in de Antarctische Rosswoestijn. Sommige zouten trekken vocht uit de lucht en vormen vloeibare pekel.\n\nDaar zit het probleem: bij de Phoenix-landingsplaats is water minder dan honderd uur per Marsjaar beschikbaar. De microbe zou dus vrijwel altijd slapen. Daarom is zoeken naar actief metabolisme mogelijk een slechte strategie. Zoek liever in zoutafzettingen, lavatunnels en diepere grondlagen.",
+      "kern": "Als er leven op Mars is, slaapt het waarschijnlijk vrijwel altijd, en dat vraagt een andere zoekstrategie.",
+      "bron": {
+        "titel": "Stel dat er leven is op Mars: hoe ziet dat er dan uit?",
+        "url": "https://scientias.nl/stel-dat-er-leven-is-op-mars-hoe-ziet-dat-er-dan-uit/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Phoenix (spacecraft)",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Phoenix_landing.jpg/1280px-Phoenix_landing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NASA/JPL/Corby Waste · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Phoenix_landing.jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-08",
+      "pijler": "wetenschap",
+      "tags": [
+        "microbiologie",
+        "oceaan",
+        "koolstof"
+      ],
+      "titel": "Een Arctische bacterie die eet als een dier en opvangt als een plant",
+      "tekst": "In de Beaufort Sea ontdekten onderzoekers van Concordia University Porticoccus arcticus. In sommige monsters was dat tot 9 procent van alle bacteriën. Hij haalt koolstof uit organische stoffen, maar gebruikt licht als extra energiebron, via lichtgevoelige eiwitten die proteorhodopsines heten.\n\nGenetisch bewijs wijst erop dat hij aceton met CO2 combineert tot verbindingen die hij nodig heeft. Dat is een aanwijzing, geen directe bevestiging. Het suggereert dat oceaanmicroben koolstof op meer manieren vastleggen dan gedacht.",
+      "kern": "Tussen 'eten' en 'fotosynthese' ligt een grijs gebied, en in poolwater leven bacteriën die er gebruik van maken.",
+      "bron": {
+        "titel": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "Arctic ocean ice",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Iceberg_in_the_Arctic_with_its_underside_exposed.jpg/1280px-Iceberg_in_the_Arctic_with_its_underside_exposed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "AWeith · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed.jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-09",
+      "pijler": "denken",
+      "tags": [
+        "psychologie",
+        "productiviteit",
+        "prestatie"
+      ],
+      "titel": "De omgekeerde U van druk en prestatie",
+      "tekst": "In 1908 lieten Yerkes en Dodson dansmuizen een wit en een zwart vak leren onderscheiden, waarbij het zwarte vak een schok gaf. Met een middelmatige schok leerden de muizen het best. Te weinig prikkel en te veel prikkel gaven slechtere resultaten: een omgekeerde U.\n\nDe wet die daaruit werd gedestilleerd, zegt dat prestaties stijgen met activatie, maar slechts tot een punt. Een bijna vergeten nuance: bij makkelijke taken helpt meer prikkel steeds. Corbett (2015) noemt de wet inmiddels 'folklore', want de vorm van de curve verschilt sterk.",
+      "kern": "Een beetje druk helpt, maar de ideale dosis hangt af van hoe moeilijk de taak is.",
+      "bron": {
+        "titel": "Yerkes–Dodson law",
+        "url": "https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Yerkes–Dodson law",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/OriginalYerkesDodsonData.svg/1280px-OriginalYerkesDodsonData.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Yerkes and Dodson 1908 · CC0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:OriginalYerkesDodsonData.svg"
+      }
+    },
+    {
+      "id": "2027-01-01-10",
+      "pijler": "geschiedenis",
+      "tags": [
+        "middeleeuwen",
+        "bestuur",
+        "engeland"
+      ],
+      "titel": "Domesday Book: het boek van het laatste oordeel",
+      "tekst": "In 1085 stuurde Willem de Veroveraar volgens de Anglo-Saxon Chronicle zijn mannen naar elke shire van Engeland. Het resultaat, traditioneel op 1086 gedateerd, telde onder meer 13.418 plaatsen, 5.624 molens en 268.984 huishoudens.\n\nHet doel was vooral fiscaal: de rechten van de koning vastleggen, zoals de landbelasting. De naam kwam in de twaalfde eeuw in gebruik. Richard FitzNeal schreef dat de inwoners het boek Domesday noemden, de dag van het oordeel, omdat er tegen dit register niets meer viel in te brengen.",
+      "kern": "Een register kan zo gezaghebbend worden dat het zijn naam ontleent aan het laatste oordeel.",
+      "bron": {
+        "titel": "Domesday Book",
+        "url": "https://en.wikipedia.org/wiki/Domesday_Book",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Domesday Book",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Andrews, William · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-11",
+      "pijler": "wetenschap",
+      "tags": [
+        "deeltjesfysica",
+        "cern",
+        "kwantummechanica"
+      ],
+      "titel": "Mogelijke sporen van instantons bij CERN",
+      "tekst": "Het Standaardmodel voorspelt al bijna 50 jaar 'instantons': snelle sprongen tussen gelijkwaardige toestanden van een sterk krachtveld in lege ruimte. Ze zouden zich in botsingen laten zien als een spray van deeltjes in alle richtingen.\n\nDe ATLAS-samenwerking zocht ze in LHC-data uit 2015 met een neuraal netwerk dat instantonsignalen van gewone botsingen onderscheidt. Het overschot is 3,5 sigma, onder de vijf sigma die voor een ontdekking nodig zijn. De onderzoekers waarschuwen dat onzekerheid in de modellering van gewone processen niet uitsluit dat die het overschot veroorzaken.",
+      "kern": "Een signaal van 3,5 sigma is een aanwijzing, geen ontdekking.",
+      "bron": {
+        "titel": "CERN Physicists Uncover Intriguing Evidence of a Quantum Phenomenon Predicted Nearly 50 Years Ago",
+        "url": "https://thedebrief.org/physics/cern-physicists-uncover-intriguing-evidence-of-a-quantum-phenomenon-predicted-nearly-50-years-ago",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "ATLAS experiment",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/LHC.svg/1280px-LHC.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Arpad Horvath · CC BY-SA 2.5 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:LHC.svg"
+      }
+    },
+    {
+      "id": "2027-01-01-12",
+      "pijler": "geschiedenis",
+      "tags": [
+        "babylonie",
+        "astronomie",
+        "kunstmatige-intelligentie"
+      ],
+      "titel": "AI leest de Babylonische sterrendagboeken, met een slot op de deur",
+      "tekst": "Zes eeuwen lang noteerden Babylonische 'Diarists' in spijkerschrift wat ze aan de hemel zagen. Een taalmodel haalt de waarnemingen uit die tabletten, maar taalmodellen maken fouten.\n\nDaarom controleert een Bayesiaans model van Aaron Schein en Chris Wolfram aan de University of Chicago elke waarneming tegen de berekende posities van maan, planeten en sterren in die nacht. Bij een afwijking zoekt het naar de oorzaak, van vertaling tot een fout van de waarnemer, en verbetert de pipeline. Zo vond het bekende fouten in een oudere chronologie terug.",
+      "kern": "Laat een taalmodel werk doen, maar verifieer elke uitkomst tegen iets wat je wél kunt berekenen.",
+      "bron": {
+        "titel": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
+        "url": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "cuneiform tablet",
+      "beeld": {
+        "url": "https://scx2.b-cdn.net/gfx/news/hires/2026/looking-to-the-stars-r.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: phys.org",
+        "pagina": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html"
+      }
+    },
+    {
+      "id": "2027-01-01-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "chemie",
+        "biologie",
+        "gisten"
+      ],
+      "titel": "Waarom champagne een tweede gisting nodig heeft",
+      "tekst": "Gisten zetten suiker om in alcohol en koolstofdioxide. Normaal ontsnapt dat gas aan de lucht. Bij champagne volgt een tweede gisting met extra suiker, waardoor het CO2 onder druk in de vloeistof blijft. Daar komen de bubbels vandaan.\n\nWildgisting is zo oud als de Babyloniërs, Grieken en Romeinen en haalt ongeveer 12 procent alcohol. Gedomesticeerde gisten halen tot 18 of zelfs 20 procent.",
+      "kern": "De bubbels zijn het gas dat een tweede gisting niet kwijt kon.",
+      "bron": {
+        "titel": "Waar komen bubbels in champagne eigenlijk vandaan?",
+        "url": "https://www.nemokennislink.nl/publicaties/waar-komen-bubbels-in-champagne-eigenlijk-vandaan/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "champagne glasses bubbles",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Champagne_flutes_glasses_bubbles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Jon Sullivan · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Champagne_flutes_glasses_bubbles.jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-14",
+      "pijler": "wetenschap",
+      "tags": [
+        "gedrag",
+        "vogels",
+        "evolutie"
+      ],
+      "titel": "Vogels met een vreemdgaande partner gaan vaker op verkenning",
+      "tekst": "Onderzoekers plaatsten melkpakken als nestplaatsen voor prothonotaire zangers, gaven de vogels RFID-tags en namen bloedmonsters om vaderschap te bepalen. Mannetjes wier partner kroost van een ander had, speurden hun omgeving vaker af dan mannetjes met een trouwe partner.\n\nVreemdgaande vrouwtjes speurden juist minder rond. Hannah Scharf (LMU München): of mannetjes de ontrouw echt herkennen, is onduidelijk; ze kunnen ook indirecte signalen gebruiken. Ouders die koevogeleieren moesten grootbrengen, speurden ook minder rond.",
+      "kern": "Vogels lijken hun eigen broedsucces mee te wegen bij de keuze hoeveel ze de buurt verkennen.",
+      "bron": {
+        "titel": "Male Birds With Cheating Mates Spy on Their Neighbors More",
+        "url": "https://nautil.us/male-birds-with-cheating-mates-spy-on-their-neighbors-more-1288085",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "verkenning": false,
+      "beeldWiki": "Prothonotary warbler",
+      "leesmin": 2,
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Protonotaria-citrea-002_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Mdf, edited by Fir0002 · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Protonotaria-citrea-002_edit.jpg"
+      }
+    },
+    {
+      "id": "2027-01-01-15",
+      "pijler": "wetenschap",
+      "tags": [
+        "kanker",
+        "evolutie",
+        "zoetwatervissen"
+      ],
+      "titel": "Een besmettelijke kanker bij meervallen",
+      "tekst": "Sinds 2012 zagen vissers in Lake Memphremagog steeds meer bruine dwergmeervallen met zwarte plekken. In 2014 had bijna een derde van de vissen huidlaesies.\n\nDNA-onderzoek laat zien dat tumoren van verschillende vissen genetisch meer op elkaar lijken dan op de vis waarin ze groeien. Levende tumorcellen gaan dus van vis naar vis. Het is de eerste overdraagbare kanker bij zoetwatervissen en de vierde in het dierenrijk. Een bekend risico voor mensen is er niet: de cellen kunnen zich niet in andere soorten vestigen.",
+      "kern": "Kanker kan soms een 'besmetting' zijn, waarbij de cellen zelf de ziekteverwekker zijn.",
+      "bron": {
+        "titel": "A bizarre contagious cancer is spreading from fish to fish",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldZoek": "brown bullhead catfish",
+      "beeld": {
+        "url": "https://www.sciencedaily.com/images/1920/catfish-with-melanoma-cancer.webp",
+        "soort": "bron",
+        "credit": "Afbeelding: sciencedaily.com",
+        "pagina": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+      }
+    }
+  ]
+}
