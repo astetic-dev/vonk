@@ -1,0 +1,409 @@
+{
+  "datum": "2027-01-02",
+  "kaarten": [
+    {
+      "id": "2027-01-02-01",
+      "pijler": "geschiedenis",
+      "tags": [
+        "geneeskunde",
+        "volksgezondheid",
+        "wetenschapsgeschiedenis"
+      ],
+      "titel": "Pokken uitroeien kostte minder dan een dozijn mijl snelweg",
+      "tekst": "De uitroeiing van pokken kostte minder dan twee miljard dollar, in dollars van nu ongeveer de prijs van een dozijn mijl snelweg. De truc was niet iedereen inenten, maar ringvaccinatie: de contacten van een besmet persoon en de mensen om hen heen krijgen de prik, zodat het virus geen nieuwe gastheer vindt. Bill Foege paste dat in december 1966 in Nigeria toe. Kinderen meldden mensen met symptomen, en later kwamen er contante beloningen voor de laatste gevallen. Het programma stond op het randje: het budget van 2,4 miljoen dollar per jaar werd in 1966 met slechts twee stemmen verschil goedgekeurd.",
+      "kern": "Wie het virus zijn gastheren ontneemt, hoeft niet iedereen te vaccineren.",
+      "bron": {
+        "titel": "The best money ever spent",
+        "url": "https://worksinprogress.co/issue/how-the-world-wiped-out-smallpox/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Smallpox",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Child_with_Smallpox_Bangladesh.jpg/1280px-Child_with_Smallpox_Bangladesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Photo Credit: Content Providers(s): CDC/James Hicks · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Child_with_Smallpox_Bangladesh.jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-02",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "microben",
+        "biologische-klok"
+      ],
+      "titel": "Bacteriën kunnen de klok van lichaamscellen uren verzetten",
+      "tekst": "Licht en tijdstip zijn niet de enige dingen die de biologische klok sturen. Onderzoekers van UC Santa Cruz zagen dat oplosbare bestanddelen van gewone bacteriën, Streptococcus pneumoniae en Escherichia coli, de dagritmes van zoogdiercellen met uren verschuiven, zonder dat levende bacteriën nodig zijn. De cellen, muizen-longfibroblasten, reageerden met een snelle stijging van het eiwit PERIOD2, een kernonderdeel van de klokcirkel. Ze lijken bacteriële componenten rechtstreeks te detecteren en hun klok daarop te resetten. Het werk is gedaan in celkweek.",
+      "kern": "Onze interne klok reageert ook op signalen van bacteriën, niet alleen op zonlicht.",
+      "bron": {
+        "titel": "Common bacteria can mess with the timing of biological clocks, new study finds",
+        "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Circadian rhythm",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Biological_clock_human.svg/1280px-Biological_clock_human.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "NoNameGYassineMrabetTalk✉ fixed by Addicted04 · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Biological_clock_human.svg"
+      }
+    },
+    {
+      "id": "2027-01-02-03",
+      "pijler": "denken",
+      "tags": [
+        "besluitvorming",
+        "risico",
+        "denkmodellen"
+      ],
+      "titel": "Waarom een beetje inefficiëntie slim is",
+      "tekst": "Voorraden, extra zorgcapaciteit en reserves lijken verspilling, tot er iets misgaat, zoals tijdens de covidpandemie. Psycholoog Barry Schwartz betoogt dat de jacht op maximale efficiëntie daarom riskant is: een beetje wrijving werkt als verzekering. Kansberekening helpt maar beperkt, want volgens John Kay en Mervyn King is de wereld rommeliger dan een roulettewiel. Zijn advies: kies niet de beste optie, maar de optie die in de meeste mogelijke toekomsten goed genoeg is.",
+      "kern": "Kies wat in de meeste toekomsten goed genoeg is, niet wat nu optimaal lijkt.",
+      "bron": {
+        "titel": "Why efficiency is dangerous and slowing down makes life better",
+        "url": "https://psyche.co/ideas/why-efficiency-is-dangerous-and-slowing-down-makes-life-better",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeld": {
+        "url": "https://images.aeonmedia.co/images/bfb68dd5-57cd-4505-a036-0f9bf82d7e36/rtxy5th.jpeg?top=378&left=0&cropWidth=3392&cropHeight=1908&width=1200&quality=75&format=jpeg",
+        "soort": "bron",
+        "credit": "Afbeelding: psyche.co",
+        "pagina": "https://psyche.co/ideas/why-efficiency-is-dangerous-and-slowing-down-makes-life-better"
+      }
+    },
+    {
+      "id": "2027-01-02-04",
+      "pijler": "wetenschap",
+      "tags": [
+        "navigatie",
+        "kwantummechanica",
+        "engineering"
+      ],
+      "titel": "Een diamantsensor navigeert op het magnetisch veld van de aarde",
+      "tekst": "Waar GPS uitvalt, kan de aardkorst helpen. MIT Lincoln Laboratory bouwde een magnetische sensor van diamant met stikstof-vacaturecentra die niet alleen de sterkte van het magnetisch veld meet, maar ook de richting. Het systeem vergelijkt de meting met een kaart van het natuurlijke veld van de aardkorst, en dat veld is constant en kan niet worden geblokkeerd of nagebootst. In 2022 duurden twee GPS-storingen bij de luchthavens van Dallas en Denver meer dan 24 uur. De technologie is overgedragen aan het bedrijf Frequency Electronics.",
+      "kern": "Een signaal dat niemand kan storen, is een betrouwbaar anker voor navigatie.",
+      "bron": {
+        "titel": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+        "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldZoek": "diamond crystal",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Colorado_Diamond_Crystal%2C_Freedom_Diamond%2C_Uncle_Sam_Diamond%2C_Canary_Diamond.jpg/1280px-Colorado_Diamond_Crystal%2C_Freedom_Diamond%2C_Uncle_Sam_Diamond%2C_Canary_Diamond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Smithsonian Institution · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Colorado_Diamond_Crystal,_Freedom_Diamond,_Uncle_Sam_Diamond,_Canary_Diamond.jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-05",
+      "pijler": "geschiedenis",
+      "tags": [
+        "recht",
+        "scheepvaart",
+        "middeleeuwen"
+      ],
+      "titel": "Wie mocht houden wat de zee aanspoelde?",
+      "tekst": "Het gewoonterecht droit du naufrage gaf kustbewoners aanspraak op aangespoelde goederen, maar in veel streken ging de buit naar de lokale heer. Eigenaren kregen hun lading meestal terug, tegen betaling. Rechters onderscheidden flotsam, wat na een schipbreuk aan de oppervlakte dreef, van jetsam, lading die bewust overboord was gegooid. Een edict van Hendrik III uit 1236 liet vinders de goederen drie maanden bewaren als een man, hond of kat het had overleefd: een prikkel om overlevenden te doden, al is er weinig bewijs dat dat gebeurde.",
+      "kern": "Regels over wrakgoed schiepen soms precies de prikkels die ze hadden moeten voorkomen.",
+      "bron": {
+        "titel": "The Cutthroat Business of Shipwrecks",
+        "url": "https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Shipwreck",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Shipwreck_of_the_SS_American_Star_on_the_shore_of_Fuerteventura.jpg/1280px-Shipwreck_of_the_SS_American_Star_on_the_shore_of_Fuerteventura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Wollex · CC BY-SA 3.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Shipwreck_of_the_SS_American_Star_on_the_shore_of_Fuerteventura.jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-06",
+      "pijler": "denken",
+      "tags": [
+        "hersenen",
+        "psychologie",
+        "waarneming"
+      ],
+      "titel": "Het brein schat hoe zeker zijn eigen waarneming is",
+      "tekst": "MIT-onderzoekers trainden een neuraal netwerk om geen enkel beste antwoord te geven, maar een verdeling van mogelijke antwoorden: smal bij makkelijke taken, breed bij moeilijke. Proefpersonen schatten de plaats of toonhoogte van geluiden en wedden met geld op hun antwoord. Hun zekerheid volgde het model: zekerder bij precieze geluiden, minder zeker bij dubbelzinnige. Een losse toon, zoals van een rookmelder, is moeilijker te lokaliseren dan geluid met een breed frequentiebereik.",
+      "kern": "Onze zekerheid over een waarneming weerspiegelt hoe scherp de informatie echt is.",
+      "bron": {
+        "titel": "Study finds the brain knows when its sensory perceptions may be off",
+        "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Sound localization",
+      "beeld": {
+        "url": "https://news.mit.edu/sites/default/files/images/202612/MIT-Perception-Confidence-01-press.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: news.mit.edu",
+        "pagina": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
+      }
+    },
+    {
+      "id": "2027-01-02-07",
+      "pijler": "wetenschap",
+      "tags": [
+        "ecologie",
+        "klimaat",
+        "beleid"
+      ],
+      "titel": "Om grote branden te voorkomen, moet Californië meer vuur aansteken",
+      "tekst": "De Amerikaanse Forest Service, opgericht in 1905, bestreed elke brand; vanaf 1935 moest vuur de dag na ontdekking vóór 10 uur onder controle zijn. Bladafval en ondergroei hoopten zich op, en de bergdennenkever liet meer dan drie miljoen acres dode bomen achter. Charles Mann betoogt dat alleen veel meer kleine, geplande branden de grote kunnen voorkomen. Een team berekende dat 600.000 acres gecontroleerd vuur per jaar de klimaateffecten op Californische branden zou compenseren. In de eerste zes jaar van gouverneur Newsom werd jaarlijks minder dan 50.000 acres gepland verbrand.",
+      "kern": "Wie elk klein vuur dooft, bouwt brandstof op voor het grote.",
+      "bron": {
+        "titel": "Why won’t California burn?",
+        "url": "https://worksinprogress.co/issue/why-wont-california-burn/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Prescribed burn",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/USFWS_Resilient_Landscapes_%2817223539378%29.jpg/1280px-USFWS_Resilient_Landscapes_%2817223539378%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "USFWS - Pacific Region · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:USFWS_Resilient_Landscapes_(17223539378).jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-08",
+      "pijler": "geschiedenis",
+      "tags": [
+        "kunst",
+        "amerikaanse-revolutie",
+        "slavernij"
+      ],
+      "titel": "Wie is de Zwarte roeier op het schilderij van Washington?",
+      "tekst": "In Emanuel Leutzes schilderij uit 1851 van Washington die de Delaware oversteekt zit een Zwarte roeier, en niemand weet zeker wie hij is. Historici zien in hem meestal een anonieme matroos van de Marblehead Mariners; zijn oorbel past bij zeelieden. Namen als Prince Whipple en Oliver Cromwell vielen, maar er is geen bewijs dat een van hen in de boot zat. Het schilderij klopt sowieso niet: de boten varen de verkeerde kant op en de vlag is anachronistisch. Leutze schilderde het in Düsseldorf, vlak na de mislukte revoluties van 1848.",
+      "kern": "Een schilderij laat vooral zien wie een land in zijn verhaal wil hebben.",
+      "bron": {
+        "titel": "Who is the Black Man in Washington Crossing the Delaware?",
+        "url": "https://daily.jstor.org/who-is-the-black-man-in-washington-crossing-the-delaware/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Washington Crossing the Delaware (Leutze)",
+      "beeld": {
+        "url": "https://daily.jstor.org/wp-content/uploads/2026/12/who_is_the_black_man_in_washington_crossing_the_delaware_alt_1050x700.jpg",
+        "soort": "bron",
+        "credit": "Afbeelding: daily.jstor.org",
+        "pagina": "https://daily.jstor.org/who-is-the-black-man-in-washington-crossing-the-delaware/"
+      }
+    },
+    {
+      "id": "2027-01-02-09",
+      "pijler": "geschiedenis",
+      "tags": [
+        "tijd",
+        "politiek",
+        "cultuur"
+      ],
+      "titel": "Waarom de rationele kalender van de Revolutie mislukte",
+      "tekst": "De Franse Revolutie wilde de tijd zelf rationaliseren. De republikeinse kalender, ingevoerd in 1793, telde twaalf maanden van drie weken van tien dagen, plus vijf of zes extra dagen. Een dag had tien uur en een uur 100 minuten. Het doel was de zondagsrust en de heiligendagen te vervangen. Fabre d’Églantine gaf dagen de namen van planten en dieren, maar boeren hielden vast aan hun heiligen, en volgens Ed Simon keerde het heilige terug in nieuwe cultussen. Napoleon schafte de kalender op 1 januari 1806 af.",
+      "kern": "Wie het heilige wegdenkt, ziet het terugkeren in een nieuwe vorm.",
+      "bron": {
+        "titel": "Why the French Revolution’s ‘Rational’ Calendar Wasn’t",
+        "url": "https://daily.jstor.org/why-the-french-revolutions-rational-calendar-wasnt/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "French Republican calendar",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Calendrier-republicain-debucourt2.jpg/1280px-Calendrier-republicain-debucourt2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Philibert-Louis Debucourt · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Calendrier-republicain-debucourt2.jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-10",
+      "pijler": "wetenschap",
+      "tags": [
+        "biologie",
+        "smaak",
+        "eiwitten"
+      ],
+      "titel": "Een plantaardig eiwit kaapt onze zoetsmaak van buitenaf",
+      "tekst": "Molecuul voor molecuul is thaumatine, een zoet eiwit uit een West-Afrikaanse vrucht, meer dan 100.000 keer zoeter dan tafelsuiker. Het past niet in de bindingszak van de zoetsmaakreceptor, waar suikers en kunstmatige zoetstoffen de receptor als een Venusvliegenval laten dichtklappen. Cryo-EM-beelden van Columbia University laten zien dat thaumatine op meerdere plekken aan de buitenkant bindt en de vliegenval van buitenaf sluit. Charles Zuker zegt dat het eiwit zo het eigen activatiemechanisme van de receptor kaapt.",
+      "kern": "Een receptor laat zich ook van buitenaf activeren, zonder de gebruikelijke bindingszak.",
+      "bron": {
+        "titel": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+        "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Thaumatin",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Thaumatin_I_1RQW.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Fvasconcellos 15:12, 27 November 2007 (UTC) · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Thaumatin_I_1RQW.png"
+      }
+    },
+    {
+      "id": "2027-01-02-11",
+      "pijler": "geschiedenis",
+      "tags": [
+        "stedenbouw",
+        "economie",
+        "wonen"
+      ],
+      "titel": "Waarom het Amerikaanse pension bijna verdween",
+      "tekst": "Rond 1910 woonde bijna 5 procent van de Amerikaanse huishoudens als kamerhuurder of pensiongast, ongeveer vier miljoen mensen. In 1950 was dat nog 2 procent. Pensions boden betaalbare, gemeubileerde kamers zonder lange verplichting, maar zonering uit de jaren twintig, rechtszaken als Belle Terre (1974) en stadsvernieuwing maakten ze veelal onmogelijk. Virginia Postrel ziet een terugkeer via wetten in vijf staten en bedrijven als PadSplit, met meer dan 90.000 bewoners. Een beveiliger ging van 1.200 dollar per maand voor een motelkamer naar 550 dollar voor een kamer in een opgeknapt huis.",
+      "kern": "Regels tegen kamerverhuur sloopten een goedkope manier van wonen.",
+      "bron": {
+        "titel": "The fall and rise of the American boarding house",
+        "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Boarding house",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Boott_Boardinghouse_Store.jpg/1280px-Boott_Boardinghouse_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Marcbela (Marc N. Belanger) · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Boott_Boardinghouse_Store.jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-12",
+      "pijler": "denken",
+      "tags": [
+        "gezondheid",
+        "psychologie",
+        "hersenen"
+      ],
+      "titel": "Tillen tegen somberheid: wat 80 studies laten zien",
+      "tekst": "Krachttraining hing in een analyse van 80 trials met meer dan 6.100 mensen samen met iets grotere afnames van depressieve klachten dan andere activiteiten, waaronder aerobe training. Ten opzichte van inactieve controlegroepen was het effect matig. Kortere en frequentere sessies (30 minuten of minder, of minstens vier dagen per week) hingen samen met grotere verbeteringen. Een mogelijke verklaring is IGF-1, dat spieren laat groeien en in dierstudies helpt nieuwe zenuwcellen in de hippocampus te vormen; bij mensen is dat nog niet bevestigd.",
+      "kern": "Sterker worden kan ook het humeur helpen, al is het mechanisme nog niet bewezen.",
+      "bron": {
+        "titel": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
+        "url": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Weight training",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Small_group_fitness_sessions_bundall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "Getmotivatedfitnes · CC BY-SA 4.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Small_group_fitness_sessions_bundall.jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-13",
+      "pijler": "wetenschap",
+      "tags": [
+        "energie",
+        "chemie",
+        "materialen"
+      ],
+      "titel": "Ammoniak uit lithium en stroom in plaats van hitte en druk",
+      "tekst": "Ammoniak maken kost ongeveer 1,4 procent van alle energie ter wereld en veroorzaakt circa 2 procent van de broeikasgassen. MIT-onderzoekers werken aan een route met alleen elektriciteit, zonder de hoge temperatuur en druk van het Haber-Bosch-proces. Stroom maakt lithiummetaal, dat stikstof splitst tot lithiumnitride; protonen uit ethanol maken daar ammoniak van. Het blijkt met veel soorten elektrolyt te kunnen, mits de omstandigheden per elektrolyt worden afgesteld. De twee beste haalden bijna 100 procent Faraday-efficiëntie.",
+      "kern": "De laag op het lithium moet protonen en stikstof precies in balans doorlaten.",
+      "bron": {
+        "titel": "Study opens a route toward more sustainable ammonia production",
+        "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Haber process",
+      "beeld": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Fritz_Haber.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "soort": "commons",
+        "credit": "The Nobel Foundation · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Fritz_Haber.png"
+      }
+    },
+    {
+      "id": "2027-01-02-14",
+      "pijler": "geschiedenis",
+      "tags": [
+        "stedenbouw",
+        "cultuur",
+        "kinderboeken"
+      ],
+      "titel": "Hoe prentenboeken de bulldozer tot held maakten",
+      "tekst": "Na de oorlog werd de bulldozer een held uit prentenboeken. Benny the Bulldozer (1947) en Buster the Bulldozer (1952) maakten van slopen vrolijk werk, terwijl de VS tussen 1950 en 1970 zes miljoen woningen sloopte. Historica Francesca Ammon noemt dit een culture of clearance: kinderen kregen een triomfantelijk beeld zonder de schade voor gemeenschappen van kleur. Sommige boeken waren gesponsord door bouw-, auto- en gasbedrijven. Pas boeken als Andy’s Landmark House (1969) waren kritischer.",
+      "kern": "Verhalen kunnen vernietiging normaal laten lijken door er een vriendelijk gezicht op te zetten.",
+      "bron": {
+        "titel": "How Children’s Books Celebrated Destruction",
+        "url": "https://daily.jstor.org/how-childrens-books-celebrated-destruction/",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": true,
+      "beeldWiki": "Bulldozer",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/CatD9T.jpg/1280px-CatD9T.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Shaun Greiner · CC BY-SA 2.0 · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:CatD9T.jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-15",
+      "pijler": "geschiedenis",
+      "tags": [
+        "afrika",
+        "ecologie",
+        "oorlog"
+      ],
+      "titel": "Toen de oorlog Tigray het bos in dreef",
+      "tekst": "In de oorlog in Tigray (2020–2022) zochten gezinnen onderdak in grotten, kliffen en bossen. De natuur werd een overlevingsmiddel: wilde vruchten als geba dienden als voedsel en inkomen, inheemse planten als medicijn. Toen steden hun stroom verloren, werden winkels houtskoolopslagplaatsen. Volgens onderzoekers Hailemariam Meaza en Sarah Njeri bleef de druk op eerder herstelde hellingen na de gevechten bestaan, met blijvende ecologische gevolgen. In maart 2022 had volgens het WFP 4,6 miljoen mensen in Tigray geen betrouwbare toegang tot genoeg voedsel.",
+      "kern": "Bos dat tijdens een oorlog redt, betaalt daar later zelf de prijs voor.",
+      "bron": {
+        "titel": "Tigray’s war drove families into caves and forests – how they lived off nature",
+        "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
+        "soort": "artikel",
+        "gelezen": true
+      },
+      "leesmin": 2,
+      "verkenning": false,
+      "beeldWiki": "Tigray Region",
+      "beeld": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Flag_of_the_Tigray_Region.svg/1280px-Flag_of_the_Tigray_Region.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "soort": "commons",
+        "credit": "Flag of the Tigray Region; Image made by J. Ollé also see e… · Public domain · Wikimedia Commons",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Tigray_Region.svg"
+      }
+    }
+  ]
+}
